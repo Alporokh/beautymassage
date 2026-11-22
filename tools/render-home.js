@@ -137,8 +137,8 @@ function renderHome(lang) {
       ],
       founder: { '@type': 'Person', name: 'Liudmyla Yemelianova' },
       openingHoursSpecification: [
-        { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Tuesday', 'Thursday', 'Friday'], opens: '09:00', closes: '20:00' },
-        { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '10:00', closes: '17:00' }
+        { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '20:00' },
+        { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Saturday', 'Sunday'], opens: '10:00', closes: '17:00' }
       ],
       hasMap: 'https://maps.google.com/maps?cid=10992356462659792327',
       sameAs: ['https://maps.google.com/maps?cid=10992356462659792327']
