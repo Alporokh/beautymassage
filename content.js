@@ -178,7 +178,7 @@ window.CONTENT = {
       navServices: "Služby", navPrices: "Ceník", navAbout: "O mně", navContact: "Kontakt",
       heroEyebrow: "Massage 4 Beauty · Praha",
       heroH1: "Masáže Praha 4 - profesionální masáže obličeje a těla",
-      heroSub: "Zdravá, zářivá pleť začíná jemným dotekem. Relaxační masáže v příjemném prostředí, které pomáhají uvolnit tělo, mysl i každodenní stres.",
+      heroSub: "Profesionální masáže obličeje a těla Praha 4 - Nusle. Klasické, relaxační, liftingové, bukální, myofasciální a lymfatické masáže. Více než 10 let zkušeností, individuální přístup a profesionální péče.",
       ctaBook: "Objednat se", ctaPrices: "Zobrazit ceník",
       aboutEyebrow: "O mně", aboutName: "Liudmyla Yemelianova",
       aboutWelcome: "Vítejte v Massage 4 Beauty.",
