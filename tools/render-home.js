@@ -31,8 +31,8 @@ const CONTENT = {};
 
 const META = {
   cs: {
-    title: 'Masáže Praha 4 Nusle - obličej i tělo | Massage 4 Beauty',
-    desc: 'Ruční masáže obličeje a těla v Praze 4 - Nusle. Liftingová, myofasciální a lymfatická masáž, masáže zad i relaxace. Ceník a online rezervace.'
+    title: 'Masáže Praha 4 - profesionální masáže obličeje a těla | Massage 4 Beauty',
+    desc: 'Profesionální masáže obličeje a těla Praha 4 - Nusle. Klasické, relaxační, liftingové, bukální, myofasciální a lymfatické masáže. Více než 10 let zkušeností, individuální přístup a profesionální péče.'
   },
   en: {
     title: 'Massage Prague 4 - facial and body massage | Massage 4 Beauty',
