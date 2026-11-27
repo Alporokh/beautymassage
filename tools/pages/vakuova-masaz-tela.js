@@ -1,7 +1,7 @@
 /* Vakuová (baňková) masáž těla. Keywords: vakuová masáž těla praha,
    baňková masáž, baňkování zad, masáž baňkami proti celulitidě
 
-   Cena 1 200 Kč / 45 min podle ceníku v content.js. */
+   Cena a délka: data/services.json (editovat v /admin/). */
 module.exports = {
   slug: 'vakuova-masaz-tela',
   hero: '26-vakuova-masaz-tela-photo.webp',
@@ -15,22 +15,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Baňková masáž těla Praha - 1 200 Kč | Massage 4 Beauty',
-      desc: 'Baňková masáž těla v Praze 4. Baňky stimulují krevní a lymfatický oběh, zmírňují otoky a působí proti celulitidě. 45 minut za 1 200 Kč, online rezervace.',
-      ogTitle: 'Baňková masáž těla Praha - 1 200 Kč | Massage 4 Beauty',
-      ogDesc: 'Baňková masáž těla v Praze 4 - lepší oběh, méně otoků, péče proti celulitidě. 45 minut za 1 200 Kč.'
+      title: 'Baňková masáž těla Praha - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Baňková masáž těla v Praze 4. Baňky stimulují krevní a lymfatický oběh, zmírňují otoky a působí proti celulitidě. {{min}} minut za {{price}} Kč, online rezervace.',
+      ogTitle: 'Baňková masáž těla Praha - {{price}} Kč | Massage 4 Beauty',
+      ogDesc: 'Baňková masáž těla v Praze 4 - lepší oběh, méně otoků, péče proti celulitidě. {{min}} minut za {{price}} Kč.'
     },
     en: {
       title: 'Vacuum (Cupping) Body Massage Prague | Massage 4 Beauty',
-      desc: 'Cupping body massage in Prague 4. Cups stimulate blood and lymph circulation, reduce swelling and help fight cellulite. 45 minutes, 1 200 CZK. Book online.',
+      desc: 'Cupping body massage in Prague 4. Cups stimulate blood and lymph circulation, reduce swelling and help fight cellulite. {{min}} minutes, {{price}} CZK. Book online.',
       ogTitle: 'Vacuum (Cupping) Body Massage Prague | Massage 4 Beauty',
-      ogDesc: 'Cupping body massage in Prague 4 - better circulation, less swelling, care against cellulite. 45 minutes, 1 200 CZK.'
+      ogDesc: 'Cupping body massage in Prague 4 - better circulation, less swelling, care against cellulite. {{min}} minutes, {{price}} CZK.'
     },
     ru: {
       title: 'Вакуумный (баночный) массаж тела Прага | Massage 4 Beauty',
-      desc: 'Баночный массаж тела в Праге 4. Банки стимулируют крово- и лимфообращение, уменьшают отёки и помогают бороться с целлюлитом. 45 минут, 1 200 Kč. Запись онлайн.',
+      desc: 'Баночный массаж тела в Праге 4. Банки стимулируют крово- и лимфообращение, уменьшают отёки и помогают бороться с целлюлитом. {{min}} минут, {{price}} Kč. Запись онлайн.',
       ogTitle: 'Вакуумный (баночный) массаж тела Прага | Massage 4 Beauty',
-      ogDesc: 'Баночный массаж тела в Праге 4 - лучшее кровообращение, меньше отёков, уход против целлюлита. 45 минут, 1 200 Kč.'
+      ogDesc: 'Баночный массаж тела в Праге 4 - лучшее кровообращение, меньше отёков, уход против целлюлита. {{min}} минут, {{price}} Kč.'
     }
   },
 
@@ -49,7 +49,7 @@ module.exports = {
       lead: 'Baňky, které tkáň nasají a nadzvednou. Aktivně stimulují krevní a lymfatický oběh, zmírňují otoky a působí proti celulitidě.',
       photoAlt: 'Baňková masáž zad skleněnými baňkami ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Vakuová masáž těla - skleněné baňky na zádech.',
-      factDurationV: '45 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je vakuová masáž těla',
@@ -91,7 +91,7 @@ module.exports = {
       h2Price: 'Cena vakuové masáže těla',
       priceName: 'Vakuová (baňková) masáž těla',
       priceDesc: 'Masáž těla baňkami. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -113,7 +113,7 @@ module.exports = {
       lead: 'Cups that draw the tissue up instead of pressing it down. They actively stimulate blood and lymph circulation, reduce swelling and help fight cellulite.',
       photoAlt: 'Cupping back massage with glass cups at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Vacuum body massage - glass cups on the back.',
-      factDurationV: '45 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What vacuum body massage is',
@@ -155,7 +155,7 @@ module.exports = {
       h2Price: 'Price of vacuum body massage',
       priceName: 'Vacuum (Cupping) Body Massage',
       priceDesc: 'Body massage with cups. The price is final - we are not VAT payers.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -177,7 +177,7 @@ module.exports = {
       lead: 'Банки, которые втягивают и приподнимают ткани, а не давят на них. Активно стимулируют крово- и лимфообращение, уменьшают отёки и помогают бороться с целлюлитом.',
       photoAlt: 'Баночный массаж спины стеклянными банками в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Вакуумный массаж тела - стеклянные банки на спине.',
-      factDurationV: '45 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое вакуумный массаж тела',
@@ -219,7 +219,7 @@ module.exports = {
       h2Price: 'Цена вакуумного массажа тела',
       priceName: 'Вакуумный (баночный) массаж тела',
       priceDesc: 'Массаж тела банками. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '45 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

@@ -13,22 +13,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Bukální masáž Praha 4 - 800 Kč / 30 min | Massage 4 Beauty',
-      desc: 'Bukální masáž obličeje v Praze 4 - masáž zevnitř úst pro zpevnění oválu a uvolnění čelisti. Cena 800 Kč za 30 minut. Průběh, účinky a online rezervace.',
-      ogTitle: 'Bukální masáž Praha 4 - 800 Kč / 30 min | Massage 4 Beauty',
-      ogDesc: 'Bukální masáž zevnitř úst v Praze 4 - zpevnění oválu a uvolnění čelisti. 800 Kč / 30 minut.'
+      title: 'Bukální masáž Praha 4 - {{price_}} Kč / {{min}} min | Massage 4 Beauty',
+      desc: 'Bukální masáž obličeje v Praze 4 - masáž zevnitř úst pro zpevnění oválu a uvolnění čelisti. Cena {{price_}} Kč za {{min}} minut. Průběh, účinky a online rezervace.',
+      ogTitle: 'Bukální masáž Praha 4 - {{price_}} Kč / {{min}} min | Massage 4 Beauty',
+      ogDesc: 'Bukální masáž zevnitř úst v Praze 4 - zpevnění oválu a uvolnění čelisti. {{price_}} Kč / {{min}} minut.'
     },
     en: {
       title: "Buccal Massage Prague - buccal massage face | Massage 4 Beauty",
-      desc: "Buccal massage in Prague 4, worked from inside the mouth to firm the face and release a clenched jaw. 30 minutes, 800 CZK.",
+      desc: "Buccal massage in Prague 4, worked from inside the mouth to firm the face and release a clenched jaw. {{min}} minutes, {{price_}} CZK.",
       ogTitle: "Buccal Massage Prague - buccal massage face | Massage 4 Beauty",
-      ogDesc: "Buccal massage in Prague 4, worked from inside the mouth to firm the face and release a clenched jaw. 30 minutes, 800 CZK."
+      ogDesc: "Buccal massage in Prague 4, worked from inside the mouth to firm the face and release a clenched jaw. {{min}} minutes, {{price_}} CZK."
     },
     ru: {
       title: "Буккальный массаж лица Прага | Massage 4 Beauty",
-      desc: "Буккальный массаж лица в Праге 4 - работа изнутри рта, укрепление овала и расслабление челюсти. 30 минут, 800 Kč.",
+      desc: "Буккальный массаж лица в Праге 4 - работа изнутри рта, укрепление овала и расслабление челюсти. {{min}} минут, {{price_}} Kč.",
       ogTitle: "Буккальный массаж лица Прага | Massage 4 Beauty",
-      ogDesc: "Буккальный массаж лица в Праге 4 - работа изнутри рта, укрепление овала и расслабление челюсти. 30 минут, 800 Kč."
+      ogDesc: "Буккальный массаж лица в Праге 4 - работа изнутри рта, укрепление овала и расслабление челюсти. {{min}} минут, {{price_}} Kč."
     }
   },
 
@@ -47,7 +47,7 @@ module.exports = {
       lead: 'Masáž vedená zevnitř úst - jediná technika, která se dostane přímo ke žvýkacím svalům. Nejúčinnější způsob, jak zpevnit ovál a uvolnit letitě zatnutou čelist.',
       photoAlt: 'Bukální masáž obličeje ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Bukální masáž - práce zevnitř úst ve sterilních rukavicích.',
-      factDurationV: '30 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je bukální masáž',
@@ -89,11 +89,11 @@ module.exports = {
       h2Price: 'Cena bukální masáže',
       priceName: 'Bukální masáž obličeje',
       priceDesc: 'Intraorální masáž ve sterilních rukavicích. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '30 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
-        { q: 'Kolik stojí bukální masáž v Praze?', a: 'Bukální masáž obličeje stojí 800 Kč za 30 minut. Často ji klientky kombinují s masáží obličeje na 60 minut.' },
+        { q: 'Kolik stojí bukální masáž v Praze?', a: 'Bukální masáž obličeje stojí {{price_}} Kč za {{min}} minut. Často ji klientky kombinují s masáží obličeje na 60 minut.' },
         { q: 'Bolí bukální masáž?', a: 'Tlak je hluboký a v prvních minutách bývá nepříjemný, protože žvýkací svaly jsou obvykle hodně stažené. Postupně se uvolní a masáž se stává příjemnou. Intenzitu vždy přizpůsobím.' },
         { q: 'Je bukální masáž hygienická?', a: 'Ano. Pracuji vždy ve sterilních jednorázových rukavicích a před masáží dostanete ústní vodu k vypláchnutí.' },
         { q: 'Kolik masáží je potřeba?', a: 'Rozdíl uvidíte hned po první. Pro trvalejší zpevnění oválu doporučuji sérii 5 až 8 masáží jednou týdně.' },
@@ -112,7 +112,7 @@ module.exports = {
       lead: 'A massage worked from inside the mouth - the only technique that reaches the chewing muscles directly. The most effective way to firm the contour and release a jaw clenched for years.',
       photoAlt: 'Buccal facial massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Buccal massage - worked from inside the mouth in sterile gloves.',
-      factDurationV: '30 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What buccal massage is',
@@ -154,11 +154,11 @@ module.exports = {
       h2Price: 'Price of buccal massage',
       priceName: 'Buccal facial massage',
       priceDesc: 'Intraoral massage in sterile gloves. The price is final - we are not VAT payers.',
-      priceMin: '30 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
-        { q: 'How much does buccal massage cost in Prague?', a: 'Buccal facial massage is 800 CZK for 30 minutes. Clients often combine it with a facial massage into a 60-minute session.' },
+        { q: 'How much does buccal massage cost in Prague?', a: 'Buccal facial massage is {{price_}} CZK for {{min}} minutes. Clients often combine it with a facial massage into a 60-minute session.' },
         { q: 'Does buccal massage hurt?', a: 'The pressure is deep and the first minutes can be uncomfortable, because the chewing muscles are usually very contracted. They gradually release and the massage becomes pleasant. I always adjust the intensity.' },
         { q: 'Is buccal massage hygienic?', a: 'Yes. I always work in sterile single-use gloves, and you are given mouthwash to rinse with beforehand.' },
         { q: 'How many sessions do I need?', a: 'You will see a difference after the first one. For a lasting firmer contour I recommend a course of 5 to 8 weekly sessions.' },
@@ -177,7 +177,7 @@ module.exports = {
       lead: 'Массаж изнутри полости рта - единственная техника, которая добирается прямо до жевательных мышц. Самый действенный способ укрепить овал и расслабить годами зажатую челюсть.',
       photoAlt: 'Буккальный массаж лица в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Буккальный массаж - работа изнутри рта в стерильных перчатках.',
-      factDurationV: '30 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое буккальный массаж',
@@ -219,11 +219,11 @@ module.exports = {
       h2Price: 'Цена буккального массажа',
       priceName: 'Буккальный массаж лица',
       priceDesc: 'Интраоральный массаж в стерильных перчатках. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '30 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [
-        { q: 'Сколько стоит буккальный массаж в Праге?', a: 'Буккальный массаж лица стоит 800 Kč за 30 минут. Часто клиентки сочетают его с массажем лица в 60-минутную процедуру.' },
+        { q: 'Сколько стоит буккальный массаж в Праге?', a: 'Буккальный массаж лица стоит {{price_}} Kč за {{min}} минут. Часто клиентки сочетают его с массажем лица в 60-минутную процедуру.' },
         { q: 'Больно ли делать буккальный массаж?', a: 'Давление глубокое, и первые минуты могут быть неприятными, потому что жевательные мышцы обычно сильно зажаты. Постепенно они расслабляются, и массаж становится приятным. Интенсивность я всегда подстраиваю.' },
         { q: 'Гигиеничен ли буккальный массаж?', a: 'Да. Я всегда работаю в стерильных одноразовых перчатках, а перед массажем вы получаете ополаскиватель для рта.' },
         { q: 'Сколько нужно сеансов?', a: 'Разницу увидите сразу после первого. Для более стойкого укрепления овала рекомендую курс из 5–8 сеансов раз в неделю.' },

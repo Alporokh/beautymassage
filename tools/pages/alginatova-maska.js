@@ -1,7 +1,7 @@
 /* Alginátová maska - doplněk k masáži obličeje. Keywords: alginátová maska,
    alginátová maska praha, alginátová maska po masáži obličeje
 
-   Cena 250 Kč / 15 min podle ceníku v content.js. V ceníku je vedená jako
+   Cena a délka: data/services.json (editovat v /admin/). V ceníku je vedená jako
    "přidejte k masáži": samostatně se neobjednává. */
 module.exports = {
   slug: 'alginatova-maska',
@@ -16,22 +16,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Alginátová maska Praha - 250 Kč | Massage 4 Beauty',
-      desc: 'Alginátová maska jako doplněk k masáži obličeje v Praze 4. Zmírní otoky a zarudnutí, sjednotí tón pleti, hloubkově hydratuje a zklidní. 15 minut za 250 Kč.',
-      ogTitle: 'Alginátová maska Praha - 250 Kč | Massage 4 Beauty',
-      ogDesc: 'Alginátová maska k masáži obličeje v Praze 4 - hydratace a zklidnění pleti. 15 minut za 250 Kč.'
+      title: 'Alginátová maska Praha - {{price_}} Kč | Massage 4 Beauty',
+      desc: 'Alginátová maska jako doplněk k masáži obličeje v Praze 4. Zmírní otoky a zarudnutí, sjednotí tón pleti, hloubkově hydratuje a zklidní. {{min}} minut za {{price_}} Kč.',
+      ogTitle: 'Alginátová maska Praha - {{price_}} Kč | Massage 4 Beauty',
+      ogDesc: 'Alginátová maska k masáži obličeje v Praze 4 - hydratace a zklidnění pleti. {{min}} minut za {{price_}} Kč.'
     },
     en: {
       title: 'Alginate Mask with Facial Massage Prague | Massage 4 Beauty',
-      desc: 'An alginate mask added to your facial massage in Prague 4. Reduces puffiness and redness, evens out skin tone, deeply hydrates and soothes. 15 minutes, 250 CZK.',
+      desc: 'An alginate mask added to your facial massage in Prague 4. Reduces puffiness and redness, evens out skin tone, deeply hydrates and soothes. {{min}} minutes, {{price_}} CZK.',
       ogTitle: 'Alginate Mask Prague | Massage 4 Beauty',
-      ogDesc: 'An alginate mask added to your facial massage in Prague 4 - hydration and calm skin. 15 minutes, 250 CZK.'
+      ogDesc: 'An alginate mask added to your facial massage in Prague 4 - hydration and calm skin. {{min}} minutes, {{price_}} CZK.'
     },
     ru: {
       title: 'Альгинатная маска к массажу лица Прага | Massage 4 Beauty',
-      desc: 'Альгинатная маска как дополнение к массажу лица в Праге 4. Снимает отёчность и покраснения, выравнивает тон, глубоко увлажняет и успокаивает кожу. 15 минут, 250 Kč.',
+      desc: 'Альгинатная маска как дополнение к массажу лица в Праге 4. Снимает отёчность и покраснения, выравнивает тон, глубоко увлажняет и успокаивает кожу. {{min}} минут, {{price_}} Kč.',
       ogTitle: 'Альгинатная маска Прага | Massage 4 Beauty',
-      ogDesc: 'Альгинатная маска к массажу лица в Праге 4 - увлажнение и спокойная кожа. 15 минут, 250 Kč.'
+      ogDesc: 'Альгинатная маска к массажу лица в Праге 4 - увлажнение и спокойная кожа. {{min}} минут, {{price_}} Kč.'
     }
   },
 
@@ -50,7 +50,7 @@ module.exports = {
       lead: 'Patnáct minut navíc, které masáž obličeje krásně dokončí. Alginátová maska zmírní otoky a zarudnutí, sjednotí tón pleti, hloubkově ji hydratuje a zklidní.',
       photoAlt: 'Alginátová maska ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Alginátová maska - závěr masáže obličeje.',
-      factDurationV: '15 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je alginátová maska',
@@ -91,7 +91,7 @@ module.exports = {
       h2Price: 'Cena alginátové masky',
       priceName: 'Alginátová maska · přidejte k masáži',
       priceDesc: 'Doplněk k masáži obličeje. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '15 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -112,7 +112,7 @@ module.exports = {
       lead: 'Fifteen extra minutes that round off a facial massage beautifully. The alginate mask reduces puffiness and redness, evens out skin tone, deeply hydrates and soothes the skin.',
       photoAlt: 'Alginate mask at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Alginate mask - the finish of a facial massage.',
-      factDurationV: '15 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What an alginate mask is',
@@ -153,7 +153,7 @@ module.exports = {
       h2Price: 'Price of the alginate mask',
       priceName: 'Alginate mask · add to your massage',
       priceDesc: 'An add-on to a facial massage. The price is final - we are not VAT payers.',
-      priceMin: '15 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -174,7 +174,7 @@ module.exports = {
       lead: 'Пятнадцать минут, которые красиво завершают массаж лица. Альгинатная маска снимает отёчность и покраснения, выравнивает тон, глубоко увлажняет и успокаивает кожу.',
       photoAlt: 'Альгинатная маска в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Альгинатная маска - завершение массажа лица.',
-      factDurationV: '15 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое альгинатная маска',
@@ -215,7 +215,7 @@ module.exports = {
       h2Price: 'Цена альгинатной маски',
       priceName: 'Альгинатная маска · добавьте к массажу',
       priceDesc: 'Дополнение к массажу лица. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '15 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

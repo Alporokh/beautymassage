@@ -1,7 +1,7 @@
 /* Lymfatická masáž obličeje. Keywords: lymfatická masáž obličeje,
    lymfatická masáž obličeje praha, lymfodrenáž obličeje, lymfatická masáž obličeje postup
 
-   Cena 1 000 Kč / 45 min potvrzena klientkou 2026-08-23. */
+   Cena a délka: data/services.json (editovat v /admin/). */
 module.exports = {
   slug: 'lymfaticka-masaz-obliceje',
   hero: '02-lymfaticka-masaz-obliceje-photo.webp',
@@ -16,21 +16,21 @@ module.exports = {
   meta: {
     cs: {
       title: 'Lymfatická masáž obličeje Praha - lymfodrenáž | Massage 4 Beauty',
-      desc: 'Lymfatická masáž obličeje v Praze 4. Lymfodrenáž obličeje proti otokům a váčkům pod očima - 45 minut za 1 000 Kč. Postup, účinky a online rezervace.',
+      desc: 'Lymfatická masáž obličeje v Praze 4. Lymfodrenáž obličeje proti otokům a váčkům pod očima - {{min}} minut za {{price}} Kč. Postup, účinky a online rezervace.',
       ogTitle: 'Lymfatická masáž obličeje Praha | Massage 4 Beauty',
-      ogDesc: 'Lymfodrenáž obličeje v Praze 4 - proti otokům a váčkům pod očima. 45 minut za 1 000 Kč.'
+      ogDesc: 'Lymfodrenáž obličeje v Praze 4 - proti otokům a váčkům pod očima. {{min}} minut za {{price}} Kč.'
     },
     en: {
       title: "Lymphatic Drainage Massage Face Prague | Massage 4 Beauty",
-      desc: "Facial lymphatic drainage in Prague 4 - clears puffiness and under-eye bags and sharpens the contours. 45 minutes, 1 000 CZK.",
+      desc: "Facial lymphatic drainage in Prague 4 - clears puffiness and under-eye bags and sharpens the contours. {{min}} minutes, {{price}} CZK.",
       ogTitle: "Lymphatic Drainage Massage Face Prague | Massage 4 Beauty",
-      ogDesc: "Facial lymphatic drainage in Prague 4 - clears puffiness and under-eye bags and sharpens the contours. 45 minutes, 1 000 CZK."
+      ogDesc: "Facial lymphatic drainage in Prague 4 - clears puffiness and under-eye bags and sharpens the contours. {{min}} minutes, {{price}} CZK."
     },
     ru: {
       title: "Лимфодренажный массаж лица Прага | Massage 4 Beauty",
-      desc: "Лимфодренажный массаж лица в Праге 4 - снимает отёки и мешки под глазами, возвращает чёткий контур. 45 минут, 1 000 Kč.",
+      desc: "Лимфодренажный массаж лица в Праге 4 - снимает отёки и мешки под глазами, возвращает чёткий контур. {{min}} минут, {{price}} Kč.",
       ogTitle: "Лимфодренажный массаж лица Прага | Massage 4 Beauty",
-      ogDesc: "Лимфодренажный массаж лица в Праге 4 - снимает отёки и мешки под глазами, возвращает чёткий контур. 45 минут, 1 000 Kč."
+      ogDesc: "Лимфодренажный массаж лица в Праге 4 - снимает отёки и мешки под глазами, возвращает чёткий контур. {{min}} минут, {{price}} Kč."
     }
   },
 
@@ -49,7 +49,7 @@ module.exports = {
       lead: 'Nejjemnější ze všech masáží obličeje. Odvede zadrženou vodu, zmenší váčky pod očima a vrátí obličeji ostré kontury - často už během jediného ošetření.',
       photoAlt: 'Lymfatická masáž obličeje ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Lymfodrenáž obličeje - velmi jemné tahy k mízním uzlinám.',
-      factDurationV: '45 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je lymfatická masáž obličeje',
@@ -91,7 +91,7 @@ module.exports = {
       h2Price: 'Cena lymfatické masáže obličeje',
       priceName: 'Lymfatická masáž obličeje',
       priceDesc: 'Ruční lymfodrenáž obličeje, krku a očního okolí. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -114,7 +114,7 @@ module.exports = {
       lead: 'The gentlest of all facial massages. It carries away retained water, reduces under-eye bags and gives the face its sharp contours back - often within a single treatment.',
       photoAlt: 'Facial lymphatic massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Facial lymphatic drainage - very light strokes towards the lymph nodes.',
-      factDurationV: '45 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What facial lymphatic massage is',
@@ -156,7 +156,7 @@ module.exports = {
       h2Price: 'Price of facial lymphatic massage',
       priceName: 'Facial lymphatic massage',
       priceDesc: 'Manual drainage of face, neck and eye area. The price is final - we are not VAT payers.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -179,7 +179,7 @@ module.exports = {
       lead: 'Самый мягкий из всех массажей лица. Выводит задержанную жидкость, уменьшает мешки под глазами и возвращает лицу чёткие контуры - часто уже за одну процедуру.',
       photoAlt: 'Лимфодренажный массаж лица в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Лимфодренаж лица - очень лёгкие движения к лимфоузлам.',
-      factDurationV: '45 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое лимфодренаж лица',
@@ -221,7 +221,7 @@ module.exports = {
       h2Price: 'Цена лимфодренажа лица',
       priceName: 'Лимфодренажный массаж лица',
       priceDesc: 'Ручной лимфодренаж лица, шеи и области глаз. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '45 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

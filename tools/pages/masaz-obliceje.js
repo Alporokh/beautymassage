@@ -11,26 +11,27 @@ module.exports = {
   group: 'face',
   price: 1600,
   minutes: 60,
+  priceId: 'autorska-masaz-obliceje', // price and minutes come from this service in data/services.json
   related: ['autorska-masaz-obliceje', 'myofascialni-masaz-obliceje', 'liftingova-masaz-obliceje', 'bukalni-masaz'],
 
   meta: {
     cs: {
       title: 'Masáž obličeje Praha - omlazení bez injekcí | Massage 4 Beauty',
-      desc: 'Masáž obličeje a dekoltu v Praze 4. Neinvazivní omlazení obličeje proti vráskám - 60 minut za 1 600 Kč. Účinky, průběh, ceník a online rezervace.',
+      desc: 'Masáž obličeje a dekoltu v Praze 4. Neinvazivní omlazení obličeje proti vráskám - {{min}} minut za {{price}} Kč. Účinky, průběh, ceník a online rezervace.',
       ogTitle: 'Masáž obličeje Praha - neinvazivní omlazení | Massage 4 Beauty',
-      ogDesc: 'Masáž obličeje, krku a dekoltu v Praze 4. Omlazení bez injekcí - 60 minut za 1 600 Kč.'
+      ogDesc: 'Masáž obličeje, krku a dekoltu v Praze 4. Omlazení bez injekcí - {{min}} minut za {{price}} Kč.'
     },
     en: {
       title: "Facial Massage Prague - anti-aging, no needles | Massage 4 Beauty",
-      desc: "Facial massage in Prague 4. Anti-aging facial without injections - 60 minutes, 1 600 CZK. Effects, what happens in a session and online booking.",
+      desc: "Facial massage in Prague 4. Anti-aging facial without injections - {{min}} minutes, {{price}} CZK. Effects, what happens in a session and online booking.",
       ogTitle: "Facial Massage Prague - anti-aging, no needles | Massage 4 Beauty",
-      ogDesc: "Facial massage in Prague 4. Anti-aging facial without injections - 60 minutes, 1 600 CZK. Effects, what happens in a session and online booking."
+      ogDesc: "Facial massage in Prague 4. Anti-aging facial without injections - {{min}} minutes, {{price}} CZK. Effects, what happens in a session and online booking."
     },
     ru: {
       title: "Массаж лица Прага - антивозрастной уход | Massage 4 Beauty",
-      desc: "Массаж лица и декольте в Праге 4. Антивозрастной массаж лица без инъекций - 60 минут, 1 600 Kč. Эффект, ход процедуры и запись онлайн.",
+      desc: "Массаж лица и декольте в Праге 4. Антивозрастной массаж лица без инъекций - {{min}} минут, {{price}} Kč. Эффект, ход процедуры и запись онлайн.",
       ogTitle: "Массаж лица Прага - антивозрастной уход | Massage 4 Beauty",
-      ogDesc: "Массаж лица и декольте в Праге 4. Антивозрастной массаж лица без инъекций - 60 минут, 1 600 Kč. Эффект, ход процедуры и запись онлайн."
+      ogDesc: "Массаж лица и декольте в Праге 4. Антивозрастной массаж лица без инъекций - {{min}} минут, {{price}} Kč. Эффект, ход процедуры и запись онлайн."
     }
   },
 
@@ -49,7 +50,7 @@ module.exports = {
       lead: 'Hluboká vícevrstvá péče o obličej, krk, dekolt a hlavu. Uvolní mimické napětí, vyhladí vrásky a vrátí pleti tonus - bez injekcí a bez rekonvalescence.',
       photoAlt: 'Omlazující masáž obličeje ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Masáž obličeje, krku, dekoltu a hlavy.',
-      factDurationV: '60 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je masáž obličeje',
@@ -91,11 +92,11 @@ module.exports = {
       h2Price: 'Cena masáže obličeje',
       priceName: 'Autorská masáž od Liudmyly - krk, dekolt, obličej a hlava',
       priceDesc: 'Kompletní ošetření všech vrstev. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
-        { q: 'Kolik stojí masáž obličeje v Praze?', a: 'Autorská masáž obličeje, krku, dekoltu a hlavy stojí 1 600 Kč za 60 minut. Kratší cílené masáže obličeje začínají na 800 Kč.' },
+        { q: 'Kolik stojí masáž obličeje v Praze?', a: 'Autorská masáž obličeje, krku, dekoltu a hlavy stojí {{price}} Kč za {{min}} minut. Kratší cílené masáže obličeje začínají na {{price:bukalni-masaz}} Kč.' },
         { q: 'Pomůže masáž obličeje proti vráskám?', a: 'Ano, u mimických vrásek. Masáž uvolní stažené mimické svaly, které vrásku drží, a zlepší prokrvení pleti. Hluboké statické vrásky masáž nevymaže, ale výrazně zjemní.' },
         { q: 'Jak rychle uvidím výsledek?', a: 'Rozjasnění pleti a odtok otoků jsou vidět hned po prvním ošetření. Na zpevnění oválu obličeje je potřeba série, obvykle 6 až 10 masáží.' },
         { q: 'Jak často chodit na masáž obličeje?', a: 'Pro viditelnou změnu doporučuji sérii jednou týdně po dobu 6 až 10 týdnů. Poté stačí jedna udržovací masáž měsíčně.' },
@@ -114,7 +115,7 @@ module.exports = {
       lead: 'Deep, multi-layered care for the face, neck, décolleté and head. It releases the tension held in your expression, softens lines and brings tone back to the skin - no needles, no downtime.',
       photoAlt: 'Rejuvenating facial massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Massage of the face, neck, décolleté and head.',
-      factDurationV: '60 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What facial massage is',
@@ -156,11 +157,11 @@ module.exports = {
       h2Price: 'Price of facial massage',
       priceName: 'Signature Massage by Liudmyla - neck, décolleté, face and head',
       priceDesc: 'A complete treatment of every layer. The price is final - we are not VAT payers.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
-        { q: 'How much does facial massage cost in Prague?', a: 'The signature massage of the face, neck, décolleté and head is 1 600 CZK for 60 minutes. Shorter targeted facial massages start at 800 CZK.' },
+        { q: 'How much does facial massage cost in Prague?', a: 'The signature massage of the face, neck, décolleté and head is {{price}} CZK for {{min}} minutes. Shorter targeted facial massages start at {{price:bukalni-masaz}} CZK.' },
         { q: 'Does facial massage help with wrinkles?', a: 'Yes, with expression lines. The massage releases the tightened muscles holding the line and improves circulation. It will not erase deep static wrinkles, but it softens them considerably.' },
         { q: 'How quickly will I see a result?', a: 'Brightness and reduced puffiness are visible straight after the first treatment. Firming the jawline needs a course, usually 6 to 10 sessions.' },
         { q: 'How often should I come?', a: 'For visible change I recommend once a week for 6 to 10 weeks. After that one maintenance massage a month is enough.' },
@@ -179,7 +180,7 @@ module.exports = {
       lead: 'Глубокий многослойный уход за лицом, шеей, декольте и головой. Снимает мимическое напряжение, разглаживает морщины и возвращает коже тонус - без инъекций и без восстановительного периода.',
       photoAlt: 'Омолаживающий массаж лица в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Массаж лица, шеи, декольте и головы.',
-      factDurationV: '60 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое массаж лица',
@@ -221,11 +222,11 @@ module.exports = {
       h2Price: 'Цена массажа лица',
       priceName: 'Авторский массаж от Людмилы - шея, декольте, лицо и голова',
       priceDesc: 'Полная проработка всех слоёв. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '60 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [
-        { q: 'Сколько стоит массаж лица в Праге?', a: 'Авторский массаж лица, шеи, декольте и головы стоит 1 600 Kč за 60 минут. Более короткие точечные массажи лица начинаются от 800 Kč.' },
+        { q: 'Сколько стоит массаж лица в Праге?', a: 'Авторский массаж лица, шеи, декольте и головы стоит {{price}} Kč за {{min}} минут. Более короткие точечные массажи лица начинаются от {{price:bukalni-masaz}} Kč.' },
         { q: 'Помогает ли массаж лица от морщин?', a: 'Да, от мимических. Массаж расслабляет зажатые мышцы, которые держат морщину, и улучшает кровообращение. Глубокие статические морщины он не уберёт, но заметно смягчит.' },
         { q: 'Как быстро будет виден результат?', a: 'Сияние кожи и уменьшение отёков видны сразу после первой процедуры. Для укрепления овала нужен курс, обычно 6–10 сеансов.' },
         { q: 'Как часто ходить на массаж лица?', a: 'Для заметного результата рекомендую раз в неделю в течение 6–10 недель. Затем достаточно одной поддерживающей процедуры в месяц.' },

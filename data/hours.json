@@ -1,0 +1,12 @@
+{
+  "_comment": "Opening hours. null = closed. The ONLY place to change them: tools/build.js writes them into content.js (all 3 languages), the homepage schema and llms.txt. Edited by /admin/.",
+  "days": {
+    "mon": null,
+    "tue": null,
+    "wed": ["09:00", "20:00"],
+    "thu": ["09:00", "20:00"],
+    "fri": ["09:00", "20:00"],
+    "sat": ["10:00", "17:00"],
+    "sun": ["10:00", "17:00"]
+  }
+}

@@ -14,22 +14,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Masáž zad a šíje Praha - 700 Kč / 30 min | Massage 4 Beauty',
-      desc: 'Hloubková masáž zad a šíje v Praze 4. Úleva od bolesti zad od sezení u počítače - 30 minut za 700 Kč. Kolik stojí, jak často chodit a online rezervace.',
-      ogTitle: 'Masáž zad a šíje Praha - 700 Kč / 30 min | Massage 4 Beauty',
-      ogDesc: 'Hloubková masáž zad a šíje v Praze 4 - úleva od ztuhlých ramen. 700 Kč za 30 minut.'
+      title: 'Masáž zad a šíje Praha - {{price_}} Kč / {{min}} min | Massage 4 Beauty',
+      desc: 'Hloubková masáž zad a šíje v Praze 4. Úleva od bolesti zad od sezení u počítače - {{min}} minut za {{price_}} Kč. Kolik stojí, jak často chodit a online rezervace.',
+      ogTitle: 'Masáž zad a šíje Praha - {{price_}} Kč / {{min}} min | Massage 4 Beauty',
+      ogDesc: 'Hloubková masáž zad a šíje v Praze 4 - úleva od ztuhlých ramen. {{price_}} Kč za {{min}} minut.'
     },
     en: {
       title: "Back Massage Prague - deep tissue | Massage 4 Beauty",
-      desc: "Back and neck massage in Prague 4. Deep tissue relief for desk-work tension between the shoulder blades - 30 minutes, 700 CZK.",
+      desc: "Back and neck massage in Prague 4. Deep tissue relief for desk-work tension between the shoulder blades - {{min}} minutes, {{price_}} CZK.",
       ogTitle: "Back Massage Prague - deep tissue | Massage 4 Beauty",
-      ogDesc: "Back and neck massage in Prague 4. Deep tissue relief for desk-work tension between the shoulder blades - 30 minutes, 700 CZK."
+      ogDesc: "Back and neck massage in Prague 4. Deep tissue relief for desk-work tension between the shoulder blades - {{min}} minutes, {{price_}} CZK."
     },
     ru: {
       title: "Массаж спины Прага | Massage 4 Beauty",
-      desc: "Массаж спины и шеи в Праге 4. Глубокая проработка напряжения от сидячей работы - 30 минут, 700 Kč. Запись онлайн.",
+      desc: "Массаж спины и шеи в Праге 4. Глубокая проработка напряжения от сидячей работы - {{min}} минут, {{price_}} Kč. Запись онлайн.",
       ogTitle: "Массаж спины Прага | Massage 4 Beauty",
-      ogDesc: "Массаж спины и шеи в Праге 4. Глубокая проработка напряжения от сидячей работы - 30 минут, 700 Kč. Запись онлайн."
+      ogDesc: "Массаж спины и шеи в Праге 4. Глубокая проработка напряжения от сидячей работы - {{min}} минут, {{price_}} Kč. Запись онлайн."
     }
   },
 
@@ -48,7 +48,7 @@ module.exports = {
       lead: 'Cílená hloubková masáž tam, kde to bolí nejvíc - mezi lopatkami, v ramenou a v krční páteři. Nejrychlejší úleva od dne stráveného u počítače.',
       photoAlt: 'Hloubková masáž zad a šíje ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Masáž zad - práce s trapézovým svalem a mezilopatkovou oblastí.',
-      factDurationV: '30 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je masáž zad',
@@ -90,11 +90,11 @@ module.exports = {
       h2Price: 'Cena masáže zad',
       priceName: 'Masáž zad',
       priceDesc: 'Cílená hloubková masáž horní části zad, ramen a šíje. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '30 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
-        { q: 'Kolik stojí masáž zad?', a: 'Masáž zad stojí 700 Kč za 30 minut. Pokud chcete propracovat celé tělo, doporučuji klasickou masáž za 1 300 Kč.' },
+        { q: 'Kolik stojí masáž zad?', a: 'Masáž zad stojí {{price_}} Kč za {{min}} minut. Pokud chcete propracovat celé tělo, doporučuji klasickou masáž za {{price:klasicka-masaz}} Kč.' },
         { q: 'Jak často chodit na masáž zad?', a: 'Při sedavém zaměstnání a trvalém napětí je ideální jednou za dva až tři týdny. Pokud vás záda akutně bolí, začněte sérií jednou týdně po dobu měsíce.' },
         { q: 'Bolí hloubková masáž zad?', a: 'Tlak na ztvrdlá místa může být nepříjemný, ale nikdy nesmí být ostrý ani vyrážet dech. Intenzitu průběžně ladíme - stačí říct.' },
         { q: 'Můžu být po masáži rozbolavělý?', a: 'Ano, den po hloubkové masáži mohou být svaly citlivé podobně jako po cvičení. Do dvou dnů to odezní. Pomůže teplo a dostatek vody.' },
@@ -113,7 +113,7 @@ module.exports = {
       lead: 'Targeted deep massage exactly where it hurts most - between the shoulder blades, in the shoulders and along the cervical spine. The fastest relief from a day spent at a computer.',
       photoAlt: 'Deep back and neck massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Back massage - working the trapezius and the area between the shoulder blades.',
-      factDurationV: '30 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What back massage is',
@@ -155,11 +155,11 @@ module.exports = {
       h2Price: 'Price of back massage',
       priceName: 'Back massage',
       priceDesc: 'Targeted deep massage of the upper back, shoulders and neck. The price is final - we are not VAT payers.',
-      priceMin: '30 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
-        { q: 'How much does a back massage cost?', a: 'Back massage is 700 CZK for 30 minutes. If you want the whole body worked, I recommend the classic massage at 1 300 CZK.' },
+        { q: 'How much does a back massage cost?', a: 'Back massage is {{price_}} CZK for {{min}} minutes. If you want the whole body worked, I recommend the classic massage at {{price:klasicka-masaz}} CZK.' },
         { q: 'How often should I have a back massage?', a: 'With desk work and constant tension, once every two to three weeks is ideal. If your back hurts acutely, start with a weekly course for a month.' },
         { q: 'Does deep back massage hurt?', a: 'Pressure on hardened spots can be uncomfortable, but it must never be sharp or take your breath away. We tune the intensity as we go - just say the word.' },
         { q: 'Can I be sore afterwards?', a: 'Yes, the day after a deep massage the muscles can feel tender, much like after exercise. It passes within two days. Warmth and plenty of water help.' },
@@ -178,7 +178,7 @@ module.exports = {
       lead: 'Точечный глубокий массаж именно там, где болит сильнее всего - между лопатками, в плечах и в шейном отделе. Самое быстрое облегчение после дня за компьютером.',
       photoAlt: 'Глубокий массаж спины и шеи в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Массаж спины - работа с трапециевидной мышцей и межлопаточной областью.',
-      factDurationV: '30 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое массаж спины',
@@ -220,11 +220,11 @@ module.exports = {
       h2Price: 'Цена массажа спины',
       priceName: 'Массаж спины',
       priceDesc: 'Точечный глубокий массаж верхней части спины, плеч и шеи. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '30 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [
-        { q: 'Сколько стоит массаж спины?', a: 'Массаж спины и шеи стоит 700 Kč за 30 минут. Если нужно проработать и поясницу, рекомендую сразу массаж всего тела за 1 300 Kč.' },
+        { q: 'Сколько стоит массаж спины?', a: 'Массаж спины и шеи стоит {{price_}} Kč за {{min}} минут. Если нужно проработать и поясницу, рекомендую сразу массаж всего тела за {{price:klasicka-masaz}} Kč.' },
         { q: 'Как часто ходить на массаж спины?', a: 'При сидячей работе и постоянном напряжении оптимально раз в две-три недели. Если спина болит остро, начните с курса раз в неделю в течение месяца.' },
         { q: 'Больно ли делать глубокий массаж спины?', a: 'Давление на затвердевшие участки может быть неприятным, но никогда не должно быть острым или перехватывать дыхание. Интенсивность настраиваем по ходу - достаточно сказать.' },
         { q: 'Может ли после массажа болеть?', a: 'Да, на следующий день мышцы могут быть чувствительными, как после тренировки. Проходит за два дня. Помогают тепло и достаточное количество воды.' },

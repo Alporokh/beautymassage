@@ -1,7 +1,7 @@
 /* Reflexní masáž chodidel. Keywords: reflexní masáž chodidel praha,
    reflexologie chodidel, masáž chodidel, reflexní masáž nohou
 
-   Cena 600 Kč / 30 min podle ceníku v content.js. */
+   Cena a délka: data/services.json (editovat v /admin/). */
 module.exports = {
   slug: 'reflexni-masaz-chodidel',
   hero: '28-reflexni-masaz-chodidel-photo.webp',
@@ -15,22 +15,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Reflexní masáž chodidel Praha - 600 Kč | Massage 4 Beauty',
-      desc: 'Reflexní masáž chodidel v Praze 4. Působení na reflexní body a zóny chodidel podporuje regeneraci a celkové uvolnění. 30 minut za 600 Kč, online rezervace.',
+      title: 'Reflexní masáž chodidel Praha - {{price_}} Kč | Massage 4 Beauty',
+      desc: 'Reflexní masáž chodidel v Praze 4. Působení na reflexní body a zóny chodidel podporuje regeneraci a celkové uvolnění. {{min}} minut za {{price_}} Kč, online rezervace.',
       ogTitle: 'Reflexní masáž chodidel Praha | Massage 4 Beauty',
-      ogDesc: 'Reflexní masáž chodidel v Praze 4 - regenerace a hluboké uvolnění. 30 minut za 600 Kč.'
+      ogDesc: 'Reflexní masáž chodidel v Praze 4 - regenerace a hluboké uvolnění. {{min}} minut za {{price_}} Kč.'
     },
     en: {
       title: 'Reflexology Foot Massage Prague | Massage 4 Beauty',
-      desc: 'Reflexology foot massage in Prague 4. Working on reflex points and zones of the feet supports regeneration and overall relaxation. 30 minutes, 600 CZK. Book online.',
+      desc: 'Reflexology foot massage in Prague 4. Working on reflex points and zones of the feet supports regeneration and overall relaxation. {{min}} minutes, {{price_}} CZK. Book online.',
       ogTitle: 'Reflexology Foot Massage Prague | Massage 4 Beauty',
-      ogDesc: 'Reflexology foot massage in Prague 4 - regeneration and deep relaxation. 30 minutes, 600 CZK.'
+      ogDesc: 'Reflexology foot massage in Prague 4 - regeneration and deep relaxation. {{min}} minutes, {{price_}} CZK.'
     },
     ru: {
       title: 'Рефлекторный массаж стоп Прага | Massage 4 Beauty',
-      desc: 'Рефлекторный массаж стоп в Праге 4. Воздействие на рефлекторные точки и зоны стоп поддерживает восстановление и общее расслабление. 30 минут, 600 Kč. Запись онлайн.',
+      desc: 'Рефлекторный массаж стоп в Праге 4. Воздействие на рефлекторные точки и зоны стоп поддерживает восстановление и общее расслабление. {{min}} минут, {{price_}} Kč. Запись онлайн.',
       ogTitle: 'Рефлекторный массаж стоп Прага | Massage 4 Beauty',
-      ogDesc: 'Рефлекторный массаж стоп в Праге 4 - восстановление и глубокое расслабление. 30 минут, 600 Kč.'
+      ogDesc: 'Рефлекторный массаж стоп в Праге 4 - восстановление и глубокое расслабление. {{min}} минут, {{price_}} Kč.'
     }
   },
 
@@ -49,7 +49,7 @@ module.exports = {
       lead: 'Technika působení na biologicky aktivní body a zóny chodidel, které jsou spojené s vnitřními orgány a soustavami těla. Jejich stimulace podporuje přirozenou regeneraci a celkové uvolnění.',
       photoAlt: 'Reflexní masáž chodidel ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Reflexní masáž chodidel - práce s reflexními zónami.',
-      factDurationV: '30 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je reflexní masáž chodidel',
@@ -90,7 +90,7 @@ module.exports = {
       h2Price: 'Cena reflexní masáže chodidel',
       priceName: 'Reflexní masáž chodidel',
       priceDesc: 'Masáž reflexních bodů a zón chodidel. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '30 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -112,7 +112,7 @@ module.exports = {
       lead: 'A technique working on biologically active points and zones of the feet linked to the internal organs and body systems. Stimulating them supports natural regeneration and overall relaxation.',
       photoAlt: 'Reflexology foot massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Reflexology foot massage - working with the reflex zones.',
-      factDurationV: '30 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What reflexology foot massage is',
@@ -153,7 +153,7 @@ module.exports = {
       h2Price: 'Price of reflexology foot massage',
       priceName: 'Reflexology Foot Massage',
       priceDesc: 'Massage of the reflex points and zones of the feet. The price is final - we are not VAT payers.',
-      priceMin: '30 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -175,7 +175,7 @@ module.exports = {
       lead: 'Техника воздействия на биологически активные точки и зоны стоп, которые связаны с внутренними органами и системами организма. Их стимуляция поддерживает естественное восстановление и общее расслабление.',
       photoAlt: 'Рефлекторный массаж стоп в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Рефлекторный массаж стоп - работа с рефлекторными зонами.',
-      factDurationV: '30 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое рефлекторный массаж стоп',
@@ -216,7 +216,7 @@ module.exports = {
       h2Price: 'Цена рефлекторного массажа стоп',
       priceName: 'Рефлекторный массаж стоп',
       priceDesc: 'Массаж рефлекторных точек и зон стоп. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '30 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

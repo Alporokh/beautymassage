@@ -1,7 +1,7 @@
 /* Sportovní masáž. Keywords: sportovní masáž praha, sportovní masáž praha 4,
    masáž po tréninku, regenerační masáž svalů, masáž pro sportovce
 
-   Cena 1 600 Kč / 60 min podle ceníku v content.js. */
+   Cena a délka: data/services.json (editovat v /admin/). */
 module.exports = {
   slug: 'sportovni-masaz',
   hero: '20-sportovni-masaz-photo.webp',
@@ -15,22 +15,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Sportovní masáž Praha - 1 600 Kč | Massage 4 Beauty',
-      desc: 'Sportovní masáž v Praze 4. Regenerace svalů po zátěži a tréninku, uvolnění napětí a menší bolestivost. 60 minut za 1 600 Kč, online rezervace.',
+      title: 'Sportovní masáž Praha - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Sportovní masáž v Praze 4. Regenerace svalů po zátěži a tréninku, uvolnění napětí a menší bolestivost. {{min}} minut za {{price}} Kč, online rezervace.',
       ogTitle: 'Sportovní masáž Praha | Massage 4 Beauty',
-      ogDesc: 'Regenerace svalů po tréninku v Praze 4 - uvolnění napětí a rychlejší zotavení. 60 minut za 1 600 Kč.'
+      ogDesc: 'Regenerace svalů po tréninku v Praze 4 - uvolnění napětí a rychlejší zotavení. {{min}} minut za {{price}} Kč.'
     },
     en: {
-      title: 'Sports Massage Prague - 1 600 CZK | Massage 4 Beauty',
-      desc: 'Sports massage in Prague 4. Muscle recovery after exertion and training: releases tension, eases soreness and speeds up recovery. 60 minutes, 1 600 CZK.',
+      title: 'Sports Massage Prague - {{price}} CZK | Massage 4 Beauty',
+      desc: 'Sports massage in Prague 4. Muscle recovery after exertion and training: releases tension, eases soreness and speeds up recovery. {{min}} minutes, {{price}} CZK.',
       ogTitle: 'Sports Massage Prague | Massage 4 Beauty',
-      ogDesc: 'Muscle recovery after training in Prague 4 - less tension, faster recovery. 60 minutes, 1 600 CZK.'
+      ogDesc: 'Muscle recovery after training in Prague 4 - less tension, faster recovery. {{min}} minutes, {{price}} CZK.'
     },
     ru: {
-      title: 'Спортивный массаж Прага - 1 600 Kč | Massage 4 Beauty',
-      desc: 'Спортивный массаж в Праге 4. Восстановление мышц после нагрузок и тренировок: снимает напряжение и болезненность, ускоряет восстановление. 60 минут, 1 600 Kč.',
+      title: 'Спортивный массаж Прага - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Спортивный массаж в Праге 4. Восстановление мышц после нагрузок и тренировок: снимает напряжение и болезненность, ускоряет восстановление. {{min}} минут, {{price}} Kč.',
       ogTitle: 'Спортивный массаж Прага | Massage 4 Beauty',
-      ogDesc: 'Восстановление мышц после тренировок в Праге 4 - меньше напряжения, быстрее восстановление. 60 минут, 1 600 Kč.'
+      ogDesc: 'Восстановление мышц после тренировок в Праге 4 - меньше напряжения, быстрее восстановление. {{min}} минут, {{price}} Kč.'
     }
   },
 
@@ -49,7 +49,7 @@ module.exports = {
       lead: 'Regenerace svalů po fyzické zátěži a intenzivním tréninku. Masáž uvolní napětí, zmírní bolestivost a pomůže tělu rychleji se zotavit.',
       photoAlt: 'Sportovní masáž lýtka ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Sportovní masáž - práce s lýtkovým svalem.',
-      factDurationV: '60 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je sportovní masáž',
@@ -91,7 +91,7 @@ module.exports = {
       h2Price: 'Cena sportovní masáže',
       priceName: 'Sportovní masáž',
       priceDesc: 'Regenerační masáž svalů po zátěži. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -113,7 +113,7 @@ module.exports = {
       lead: 'Muscle recovery after physical exertion and intense training. The massage releases tension, eases soreness and helps the body recover faster.',
       photoAlt: 'Sports massage of the calf at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Sports massage - working on the calf muscle.',
-      factDurationV: '60 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What sports massage is',
@@ -155,7 +155,7 @@ module.exports = {
       h2Price: 'Price of sports massage',
       priceName: 'Sports Massage',
       priceDesc: 'Muscle recovery massage after exertion. The price is final - we are not VAT payers.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -177,7 +177,7 @@ module.exports = {
       lead: 'Восстановление мышц после физических нагрузок и интенсивных тренировок. Массаж снимает напряжение, уменьшает болезненность и помогает телу быстрее восстановиться.',
       photoAlt: 'Спортивный массаж икроножной мышцы в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Спортивный массаж - работа с икроножной мышцей.',
-      factDurationV: '60 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое спортивный массаж',
@@ -219,7 +219,7 @@ module.exports = {
       h2Price: 'Цена спортивного массажа',
       priceName: 'Спортивный массаж',
       priceDesc: 'Восстанавливающий массаж мышц после нагрузок. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '60 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

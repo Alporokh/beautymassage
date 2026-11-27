@@ -1,7 +1,7 @@
 /* Gua Sha masáž obličeje. Keywords: gua sha masáž obličeje, gua sha praha,
    masáž kamenem gua sha, gua sha lymfodrenáž
 
-   Cena 800 Kč / 45 min podle ceníku v content.js. */
+   Cena a délka: data/services.json (editovat v /admin/). */
 module.exports = {
   slug: 'gua-sha-masaz-obliceje',
   hero: '05-gua-sha-masaz-obliceje-photo.webp',
@@ -15,22 +15,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Gua Sha masáž obličeje Praha - 800 Kč | Massage 4 Beauty',
-      desc: 'Gua Sha masáž obličeje v Praze 4. Drenážní a konturovací rituál kamenem - uvolní napětí, odvede otoky a sjednotí tón pleti. 45 minut za 800 Kč.',
+      title: 'Gua Sha masáž obličeje Praha - {{price_}} Kč | Massage 4 Beauty',
+      desc: 'Gua Sha masáž obličeje v Praze 4. Drenážní a konturovací rituál kamenem - uvolní napětí, odvede otoky a sjednotí tón pleti. {{min}} minut za {{price_}} Kč.',
       ogTitle: 'Gua Sha masáž obličeje Praha | Massage 4 Beauty',
-      ogDesc: 'Drenážní a konturovací masáž obličeje kamenem Gua Sha v Praze 4. 45 minut za 800 Kč.'
+      ogDesc: 'Drenážní a konturovací masáž obličeje kamenem Gua Sha v Praze 4. {{min}} minut za {{price_}} Kč.'
     },
     en: {
       title: 'Gua Sha Facial Massage Prague | Massage 4 Beauty',
-      desc: 'Gua Sha facial massage in Prague 4. A draining, contouring ritual with a stone - releases tension, reduces puffiness and evens out skin tone. 45 minutes, 800 CZK.',
+      desc: 'Gua Sha facial massage in Prague 4. A draining, contouring ritual with a stone - releases tension, reduces puffiness and evens out skin tone. {{min}} minutes, {{price_}} CZK.',
       ogTitle: 'Gua Sha Facial Massage Prague | Massage 4 Beauty',
-      ogDesc: 'A draining, contouring Gua Sha facial in Prague 4. 45 minutes, 800 CZK.'
+      ogDesc: 'A draining, contouring Gua Sha facial in Prague 4. {{min}} minutes, {{price_}} CZK.'
     },
     ru: {
       title: 'Массаж лица гуаша Прага | Massage 4 Beauty',
-      desc: 'Массаж лица гуаша в Праге 4. Дренажный и контурирующий ритуал камнем - снимает напряжение, уменьшает отёки и выравнивает тон кожи. 45 минут, 800 Kč.',
+      desc: 'Массаж лица гуаша в Праге 4. Дренажный и контурирующий ритуал камнем - снимает напряжение, уменьшает отёки и выравнивает тон кожи. {{min}} минут, {{price_}} Kč.',
       ogTitle: 'Массаж лица гуаша Прага | Massage 4 Beauty',
-      ogDesc: 'Дренажный и контурирующий массаж лица гуаша в Праге 4. 45 минут, 800 Kč.'
+      ogDesc: 'Дренажный и контурирующий массаж лица гуаша в Праге 4. {{min}} минут, {{price_}} Kč.'
     }
   },
 
@@ -49,7 +49,7 @@ module.exports = {
       lead: 'Drenážní a konturovací rituál s hladkým kamenem. Uvolní napětí v obličeji, pomůže odvést otoky a zlepší tonus pleti tradičními technikami Gua Sha.',
       photoAlt: 'Gua Sha masáž obličeje ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Gua Sha masáž obličeje - drenážní tahy kamenem.',
-      factDurationV: '45 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je Gua Sha masáž obličeje',
@@ -91,7 +91,7 @@ module.exports = {
       h2Price: 'Cena masáže Gua Sha',
       priceName: 'Gua Sha masáž obličeje',
       priceDesc: 'Drenážní a konturovací masáž obličeje kamenem. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -113,7 +113,7 @@ module.exports = {
       lead: 'A draining, contouring ritual with a smooth stone. It releases tension in the face, helps clear puffiness and improves skin tone using traditional Gua Sha techniques.',
       photoAlt: 'Gua Sha facial massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Gua Sha facial massage - draining strokes with a stone.',
-      factDurationV: '45 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What Gua Sha facial massage is',
@@ -155,7 +155,7 @@ module.exports = {
       h2Price: 'Price of Gua Sha facial massage',
       priceName: 'Gua Sha facial massage',
       priceDesc: 'A draining, contouring facial massage with a stone. The price is final - we are not VAT payers.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -177,7 +177,7 @@ module.exports = {
       lead: 'Дренажный и контурирующий ритуал с гладким камнем. Снимает напряжение в лице, помогает убрать отёки и улучшает тонус кожи традиционными техниками гуаша.',
       photoAlt: 'Массаж лица гуаша в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Массаж лица гуаша - дренажные движения камнем.',
-      factDurationV: '45 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое массаж лица гуаша',
@@ -219,7 +219,7 @@ module.exports = {
       h2Price: 'Цена массажа гуаша',
       priceName: 'Массаж лица гуаша',
       priceDesc: 'Дренажный и контурирующий массаж лица камнем. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '45 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

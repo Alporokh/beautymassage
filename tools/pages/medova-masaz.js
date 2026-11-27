@@ -1,7 +1,7 @@
 /* Medová masáž. Keywords: medová masáž praha, medová masáž zad,
    detoxikační medová masáž, masáž medem
 
-   Cena 1 500 Kč / 60 min podle ceníku v content.js. */
+   Cena a délka: data/services.json (editovat v /admin/). */
 module.exports = {
   slug: 'medova-masaz',
   hero: '23-medova-masaz-photo.webp',
@@ -15,22 +15,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Medová masáž Praha - 1 500 Kč | Massage 4 Beauty',
-      desc: 'Medová masáž v Praze 4. Přírodní med čistí pokožku a aktivuje metabolismus - pleť je hladší, jemnější a svěží. 60 minut za 1 500 Kč, online rezervace.',
+      title: 'Medová masáž Praha - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Medová masáž v Praze 4. Přírodní med čistí pokožku a aktivuje metabolismus - pleť je hladší, jemnější a svěží. {{min}} minut za {{price}} Kč, online rezervace.',
       ogTitle: 'Medová masáž Praha | Massage 4 Beauty',
-      ogDesc: 'Masáž přírodním medem v Praze 4 - hladší, jemnější a svěží pokožka. 60 minut za 1 500 Kč.'
+      ogDesc: 'Masáž přírodním medem v Praze 4 - hladší, jemnější a svěží pokožka. {{min}} minut za {{price}} Kč.'
     },
     en: {
       title: 'Honey Massage Prague | Massage 4 Beauty',
-      desc: 'Honey massage in Prague 4. Natural honey cleanses the skin and activates metabolism, leaving it smoother, softer and refreshed. 60 minutes, 1 500 CZK. Book online.',
+      desc: 'Honey massage in Prague 4. Natural honey cleanses the skin and activates metabolism, leaving it smoother, softer and refreshed. {{min}} minutes, {{price}} CZK. Book online.',
       ogTitle: 'Honey Massage Prague | Massage 4 Beauty',
-      ogDesc: 'Natural honey massage in Prague 4 - smoother, softer, refreshed skin. 60 minutes, 1 500 CZK.'
+      ogDesc: 'Natural honey massage in Prague 4 - smoother, softer, refreshed skin. {{min}} minutes, {{price}} CZK.'
     },
     ru: {
       title: 'Медовый массаж Прага | Massage 4 Beauty',
-      desc: 'Медовый массаж в Праге 4. Натуральный мёд очищает кожу и активизирует обмен веществ - кожа становится гладкой, мягкой и свежей. 60 минут, 1 500 Kč. Запись онлайн.',
+      desc: 'Медовый массаж в Праге 4. Натуральный мёд очищает кожу и активизирует обмен веществ - кожа становится гладкой, мягкой и свежей. {{min}} минут, {{price}} Kč. Запись онлайн.',
       ogTitle: 'Медовый массаж Прага | Massage 4 Beauty',
-      ogDesc: 'Массаж натуральным мёдом в Праге 4 - гладкая, мягкая и свежая кожа. 60 минут, 1 500 Kč.'
+      ogDesc: 'Массаж натуральным мёдом в Праге 4 - гладкая, мягкая и свежая кожа. {{min}} минут, {{price}} Kč.'
     }
   },
 
@@ -49,7 +49,7 @@ module.exports = {
       lead: 'Masáž přírodním medem, která pokožku čistí a aktivuje metabolismus. Po masáži je pleť hladší, jemnější a svěží.',
       photoAlt: 'Příprava přírodního medu na medovou masáž ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Medová masáž - přírodní med připravený k masáži.',
-      factDurationV: '60 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je medová masáž',
@@ -91,7 +91,7 @@ module.exports = {
       h2Price: 'Cena medové masáže',
       priceName: 'Medová masáž',
       priceDesc: 'Masáž přírodním medem. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -113,7 +113,7 @@ module.exports = {
       lead: 'A massage with natural honey that cleanses the skin and activates metabolism. Afterwards the skin is smoother, softer and refreshed.',
       photoAlt: 'Natural honey being prepared for a honey massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Honey massage - natural honey ready for the treatment.',
-      factDurationV: '60 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What honey massage is',
@@ -155,7 +155,7 @@ module.exports = {
       h2Price: 'Price of honey massage',
       priceName: 'Honey Massage',
       priceDesc: 'Massage with natural honey. The price is final - we are not VAT payers.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -177,7 +177,7 @@ module.exports = {
       lead: 'Массаж натуральным мёдом, который очищает кожу и активизирует обмен веществ. После процедуры кожа становится более гладкой, мягкой и свежей.',
       photoAlt: 'Подготовка натурального мёда для медового массажа в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Медовый массаж - натуральный мёд, готовый к процедуре.',
-      factDurationV: '60 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое медовый массаж',
@@ -219,7 +219,7 @@ module.exports = {
       h2Price: 'Цена медового массажа',
       priceName: 'Медовый массаж',
       priceDesc: 'Массаж натуральным мёдом. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '60 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

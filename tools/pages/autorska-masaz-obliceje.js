@@ -2,7 +2,7 @@
    obličeje praha, komplexní masáž obličeje, masáž obličeje před událostí,
    masáž obličeje krku a dekoltu
 
-   Popis podle mistryně. Cena 1 600 Kč / 60 min podle ceníku v content.js. */
+   Popis podle mistryně. Cena a délka: data/services.json (editovat v /admin/). */
 module.exports = {
   slug: 'autorska-masaz-obliceje',
   hero: 'signature-massage-technique.webp',
@@ -16,22 +16,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Autorská masáž obličeje Praha - 1 600 Kč | Massage 4 Beauty',
-      desc: 'Autorská masáž obličeje, krku, dekoltu a hlavy v Praze 4. Zlepšuje tonus pleti, uvolňuje napětí a zmírňuje otoky - výsledek viditelný hned. 60 minut za 1 600 Kč.',
-      ogTitle: 'Autorská masáž obličeje Praha - 1 600 Kč | Massage 4 Beauty',
-      ogDesc: 'Rychlé beauty osvěžení před schůzkou, událostí nebo po cestě. 60 minut za 1 600 Kč v Praze 4.'
+      title: 'Autorská masáž obličeje Praha - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Autorská masáž obličeje, krku, dekoltu a hlavy v Praze 4. Zlepšuje tonus pleti, uvolňuje napětí a zmírňuje otoky - výsledek viditelný hned. {{min}} minut za {{price}} Kč.',
+      ogTitle: 'Autorská masáž obličeje Praha - {{price}} Kč | Massage 4 Beauty',
+      ogDesc: 'Rychlé beauty osvěžení před schůzkou, událostí nebo po cestě. {{min}} minut za {{price}} Kč v Praze 4.'
     },
     en: {
       title: 'Signature Facial Massage by Liudmyla Prague | Massage 4 Beauty',
-      desc: 'Signature massage of the face, neck, décolleté and head in Prague 4. Improves skin tone, relieves tension and reduces puffiness - with a visible effect straight away. 60 minutes, 1 600 CZK.',
+      desc: 'Signature massage of the face, neck, décolleté and head in Prague 4. Improves skin tone, relieves tension and reduces puffiness - with a visible effect straight away. {{min}} minutes, {{price}} CZK.',
       ogTitle: 'Signature Facial Massage by Liudmyla | Massage 4 Beauty',
-      ogDesc: 'A quick beauty refresh before a meeting, an occasion or after a flight. 60 minutes, 1 600 CZK in Prague 4.'
+      ogDesc: 'A quick beauty refresh before a meeting, an occasion or after a flight. {{min}} minutes, {{price}} CZK in Prague 4.'
     },
     ru: {
       title: 'Авторский массаж лица от Людмилы Прага | Massage 4 Beauty',
-      desc: 'Авторский массаж лица, шеи, декольте и головы в Праге 4. Улучшает тонус кожи, снимает напряжение и уменьшает отёки - эффект виден сразу. 60 минут, 1 600 Kč.',
+      desc: 'Авторский массаж лица, шеи, декольте и головы в Праге 4. Улучшает тонус кожи, снимает напряжение и уменьшает отёки - эффект виден сразу. {{min}} минут, {{price}} Kč.',
       ogTitle: 'Авторский массаж лица от Людмилы | Massage 4 Beauty',
-      ogDesc: 'Быстрое бьюти-обновление перед встречей, событием или после перелёта. 60 минут, 1 600 Kč в Праге 4.'
+      ogDesc: 'Быстрое бьюти-обновление перед встречей, событием или после перелёта. {{min}} минут, {{price}} Kč в Праге 4.'
     }
   },
 
@@ -50,7 +50,7 @@ module.exports = {
       lead: 'Moje vlastní technika, která spojuje specializované masážní metody. Zlepšuje tonus pleti, uvolňuje napětí v obličeji, zmírňuje otoky a vrací svěží, odpočatý a zářivý vzhled.',
       photoAlt: 'Autorská masáž obličeje ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Autorská masáž - krk, dekolt, obličej a hlava.',
-      factDurationV: '60 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je autorská masáž',
@@ -92,14 +92,14 @@ module.exports = {
       h2Price: 'Cena autorské masáže',
       priceName: 'Autorská masáž od Liudmyly - krk, dekolt, obličej a hlava',
       priceDesc: 'Komplexní masáž obličeje, krku, dekoltu a hlavy. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
         { q: 'Kdy uvidím výsledek?', a: 'Hned po masáži. Pleť je prokrvená, otoky ustoupí a obličej vypadá odpočatě. Pravidelné masáže pak účinek prohlubují.' },
         { q: 'Mohu přijít těsně před důležitou událostí?', a: 'Ano, právě k tomu se masáž skvěle hodí. Počítejte jen s tím, že pleť bude po masáži naolejovaná a make-up je lepší nanést až potom.' },
         { q: 'Čím se liší od ostatních masáží obličeje?', a: 'Nejde o jednu techniku, ale o spojení několika metod, které jsem vyladila v praxi. Zahrnuje krk, dekolt, obličej s myofasciální technikou i hlavu.' },
-        { q: 'Kolik masáž stojí?', a: 'Autorská masáž trvá 60 minut a stojí 1 600 Kč. Cena je konečná.' }
+        { q: 'Kolik masáž stojí?', a: 'Autorská masáž trvá {{min}} minut a stojí {{price}} Kč. Cena je konečná.' }
       ],
 
       h2Book: 'Objednejte se na autorskou masáž',
@@ -114,7 +114,7 @@ module.exports = {
       lead: 'Based on my own signature technique, combining specialised massage methods to improve skin tone, relieve facial tension, reduce puffiness and restore a fresh, relaxed and radiant appearance.',
       photoAlt: 'Signature facial massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Signature massage - neck, décolleté, face and head.',
-      factDurationV: '60 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What the signature massage is',
@@ -156,14 +156,14 @@ module.exports = {
       h2Price: 'Price of the signature massage',
       priceName: 'Signature Massage by Liudmyla - neck, décolleté, face and head',
       priceDesc: 'A complete massage of the face, neck, décolleté and head. The price is final - we are not VAT payers.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
         { q: 'When will I see the result?', a: 'Straight after the massage. The skin is flushed with fresh blood, puffiness goes down and the face looks rested. Regular sessions deepen the effect.' },
         { q: 'Can I come right before an important event?', a: 'Yes - that is exactly what it is good for. Just note the skin will be oiled after the massage, so make-up is best applied afterwards.' },
         { q: 'How is it different from other facial massages?', a: 'It is not one technique but a combination of several methods I have refined in practice. It covers the neck, décolleté, face with myofascial technique, and head.' },
-        { q: 'How much does it cost?', a: 'The signature massage takes 60 minutes and costs 1 600 CZK. The price is final.' }
+        { q: 'How much does it cost?', a: 'The signature massage takes {{min}} minutes and costs {{price}} CZK. The price is final.' }
       ],
 
       h2Book: 'Book your signature massage',
@@ -178,7 +178,7 @@ module.exports = {
       lead: 'Моя собственная авторская техника, объединяющая специализированные массажные методики. Улучшает тонус кожи, снимает напряжение лица, уменьшает отёки и возвращает свежий, отдохнувший и сияющий вид.',
       photoAlt: 'Авторский массаж лица в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Авторский массаж - шея, декольте, лицо и голова.',
-      factDurationV: '60 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое авторский массаж',
@@ -220,14 +220,14 @@ module.exports = {
       h2Price: 'Цена авторского массажа',
       priceName: 'Авторский массаж от Людмилы - шея, декольте, лицо и голова',
       priceDesc: 'Комплексный массаж лица, шеи, декольте и головы. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '60 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [
         { q: 'Когда будет виден результат?', a: 'Сразу после массажа. Кожа наполняется кровью, отёки уходят, лицо выглядит отдохнувшим. Регулярные процедуры усиливают эффект.' },
         { q: 'Можно ли прийти прямо перед важным событием?', a: 'Да, именно для этого массаж отлично подходит. Учтите только, что после массажа на коже остаётся масло, поэтому макияж лучше нанести после.' },
         { q: 'Чем он отличается от других массажей лица?', a: 'Это не одна техника, а сочетание нескольких методик, отработанных на практике. Он включает шею, декольте, лицо в миофасциальной технике и голову.' },
-        { q: 'Сколько стоит массаж?', a: 'Авторский массаж длится 60 минут и стоит 1 600 Kč. Цена окончательная.' }
+        { q: 'Сколько стоит массаж?', a: 'Авторский массаж длится {{min}} минут и стоит {{price}} Kč. Цена окончательная.' }
       ],
 
       h2Book: 'Запишитесь на авторский массаж',

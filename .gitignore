@@ -147,3 +147,6 @@ vite.config.ts.timestamp-*
 assets/Mas*obli*.jpg
 assets/masaz-celeho-tela.jpg
 assets/Mas*zad*.jpeg
+
+# wrangler local dev state
+.wrangler/

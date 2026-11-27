@@ -13,22 +13,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Myofasciální masáž obličeje Praha - 1 300 Kč | Massage 4 Beauty',
-      desc: 'Myofasciální (fasciální) masáž obličeje v Praze 4. Uvolnění fascií, zpevnění oválu a vyhlazení vrásek - 45 minut za 1 300 Kč. Průběh, účinky a online rezervace.',
+      title: 'Myofasciální masáž obličeje Praha - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Myofasciální (fasciální) masáž obličeje v Praze 4. Uvolnění fascií, zpevnění oválu a vyhlazení vrásek - {{min}} minut za {{price}} Kč. Průběh, účinky a online rezervace.',
       ogTitle: 'Myofasciální masáž obličeje Praha | Massage 4 Beauty',
-      ogDesc: 'Fasciální masáž obličeje v Praze 4 - uvolnění fascií a zpevnění oválu. 45 minut za 1 300 Kč.'
+      ogDesc: 'Fasciální masáž obličeje v Praze 4 - uvolnění fascií a zpevnění oválu. {{min}} minut za {{price}} Kč.'
     },
     en: {
       title: "Myofascial Massage Face - Prague 4 | Massage 4 Beauty",
-      desc: "Myofascial massage for the face in Prague. Deep fascia work that firms the jawline and softens expression lines - 45 minutes, 1 300 CZK.",
+      desc: "Myofascial massage for the face in Prague. Deep fascia work that firms the jawline and softens expression lines - {{min}} minutes, {{price}} CZK.",
       ogTitle: "Myofascial Massage Face - Prague 4 | Massage 4 Beauty",
-      ogDesc: "Myofascial massage for the face in Prague. Deep fascia work that firms the jawline and softens expression lines - 45 minutes, 1 300 CZK."
+      ogDesc: "Myofascial massage for the face in Prague. Deep fascia work that firms the jawline and softens expression lines - {{min}} minutes, {{price}} CZK."
     },
     ru: {
       title: "Миофасциальный массаж лица Прага | Massage 4 Beauty",
-      desc: "Миофасциальный (скульптурный) массаж лица в Праге 4. Глубокая работа с фасциями, укрепление овала - 45 минут, 1 300 Kč.",
+      desc: "Миофасциальный (скульптурный) массаж лица в Праге 4. Глубокая работа с фасциями, укрепление овала - {{min}} минут, {{price}} Kč.",
       ogTitle: "Миофасциальный массаж лица Прага | Massage 4 Beauty",
-      ogDesc: "Миофасциальный (скульптурный) массаж лица в Праге 4. Глубокая работа с фасциями, укрепление овала - 45 минут, 1 300 Kč."
+      ogDesc: "Миофасциальный (скульптурный) массаж лица в Праге 4. Глубокая работа с фасциями, укрепление овала - {{min}} минут, {{price}} Kč."
     }
   },
 
@@ -47,7 +47,7 @@ module.exports = {
       lead: 'Hluboká práce s fasciemi - vazivovými obaly svalů, které drží obličej ve stažení. Nejúčinnější technika, pokud chcete zpevnit ovál a rozpustit letité napětí.',
       photoAlt: 'Myofasciální masáž obličeje ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Myofasciální masáž obličeje - práce s hlubokými vrstvami.',
-      factDurationV: '45 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je myofasciální masáž obličeje',
@@ -89,7 +89,7 @@ module.exports = {
       h2Price: 'Cena myofasciální masáže obličeje',
       priceName: 'Myofasciální masáž obličeje',
       priceDesc: 'Hluboká práce s fasciemi obličeje, krku a šíje. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -112,7 +112,7 @@ module.exports = {
       lead: 'Deep work with the fascia - the connective tissue wrapping every muscle and holding the face in contraction. The most effective technique if you want to firm the jawline and dissolve years of held tension.',
       photoAlt: 'Myofascial facial massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Myofascial facial massage - working the deeper layers.',
-      factDurationV: '45 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What myofascial facial massage is',
@@ -154,7 +154,7 @@ module.exports = {
       h2Price: 'Price of myofascial facial massage',
       priceName: 'Myofascial facial massage',
       priceDesc: 'Deep work on the fascia of face, neck and nape. The price is final - we are not VAT payers.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -177,7 +177,7 @@ module.exports = {
       lead: 'Глубокая работа с фасциями - соединительными оболочками мышц, которые держат лицо в стянутом состоянии. Самая действенная техника, если нужно укрепить овал и растворить многолетнее напряжение.',
       photoAlt: 'Миофасциальный массаж лица в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Миофасциальный массаж лица - работа с глубокими слоями.',
-      factDurationV: '45 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое миофасциальный массаж лица',
@@ -219,7 +219,7 @@ module.exports = {
       h2Price: 'Цена миофасциального массажа лица',
       priceName: 'Миофасциальный массаж лица',
       priceDesc: 'Глубокая работа с фасциями лица, шеи и затылка. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '45 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

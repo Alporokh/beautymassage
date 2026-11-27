@@ -14,21 +14,21 @@ module.exports = {
   meta: {
     cs: {
       title: 'Relaxační aroma masáž Praha - masáž s oleji | Massage 4 Beauty',
-      desc: 'Relaxační masáž s aromaterapií v Praze 4. Antistresová masáž zad, těla a hlavy - 60 minut za 1 300 Kč. Účinky, průběh a online rezervace.',
+      desc: 'Relaxační masáž s aromaterapií v Praze 4. Antistresová masáž zad, těla a hlavy - {{min}} minut za {{price}} Kč. Účinky, průběh a online rezervace.',
       ogTitle: 'Relaxační aroma masáž Praha - masáž s oleji | Massage 4 Beauty',
-      ogDesc: 'Aroma relaxační masáž v Praze 4 - hluboké zklidnění včetně masáže hlavy. 60 minut za 1 300 Kč.'
+      ogDesc: 'Aroma relaxační masáž v Praze 4 - hluboké zklidnění včetně masáže hlavy. {{min}} minut za {{price}} Kč.'
     },
     en: {
       title: "Aroma Massage Prague - relaxing massage | Massage 4 Beauty",
-      desc: "Relaxing aroma massage in Prague 4. Slow full-body work finished with a head massage - 60 minutes, 1 300 CZK. Book online.",
+      desc: "Relaxing aroma massage in Prague 4. Slow full-body work finished with a head massage - {{min}} minutes, {{price}} CZK. Book online.",
       ogTitle: "Aroma Massage Prague - relaxing massage | Massage 4 Beauty",
-      ogDesc: "Relaxing aroma massage in Prague 4. Slow full-body work finished with a head massage - 60 minutes, 1 300 CZK. Book online."
+      ogDesc: "Relaxing aroma massage in Prague 4. Slow full-body work finished with a head massage - {{min}} minutes, {{price}} CZK. Book online."
     },
     ru: {
       title: "Арома-массаж Прага - расслабляющий массаж | Massage 4 Beauty",
-      desc: "Расслабляющий аромамассаж в Праге 4. Медленная работа по всему телу и массаж головы в финале - 60 минут, 1 300 Kč.",
+      desc: "Расслабляющий аромамассаж в Праге 4. Медленная работа по всему телу и массаж головы в финале - {{min}} минут, {{price}} Kč.",
       ogTitle: "Арома-массаж Прага - расслабляющий массаж | Massage 4 Beauty",
-      ogDesc: "Расслабляющий аромамассаж в Праге 4. Медленная работа по всему телу и массаж головы в финале - 60 минут, 1 300 Kč."
+      ogDesc: "Расслабляющий аромамассаж в Праге 4. Медленная работа по всему телу и массаж головы в финале - {{min}} минут, {{price}} Kč."
     }
   },
 
@@ -47,7 +47,7 @@ module.exports = {
       lead: 'Hodina, ve které nemusíte nic řešit. Pomalé plynulé tahy, teplý aromatický olej a závěrečná masáž hlavy, po které většina klientů usne.',
       photoAlt: 'Aroma masáž ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Aroma masáž s esenciálními oleji - pomalé plynulé tahy.',
-      factDurationV: '60 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je aroma masáž',
@@ -89,7 +89,7 @@ module.exports = {
       h2Price: 'Cena aroma masáže',
       priceName: 'Aroma masáž',
       priceDesc: 'Celotělová relaxační masáž s aromaterapií a masáží hlavy. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -112,7 +112,7 @@ module.exports = {
       lead: 'An hour in which nothing needs solving. Slow flowing strokes, warm aromatic oil and a closing head massage that sends most clients to sleep.',
       photoAlt: 'Relaxation aroma massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Aroma massage with essential oils - slow flowing strokes.',
-      factDurationV: '60 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What aroma massage is',
@@ -154,7 +154,7 @@ module.exports = {
       h2Price: 'Price of aroma massage',
       priceName: 'Aroma massage',
       priceDesc: 'Full-body relaxation massage with aromatherapy and head massage. The price is final - we are not VAT payers.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -177,7 +177,7 @@ module.exports = {
       lead: 'Час, в котором ничего не нужно решать. Медленные плавные движения, тёплое ароматическое масло и завершающий массаж головы, на котором большинство клиентов засыпают.',
       photoAlt: 'Релаксирующий аромамассаж в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Арома-массаж с эфирными маслами - медленные плавные движения.',
-      factDurationV: '60 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое арома-массаж',
@@ -219,7 +219,7 @@ module.exports = {
       h2Price: 'Цена арома-массажа',
       priceName: 'Арома-массаж',
       priceDesc: 'Массаж всего тела с ароматерапией и массажем головы. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '60 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

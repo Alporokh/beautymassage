@@ -33,6 +33,12 @@ const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 const money = (n, lang) => CONTENT[lang].currency(n);
 const clip = (s, n) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[,;:\u2014-]$/, '') + '…');
 
+/* prices, durations and opening hours live in data/*.json (edited in /admin/).
+   Sync them into content.js first, so everything below reads current values. */
+const SD = require('./site-data.js');
+const DATA = SD.load();
+SD.applyToContent(DATA);
+
 /* shared UI strings (nav, footer, cookie banner) come from content.js */
 const shared = {};
 const CONTENT = {};
@@ -567,7 +573,7 @@ for (const f of files) {
   const p = require(path.join(PAGES_DIR, f));
   if (p.slug + '.js' !== f) throw new Error(`${f}: slug "${p.slug}" does not match filename`);
   for (const l of LANGS) if (!p.strings[l]) throw new Error(`${p.slug}: missing strings for "${l}"`);
-  allPages[p.slug] = p;
+  allPages[p.slug] = SD.applyToPage(p, DATA);
 }
 
 if (require.main === module) {
@@ -594,4 +600,4 @@ if (require.main === module) {
   console.log('\n' + n + ' pages (' + Object.keys(allPages).length + ' treatments x ' + LANGS.length + ' languages).');
 }
 
-module.exports = { contactUrl, visitBlock, ADDRESS, MAP_DIRECTIONS, MAP_EMBED, allPages, LANGS, ORIGIN, pageUrl, hubUrl, homeUrl, rel, shared, GA, langSwitch, LANG_LABEL, OG_LOCALE, esc, attr, money, voucherCard, servicesMenu, stamp, MENU_LABEL };
+module.exports = { SD, DATA, contactUrl, visitBlock, ADDRESS, MAP_DIRECTIONS, MAP_EMBED, allPages, LANGS, ORIGIN, pageUrl, hubUrl, homeUrl, rel, shared, GA, langSwitch, LANG_LABEL, OG_LOCALE, esc, attr, money, voucherCard, servicesMenu, stamp, MENU_LABEL };

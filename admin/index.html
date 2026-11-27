@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Админ · Massage 4 Beauty</title>
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/fonts.css" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">Massage 4 Beauty <span>админ</span></div>
+    <a class="site-link" href="/" target="_blank" rel="noopener">Открыть сайт ↗</a>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="prices" aria-selected="true">Цены</button>
+    <button role="tab" data-tab="hours">Часы работы</button>
+    <button role="tab" data-tab="leads">Заявки <b id="newCount" hidden></b></button>
+    <button role="tab" data-tab="history">История</button>
+  </nav>
+
+  <div id="status" class="status" hidden></div>
+
+  <main>
+    <section id="tab-prices" class="panel">
+      <p class="hint">Цена в кронах и длительность. Изменения попадут на все страницы сайта на трёх языках: прайс, страницы процедур, описания для Google.</p>
+      <h2>Лицо</h2>
+      <div class="rows" id="rows-face"></div>
+      <h2>Тело</h2>
+      <div class="rows" id="rows-body"></div>
+    </section>
+
+    <section id="tab-hours" class="panel" hidden>
+      <p class="hint">Отметьте рабочие дни и время. Часы обновятся на сайте на трёх языках и в данных для Google.</p>
+      <div class="rows" id="rows-hours"></div>
+      <p class="preview">На сайте будет: <span id="hoursPreview"></span></p>
+    </section>
+
+    <section id="tab-leads" class="panel" hidden>
+      <div class="filters" id="leadFilters"></div>
+      <div id="leads"></div>
+    </section>
+
+    <section id="tab-history" class="panel" hidden>
+      <p class="hint">Каждое сохранение записывается. Любую версию можно вернуть одной кнопкой.</p>
+      <div id="history"></div>
+    </section>
+  </main>
+
+  <div class="savebar" id="savebar" hidden>
+    <span id="saveText">Есть несохранённые изменения</span>
+    <button class="ghost" id="discard">Отменить</button>
+    <button class="primary" id="save">Сохранить</button>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

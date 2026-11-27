@@ -1,7 +1,7 @@
 /* Vakuová (baňková) masáž obličeje. Keywords: vakuová masáž obličeje,
    baňková masáž obličeje praha, baňkování obličeje, cupping obličeje
 
-   Cena 800 Kč / 45 min podle ceníku v content.js. */
+   Cena a délka: data/services.json (editovat v /admin/). */
 module.exports = {
   slug: 'vakuova-masaz-obliceje',
   hero: '16-vakuova-masaz-obliceje-photo.webp',
@@ -15,22 +15,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Vakuová (baňková) masáž obličeje Praha - 800 Kč | Massage 4 Beauty',
-      desc: 'Vakuová masáž obličeje v Praze 4. Jemné silikonové baňky tonizují svaly, zvyšují pružnost pleti a zvýrazňují kontury. 45 minut za 800 Kč, online rezervace.',
+      title: 'Vakuová (baňková) masáž obličeje Praha - {{price_}} Kč | Massage 4 Beauty',
+      desc: 'Vakuová masáž obličeje v Praze 4. Jemné silikonové baňky tonizují svaly, zvyšují pružnost pleti a zvýrazňují kontury. {{min}} minut za {{price_}} Kč, online rezervace.',
       ogTitle: 'Vakuová masáž obličeje Praha | Massage 4 Beauty',
-      ogDesc: 'Baňková masáž obličeje v Praze 4 - tonizace svalů a pružnější pleť. 45 minut za 800 Kč.'
+      ogDesc: 'Baňková masáž obličeje v Praze 4 - tonizace svalů a pružnější pleť. {{min}} minut za {{price_}} Kč.'
     },
     en: {
       title: 'Vacuum (Cupping) Facial Massage Prague | Massage 4 Beauty',
-      desc: 'Vacuum cupping facial massage in Prague 4. Soft silicone cups tone the muscles, improve skin elasticity and define the contours. 45 minutes, 800 CZK. Book online.',
+      desc: 'Vacuum cupping facial massage in Prague 4. Soft silicone cups tone the muscles, improve skin elasticity and define the contours. {{min}} minutes, {{price_}} CZK. Book online.',
       ogTitle: 'Vacuum (Cupping) Facial Massage Prague | Massage 4 Beauty',
-      ogDesc: 'Cupping facial massage in Prague 4 - toned muscles and more elastic skin. 45 minutes, 800 CZK.'
+      ogDesc: 'Cupping facial massage in Prague 4 - toned muscles and more elastic skin. {{min}} minutes, {{price_}} CZK.'
     },
     ru: {
       title: 'Вакуумный (баночный) массаж лица Прага | Massage 4 Beauty',
-      desc: 'Вакуумный массаж лица в Праге 4. Мягкие силиконовые баночки тонизируют мышцы, повышают упругость кожи и подчёркивают контуры. 45 минут, 800 Kč. Запись онлайн.',
+      desc: 'Вакуумный массаж лица в Праге 4. Мягкие силиконовые баночки тонизируют мышцы, повышают упругость кожи и подчёркивают контуры. {{min}} минут, {{price_}} Kč. Запись онлайн.',
       ogTitle: 'Вакуумный (баночный) массаж лица Прага | Massage 4 Beauty',
-      ogDesc: 'Баночный массаж лица в Праге 4 - тонус мышц и упругая кожа. 45 минут, 800 Kč.'
+      ogDesc: 'Баночный массаж лица в Праге 4 - тонус мышц и упругая кожа. {{min}} минут, {{price_}} Kč.'
     }
   },
 
@@ -49,7 +49,7 @@ module.exports = {
       lead: 'Jemné podtlakové baňky, které pleť nadzvedávají místo toho, aby na ni tlačily. Tonizují svaly, zvyšují pružnost pleti a zvýrazňují kontury obličeje.',
       photoAlt: 'Vakuová masáž obličeje ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Vakuová masáž obličeje - jemné silikonové baňky.',
-      factDurationV: '45 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je vakuová masáž obličeje',
@@ -91,7 +91,7 @@ module.exports = {
       h2Price: 'Cena vakuové masáže obličeje',
       priceName: 'Vakuová (baňková) masáž obličeje',
       priceDesc: 'Masáž obličeje silikonovými baňkami. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -114,7 +114,7 @@ module.exports = {
       lead: 'Gentle suction cups that lift the skin instead of pressing on it. They tone the muscles, improve skin elasticity and bring out the contours of the face.',
       photoAlt: 'Vacuum facial massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Vacuum facial massage - soft silicone cups.',
-      factDurationV: '45 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What vacuum facial massage is',
@@ -156,7 +156,7 @@ module.exports = {
       h2Price: 'Price of vacuum facial massage',
       priceName: 'Vacuum (cupping) facial massage',
       priceDesc: 'Facial massage with silicone cups. The price is final - we are not VAT payers.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -179,7 +179,7 @@ module.exports = {
       lead: 'Мягкие вакуумные баночки, которые приподнимают кожу, а не давят на неё. Тонизируют мышцы, повышают упругость кожи и подчёркивают контуры лица.',
       photoAlt: 'Вакуумный массаж лица в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Вакуумный массаж лица - мягкие силиконовые баночки.',
-      factDurationV: '45 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое вакуумный массаж лица',
@@ -221,7 +221,7 @@ module.exports = {
       h2Price: 'Цена вакуумного массажа лица',
       priceName: 'Вакуумный (баночный) массаж лица',
       priceDesc: 'Массаж лица силиконовыми баночками. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '45 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

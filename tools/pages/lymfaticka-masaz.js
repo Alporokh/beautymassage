@@ -15,21 +15,21 @@ module.exports = {
   meta: {
     cs: {
       title: 'Lymfatická masáž a lymfodrenáž Praha 4 | Massage 4 Beauty',
-      desc: 'Ruční lymfatická masáž v Praze 4. Lymfodrenáž celého těla, nohou i břicha - 60 minut za 1 500 Kč. Účinky, průběh a online rezervace.',
+      desc: 'Ruční lymfatická masáž v Praze 4. Lymfodrenáž celého těla, nohou i břicha - {{min}} minut za {{price}} Kč. Účinky, průběh a online rezervace.',
       ogTitle: 'Lymfatická masáž a lymfodrenáž Praha 4 | Massage 4 Beauty',
-      ogDesc: 'Ruční lymfatická masáž v Praze 4. Lymfodrenáž celého těla, nohou i břicha - 60 minut za 1 500 Kč.'
+      ogDesc: 'Ruční lymfatická masáž v Praze 4. Lymfodrenáž celého těla, nohou i břicha - {{min}} minut za {{price}} Kč.'
     },
     en: {
       title: "Lymphatic Drainage Massage Prague | Massage 4 Beauty",
-      desc: "Manual lymphatic drainage massage in Prague 4. Full-body drainage for swelling and heavy legs - 60 minutes, 1 500 CZK.",
+      desc: "Manual lymphatic drainage massage in Prague 4. Full-body drainage for swelling and heavy legs - {{min}} minutes, {{price}} CZK.",
       ogTitle: "Lymphatic Drainage Massage Prague | Massage 4 Beauty",
-      ogDesc: "Manual lymphatic drainage massage in Prague 4. Full-body drainage for swelling and heavy legs - 60 minutes, 1 500 CZK."
+      ogDesc: "Manual lymphatic drainage massage in Prague 4. Full-body drainage for swelling and heavy legs - {{min}} minutes, {{price}} CZK."
     },
     ru: {
       title: "Лимфодренажный массаж Прага | Massage 4 Beauty",
-      desc: "Ручной лимфодренажный массаж в Праге 4. Дренаж всего тела при отёках и тяжести в ногах - 60 минут, 1 500 Kč.",
+      desc: "Ручной лимфодренажный массаж в Праге 4. Дренаж всего тела при отёках и тяжести в ногах - {{min}} минут, {{price}} Kč.",
       ogTitle: "Лимфодренажный массаж Прага | Massage 4 Beauty",
-      ogDesc: "Ручной лимфодренажный массаж в Праге 4. Дренаж всего тела при отёках и тяжести в ногах - 60 минут, 1 500 Kč."
+      ogDesc: "Ручной лимфодренажный массаж в Праге 4. Дренаж всего тела при отёках и тяжести в ногах - {{min}} минут, {{price}} Kč."
     }
   },
 
@@ -48,7 +48,7 @@ module.exports = {
       lead: 'Ruční lymfodrenáž, která rozproudí lymfu, uleví od otoků a vrátí nohám lehkost. Jemná, pomalá a hluboce zklidňující - bez bolesti a bez přístrojů.',
       photoAlt: 'Ruční lymfatická masáž zad ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Ruční lymfatická masáž ve studiu v Praze 4 - Nusle.',
-      factDurationV: '60 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je lymfodrenážní masáž',
@@ -90,7 +90,7 @@ module.exports = {
       h2Price: 'Cena lymfodrenážní masáže',
       priceName: 'Lymfodrenážní masáž',
       priceDesc: 'Ruční lymfodrenáž, bez přístrojů. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -114,7 +114,7 @@ module.exports = {
       lead: 'Manual lymphatic drainage that gets the lymph moving, eases swelling and gives your legs their lightness back. Gentle, slow and deeply calming - no pain, no machines.',
       photoAlt: 'Manual lymphatic back massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Manual lymphatic massage at the studio in Prague 4 - Nusle.',
-      factDurationV: '60 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What lymphatic drainage massage is',
@@ -156,7 +156,7 @@ module.exports = {
       h2Price: 'Price of lymphatic drainage massage',
       priceName: 'Lymphatic drainage massage',
       priceDesc: 'Manual drainage, no machines. The price is final - we are not VAT payers.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -180,7 +180,7 @@ module.exports = {
       lead: 'Ручной лимфодренаж, который разгоняет лимфу, снимает отёки и возвращает ногам лёгкость. Мягкий, медленный и глубоко успокаивающий - без боли и без аппаратов.',
       photoAlt: 'Ручной лимфодренажный массаж спины в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Ручной лимфодренажный массаж в студии в Праге 4 - Нусле.',
-      factDurationV: '60 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое лимфодренажный массаж',
@@ -222,7 +222,7 @@ module.exports = {
       h2Price: 'Цена лимфодренажного массажа',
       priceName: 'Лимфодренажный массаж',
       priceDesc: 'Ручной лимфодренаж, без аппаратов. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '60 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

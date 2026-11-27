@@ -1,7 +1,7 @@
 /* Masáž krku, dekoltu a rukou. Keywords: masáž krku a dekoltu,
    masáž dekoltu praha, masáž krku praha, masáž rukou
 
-   Cena 1 200 Kč / 60 min podle ceníku v content.js. */
+   Cena a délka: data/services.json (editovat v /admin/). */
 module.exports = {
   slug: 'masaz-krku-dekoltu-a-rukou',
   hero: '17-masaz-krku-dekoltu-a-rukou-photo.webp',
@@ -15,22 +15,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Masáž krku, dekoltu a rukou Praha - 1 200 Kč | Massage 4 Beauty',
-      desc: 'Masáž krku, dekoltu a rukou v Praze 4. Zlepšuje prokrvení a lymfatickou drenáž a uvolňuje svaly krku a hrudníku. 60 minut za 1 200 Kč.',
+      title: 'Masáž krku, dekoltu a rukou Praha - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Masáž krku, dekoltu a rukou v Praze 4. Zlepšuje prokrvení a lymfatickou drenáž a uvolňuje svaly krku a hrudníku. {{min}} minut za {{price}} Kč.',
       ogTitle: 'Masáž krku, dekoltu a rukou Praha | Massage 4 Beauty',
-      ogDesc: 'Masáž krku, dekoltu a rukou v Praze 4 - uvolnění a péče o pleť. 60 minut za 1 200 Kč.'
+      ogDesc: 'Masáž krku, dekoltu a rukou v Praze 4 - uvolnění a péče o pleť. {{min}} minut za {{price}} Kč.'
     },
     en: {
       title: 'Neck, Décolleté & Hands Massage Prague | Massage 4 Beauty',
-      desc: 'Neck, décolleté and hands massage in Prague 4. Improves circulation and lymph drainage and relaxes the muscles of the neck and chest. 60 minutes, 1 200 CZK.',
+      desc: 'Neck, décolleté and hands massage in Prague 4. Improves circulation and lymph drainage and relaxes the muscles of the neck and chest. {{min}} minutes, {{price}} CZK.',
       ogTitle: 'Neck, Décolleté & Hands Massage Prague | Massage 4 Beauty',
-      ogDesc: 'Neck, décolleté and hands massage in Prague 4 - relaxation and skin care. 60 minutes, 1 200 CZK.'
+      ogDesc: 'Neck, décolleté and hands massage in Prague 4 - relaxation and skin care. {{min}} minutes, {{price}} CZK.'
     },
     ru: {
       title: 'Массаж шеи, декольте и рук Прага | Massage 4 Beauty',
-      desc: 'Массаж шеи, декольте и рук в Праге 4. Улучшает кровоток и лимфодренаж, расслабляет мышцы шеи и грудного отдела. 60 минут, 1 200 Kč.',
+      desc: 'Массаж шеи, декольте и рук в Праге 4. Улучшает кровоток и лимфодренаж, расслабляет мышцы шеи и грудного отдела. {{min}} минут, {{price}} Kč.',
       ogTitle: 'Массаж шеи, декольте и рук Прага | Massage 4 Beauty',
-      ogDesc: 'Массаж шеи, декольте и рук в Праге 4 - расслабление и уход за кожей. 60 минут, 1 200 Kč.'
+      ogDesc: 'Массаж шеи, декольте и рук в Праге 4 - расслабление и уход за кожей. {{min}} минут, {{price}} Kč.'
     }
   },
 
@@ -49,7 +49,7 @@ module.exports = {
       lead: 'Hodina péče o partie, na které se při péči o pleť často zapomíná. Masáž zlepší prokrvení a odtok lymfy, uvolní svaly krku a hrudníku a pleť krku i dekoltu je po ní svěží a pružnější.',
       photoAlt: 'Masáž krku, dekoltu a rukou ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Masáž krku, dekoltu a rukou.',
-      factDurationV: '60 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je masáž krku, dekoltu a rukou',
@@ -91,7 +91,7 @@ module.exports = {
       h2Price: 'Cena masáže krku, dekoltu a rukou',
       priceName: 'Masáž krku, dekoltu a rukou',
       priceDesc: 'Hodinová masáž krku, dekoltu, šíje a rukou. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -113,7 +113,7 @@ module.exports = {
       lead: 'An hour of care for the areas skin care often forgets. The massage improves circulation and lymph flow, relaxes the muscles of the neck and chest, and leaves the skin of the neck and décolleté fresh and more elastic.',
       photoAlt: 'Neck, décolleté and hands massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Neck, décolleté and hands massage.',
-      factDurationV: '60 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What this massage is',
@@ -155,7 +155,7 @@ module.exports = {
       h2Price: 'Price of the neck, décolleté and hands massage',
       priceName: 'Neck, décolleté and hands massage',
       priceDesc: 'An hour-long massage of the neck, décolleté, shoulders and hands. The price is final - we are not VAT payers.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -177,7 +177,7 @@ module.exports = {
       lead: 'Час заботы о зонах, о которых в уходе часто забывают. Массаж улучшает кровоток и отток лимфы, расслабляет мышцы шеи и грудного отдела, а кожа шеи и декольте становится свежей и более упругой.',
       photoAlt: 'Массаж шеи, декольте и рук в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Массаж шеи, декольте и рук.',
-      factDurationV: '60 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что это за массаж',
@@ -219,7 +219,7 @@ module.exports = {
       h2Price: 'Цена массажа шеи, декольте и рук',
       priceName: 'Массаж шеи, декольте и рук',
       priceDesc: 'Часовой массаж шеи, декольте, плеч и рук. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '60 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

@@ -1,7 +1,7 @@
 /* Masáž hlavy. Keywords: masáž hlavy praha, relaxační masáž hlavy,
    masáž hlavy a šíje, masáž pokožky hlavy
 
-   Cena 600 Kč / 30 min podle ceníku v content.js. Ceník slibuje "stimuluje
+   Cena a délka: data/services.json (editovat v /admin/). Ceník slibuje "stimuluje
    růst vlasů" a "předchází bolestem hlavy"; stránka to formuluje opatrněji
    (prokrvení pokožky, uvolnění napětí), aby nešlo o zdravotní tvrzení. */
 module.exports = {
@@ -17,22 +17,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Masáž hlavy Praha - 600 Kč | Massage 4 Beauty',
-      desc: 'Relaxační masáž hlavy v Praze 4. Uvolní napětí, zklidní nervový systém a prokrví pokožku hlavy. 30 minut za 600 Kč, online rezervace.',
+      title: 'Masáž hlavy Praha - {{price_}} Kč | Massage 4 Beauty',
+      desc: 'Relaxační masáž hlavy v Praze 4. Uvolní napětí, zklidní nervový systém a prokrví pokožku hlavy. {{min}} minut za {{price_}} Kč, online rezervace.',
       ogTitle: 'Masáž hlavy Praha | Massage 4 Beauty',
-      ogDesc: 'Relaxační masáž hlavy v Praze 4 - uvolnění napětí a stresu. 30 minut za 600 Kč.'
+      ogDesc: 'Relaxační masáž hlavy v Praze 4 - uvolnění napětí a stresu. {{min}} minut za {{price_}} Kč.'
     },
     en: {
       title: 'Head Massage Prague | Massage 4 Beauty',
-      desc: 'Relaxing head massage in Prague 4. Releases tension, calms the nervous system and improves scalp circulation. 30 minutes, 600 CZK. Book online.',
+      desc: 'Relaxing head massage in Prague 4. Releases tension, calms the nervous system and improves scalp circulation. {{min}} minutes, {{price_}} CZK. Book online.',
       ogTitle: 'Head Massage Prague | Massage 4 Beauty',
-      ogDesc: 'Relaxing head massage in Prague 4 - releases tension and stress. 30 minutes, 600 CZK.'
+      ogDesc: 'Relaxing head massage in Prague 4 - releases tension and stress. {{min}} minutes, {{price_}} CZK.'
     },
     ru: {
       title: 'Массаж головы Прага | Massage 4 Beauty',
-      desc: 'Расслабляющий массаж головы в Праге 4. Снимает напряжение, успокаивает нервную систему и улучшает кровообращение кожи головы. 30 минут, 600 Kč.',
+      desc: 'Расслабляющий массаж головы в Праге 4. Снимает напряжение, успокаивает нервную систему и улучшает кровообращение кожи головы. {{min}} минут, {{price_}} Kč.',
       ogTitle: 'Массаж головы Прага | Massage 4 Beauty',
-      ogDesc: 'Расслабляющий массаж головы в Праге 4 - снимает напряжение и стресс. 30 минут, 600 Kč.'
+      ogDesc: 'Расслабляющий массаж головы в Праге 4 - снимает напряжение и стресс. {{min}} минут, {{price_}} Kč.'
     }
   },
 
@@ -51,7 +51,7 @@ module.exports = {
       lead: 'Třicet minut, během kterých se hlava konečně vypne. Masáž pokožky hlavy, spánků a šíje uvolní napětí, zklidní nervový systém a pomůže zbavit se stresu.',
       photoAlt: 'Masáž hlavy ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Masáž hlavy - uvolnění pokožky hlavy, spánků a šíje.',
-      factDurationV: '30 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je masáž hlavy',
@@ -93,7 +93,7 @@ module.exports = {
       h2Price: 'Cena masáže hlavy',
       priceName: 'Masáž hlavy',
       priceDesc: 'Relaxační masáž hlavy, spánků a šíje. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '30 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -115,7 +115,7 @@ module.exports = {
       lead: 'Thirty minutes in which your head finally switches off. Massage of the scalp, temples and neck releases tension, calms the nervous system and helps you let go of stress.',
       photoAlt: 'Head massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Head massage - releasing the scalp, temples and neck.',
-      factDurationV: '30 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What head massage is',
@@ -157,7 +157,7 @@ module.exports = {
       h2Price: 'Price of head massage',
       priceName: 'Head massage',
       priceDesc: 'A relaxing massage of the head, temples and neck. The price is final - we are not VAT payers.',
-      priceMin: '30 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -179,7 +179,7 @@ module.exports = {
       lead: 'Тридцать минут, когда голова наконец отключается. Массаж кожи головы, висков и шеи снимает напряжение, успокаивает нервную систему и помогает избавиться от стресса.',
       photoAlt: 'Массаж головы в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Массаж головы - расслабление кожи головы, висков и шеи.',
-      factDurationV: '30 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое массаж головы',
@@ -221,7 +221,7 @@ module.exports = {
       h2Price: 'Цена массажа головы',
       priceName: 'Массаж головы',
       priceDesc: 'Расслабляющий массаж головы, висков и шеи. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '30 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

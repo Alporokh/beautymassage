@@ -1,0 +1,125 @@
+{
+  "_comment": "Prices (CZK) and durations (minutes). The ONLY place to change them; tools/build.js copies them into content.js and every page. Edited by /admin/.",
+  "services": [
+    {
+      "id": "autorska-masaz-obliceje",
+      "group": "face",
+      "price": 1600,
+      "minutes": 60
+    },
+    {
+      "id": "lymfaticka-masaz-obliceje",
+      "group": "face",
+      "price": 1000,
+      "minutes": 45
+    },
+    {
+      "id": "myofascialni-masaz-obliceje",
+      "group": "face",
+      "price": 1300,
+      "minutes": 45
+    },
+    {
+      "id": "masaz-krku-dekoltu-a-rukou",
+      "group": "face",
+      "price": 1200,
+      "minutes": 60
+    },
+    {
+      "id": "liftingova-masaz-obliceje",
+      "group": "face",
+      "price": 1000,
+      "minutes": 45
+    },
+    {
+      "id": "vakuova-masaz-obliceje",
+      "group": "face",
+      "price": 800,
+      "minutes": 45
+    },
+    {
+      "id": "gua-sha-masaz-obliceje",
+      "group": "face",
+      "price": 800,
+      "minutes": 45
+    },
+    {
+      "id": "bukalni-masaz",
+      "group": "face",
+      "price": 800,
+      "minutes": 30
+    },
+    {
+      "id": "alginatova-maska",
+      "group": "face",
+      "price": 250,
+      "minutes": 15
+    },
+    {
+      "id": "masaz-hlavy",
+      "group": "face",
+      "price": 600,
+      "minutes": 30
+    },
+    {
+      "id": "sportovni-masaz",
+      "group": "body",
+      "price": 1600,
+      "minutes": 60
+    },
+    {
+      "id": "masaz-bambusovymi-metlickami",
+      "group": "body",
+      "price": 1600,
+      "minutes": 60
+    },
+    {
+      "id": "lymfaticka-masaz",
+      "group": "body",
+      "price": 1500,
+      "minutes": 60
+    },
+    {
+      "id": "anticelulitidova-masaz",
+      "group": "body",
+      "price": 1500,
+      "minutes": 45
+    },
+    {
+      "id": "medova-masaz",
+      "group": "body",
+      "price": 1500,
+      "minutes": 60
+    },
+    {
+      "id": "klasicka-masaz",
+      "group": "body",
+      "price": 1300,
+      "minutes": 60
+    },
+    {
+      "id": "aroma-masaz",
+      "group": "body",
+      "price": 1300,
+      "minutes": 60
+    },
+    {
+      "id": "vakuova-masaz-tela",
+      "group": "body",
+      "price": 1200,
+      "minutes": 45
+    },
+    {
+      "id": "masaz-zad",
+      "group": "body",
+      "price": 700,
+      "minutes": 30
+    },
+    {
+      "id": "reflexni-masaz-chodidel",
+      "group": "body",
+      "price": 600,
+      "minutes": 30
+    }
+  ]
+}

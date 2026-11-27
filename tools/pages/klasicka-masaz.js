@@ -13,22 +13,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Klasická masáž Praha - celé tělo, 1 300 Kč | Massage 4 Beauty',
-      desc: 'Klasická masáž celého těla v Praze 4. Záda, nohy, paže i šíje během 60 minut za 1 300 Kč. Co masáž obsahuje, jak probíhá a online rezervace.',
+      title: 'Klasická masáž Praha - celé tělo, {{price}} Kč | Massage 4 Beauty',
+      desc: 'Klasická masáž celého těla v Praze 4. Záda, nohy, paže i šíje během {{min}} minut za {{price}} Kč. Co masáž obsahuje, jak probíhá a online rezervace.',
       ogTitle: 'Klasická masáž Praha | Massage 4 Beauty',
-      ogDesc: 'Klasická masáž celého těla v Praze 4 - 60 minut za 1 300 Kč.'
+      ogDesc: 'Klasická masáž celého těla v Praze 4 - {{min}} minut za {{price}} Kč.'
     },
     en: {
       title: "Classic Massage Prague - full body | Massage 4 Beauty",
-      desc: "Classic full-body massage in Prague 4. Back, legs, arms and neck within the hour - 1 300 CZK. Deep tissue pressure adjusted to you.",
+      desc: "Classic full-body massage in Prague 4. Back, legs, arms and neck within the hour - {{price}} CZK. Deep tissue pressure adjusted to you.",
       ogTitle: "Classic Massage Prague - full body | Massage 4 Beauty",
-      ogDesc: "Classic full-body massage in Prague 4. Back, legs, arms and neck within the hour - 1 300 CZK. Deep tissue pressure adjusted to you."
+      ogDesc: "Classic full-body massage in Prague 4. Back, legs, arms and neck within the hour - {{price}} CZK. Deep tissue pressure adjusted to you."
     },
     ru: {
       title: "Классический массаж Прага - всё тело | Massage 4 Beauty",
-      desc: "Классический массаж всего тела в Праге 4. Спина, ноги, руки и шея за один час - 1 300 Kč. Давление подбирается под вас. Запись онлайн.",
+      desc: "Классический массаж всего тела в Праге 4. Спина, ноги, руки и шея за один час - {{price}} Kč. Давление подбирается под вас. Запись онлайн.",
       ogTitle: "Классический массаж Прага - всё тело | Massage 4 Beauty",
-      ogDesc: "Классический массаж всего тела в Праге 4. Спина, ноги, руки и шея за один час - 1 300 Kč. Давление подбирается под вас. Запись онлайн."
+      ogDesc: "Классический массаж всего тела в Праге 4. Спина, ноги, руки и шея за один час - {{price}} Kč. Давление подбирается под вас. Запись онлайн."
     }
   },
 
@@ -47,7 +47,7 @@ module.exports = {
       lead: 'Klasika, na kterou se nedá zapomenout. Hodina, během které projdu záda, nohy, paže i šíji a nezůstane jediné zapomenuté místo.',
       photoAlt: 'Klasická masáž celého těla ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Klasická masáž celého těla - hodina kompletní regenerace.',
-      factDurationV: '60 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je klasická masáž',
@@ -89,11 +89,11 @@ module.exports = {
       h2Price: 'Cena klasické masáže',
       priceName: 'Klasická masáž',
       priceDesc: 'Záda, šíje, nohy a paže během jedné hodiny. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
-        { q: 'Kolik stojí klasická masáž?', a: 'Klasická masáž celého těla stojí 1 300 Kč za 60 minut. Kratší cílená masáž zad vyjde na 700 Kč za 30 minut.' },
+        { q: 'Kolik stojí klasická masáž?', a: 'Klasická masáž celého těla stojí {{price}} Kč za {{min}} minut. Kratší cílená masáž zad vyjde na {{price:masaz-zad}} Kč za {{min:masaz-zad}} minut.' },
         { q: 'Co masáž celého těla obsahuje?', a: 'Během hodiny projdu záda, šíji, zadní i přední stranu nohou a paže. Obličej ani břicho součástí nejsou - na ty máme samostatná ošetření.' },
         { q: 'Stihne se za hodinu opravdu celé tělo?', a: 'Ano, ale s rozmyslem. Zhruba polovina času patří zádům a šíji, zbytek nohám a pažím. Pokud chcete některou oblast propracovat víc, řekněte to na začátku.' },
         { q: 'Jak často chodit na masáž?', a: 'Pro udržení kondice svalů stačí jednou za tři až čtyři týdny. Při bolestech nebo intenzivním sportu klidně jednou týdně.' },
@@ -112,7 +112,7 @@ module.exports = {
       lead: 'The classic you cannot go wrong with. An hour in which I work through the back, legs, arms and neck, and not one spot is forgotten.',
       photoAlt: 'Classic full-body massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Classic full-body massage - an hour of complete recovery.',
-      factDurationV: '60 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What classic massage is',
@@ -154,11 +154,11 @@ module.exports = {
       h2Price: 'Price of classic massage',
       priceName: 'Classic massage',
       priceDesc: 'Back, neck, legs and arms within one hour. The price is final - we are not VAT payers.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
-        { q: 'How much does a classic massage cost?', a: 'A classic full-body massage is 1 300 CZK for 60 minutes. A shorter targeted back massage is 700 CZK for 30 minutes.' },
+        { q: 'How much does a classic massage cost?', a: 'A classic full-body massage is {{price}} CZK for {{min}} minutes. A shorter targeted back massage is {{price:masaz-zad}} CZK for {{min:masaz-zad}} minutes.' },
         { q: 'What does a full-body massage include?', a: 'Within the hour I work the back, neck, the back and front of the legs, and the arms. The face and abdomen are not included - we have separate treatments for those.' },
         { q: 'Is an hour really enough for the whole body?', a: 'Yes, with good judgement. Roughly half the time goes to the back and neck, the rest to legs and arms. If you want one area worked more, say so at the start.' },
         { q: 'How often should I come?', a: 'To keep the muscles in good shape, once every three to four weeks is enough. With pain or intense training, weekly is fine.' },
@@ -177,7 +177,7 @@ module.exports = {
       lead: 'Классика, с которой невозможно ошибиться. Час, за который я прорабатываю спину, ноги, руки и шею, и ни одно место не остаётся забытым.',
       photoAlt: 'Классический массаж всего тела в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Классический массаж всего тела - час полного восстановления.',
-      factDurationV: '60 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое классический массаж',
@@ -219,11 +219,11 @@ module.exports = {
       h2Price: 'Цена классического массажа',
       priceName: 'Классический массаж',
       priceDesc: 'Спина, шея, ноги и руки за один час. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '60 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [
-        { q: 'Сколько стоит классический массаж?', a: 'Классический массаж всего тела стоит 1 300 Kč за 60 минут. Более короткий точечный массаж спины обойдётся в 700 Kč за 30 минут.' },
+        { q: 'Сколько стоит классический массаж?', a: 'Классический массаж всего тела стоит {{price}} Kč за {{min}} минут. Более короткий точечный массаж спины обойдётся в {{price:masaz-zad}} Kč за {{min:masaz-zad}} минут.' },
         { q: 'Что входит в массаж всего тела?', a: 'За час я прорабатываю спину, шею, заднюю и переднюю поверхность ног и руки. Лицо и живот не входят - для них есть отдельные процедуры.' },
         { q: 'Успеть за час всё тело - реально?', a: 'Да, при разумном распределении. Примерно половина времени уходит на спину и шею, остальное на ноги и руки. Если хотите проработать какую-то зону подробнее, скажите в начале.' },
         { q: 'Как часто ходить на массаж?', a: 'Для поддержания мышц в форме достаточно раза в три-четыре недели. При болях или интенсивных тренировках можно и раз в неделю.' },

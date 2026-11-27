@@ -1,7 +1,7 @@
 /* Anticelulitidová masáž. Keywords: anticelulitidová masáž praha,
    anticelulitidní masáž, masáž proti celulitidě, masáž stehen a hýždí
 
-   Cena 1 500 Kč / 45 min podle ceníku v content.js. */
+   Cena a délka: data/services.json (editovat v /admin/). */
 module.exports = {
   slug: 'anticelulitidova-masaz',
   hero: '22-anticelulitidova-masaz-photo.webp',
@@ -15,22 +15,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Anticelulitidová masáž Praha - 1 500 Kč | Massage 4 Beauty',
-      desc: 'Anticelulitidová masáž v Praze 4. Intenzivní práce na problémových partiích zlepšuje prokrvení a zpevňuje pokožku. 45 minut za 1 500 Kč, online rezervace.',
+      title: 'Anticelulitidová masáž Praha - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Anticelulitidová masáž v Praze 4. Intenzivní práce na problémových partiích zlepšuje prokrvení a zpevňuje pokožku. {{min}} minut za {{price}} Kč, online rezervace.',
       ogTitle: 'Anticelulitidová masáž Praha | Massage 4 Beauty',
-      ogDesc: 'Masáž problémových partií v Praze 4 - prokrvení a pevnější pokožka. 45 minut za 1 500 Kč.'
+      ogDesc: 'Masáž problémových partií v Praze 4 - prokrvení a pevnější pokožka. {{min}} minut za {{price}} Kč.'
     },
     en: {
-      title: 'Anti-Cellulite Massage Prague - 1 500 CZK | Massage 4 Beauty',
-      desc: 'Anti-cellulite massage in Prague 4. Intensive work on problem areas improves circulation and firms the skin. 45 minutes, 1 500 CZK. Book online.',
+      title: 'Anti-Cellulite Massage Prague - {{price}} CZK | Massage 4 Beauty',
+      desc: 'Anti-cellulite massage in Prague 4. Intensive work on problem areas improves circulation and firms the skin. {{min}} minutes, {{price}} CZK. Book online.',
       ogTitle: 'Anti-Cellulite Massage Prague | Massage 4 Beauty',
-      ogDesc: 'Massage of problem areas in Prague 4 - better circulation and firmer skin. 45 minutes, 1 500 CZK.'
+      ogDesc: 'Massage of problem areas in Prague 4 - better circulation and firmer skin. {{min}} minutes, {{price}} CZK.'
     },
     ru: {
-      title: 'Антицеллюлитный массаж Прага - 1 500 Kč | Massage 4 Beauty',
-      desc: 'Антицеллюлитный массаж в Праге 4. Интенсивная работа с проблемными зонами улучшает кровообращение и повышает упругость кожи. 45 минут, 1 500 Kč.',
+      title: 'Антицеллюлитный массаж Прага - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Антицеллюлитный массаж в Праге 4. Интенсивная работа с проблемными зонами улучшает кровообращение и повышает упругость кожи. {{min}} минут, {{price}} Kč.',
       ogTitle: 'Антицеллюлитный массаж Прага | Massage 4 Beauty',
-      ogDesc: 'Массаж проблемных зон в Праге 4 - кровообращение и упругая кожа. 45 минут, 1 500 Kč.'
+      ogDesc: 'Массаж проблемных зон в Праге 4 - кровообращение и упругая кожа. {{min}} минут, {{price}} Kč.'
     }
   },
 
@@ -49,7 +49,7 @@ module.exports = {
       lead: 'Intenzivní práce na problémových partiích. Masáž zlepšuje prokrvení, podporuje odbourávání tuku a zpevňuje pokožku.',
       photoAlt: 'Anticelulitidová masáž nohou ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Anticelulitidová masáž - práce na nohou.',
-      factDurationV: '45 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je anticelulitidová masáž',
@@ -91,7 +91,7 @@ module.exports = {
       h2Price: 'Cena anticelulitidové masáže',
       priceName: 'Anticelulitidová masáž',
       priceDesc: 'Intenzivní masáž problémových partií. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -113,7 +113,7 @@ module.exports = {
       lead: 'Intensive work on problem areas. The massage improves circulation, stimulates fat breakdown and firms the skin.',
       photoAlt: 'Anti-cellulite leg massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Anti-cellulite massage - working on the legs.',
-      factDurationV: '45 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What anti-cellulite massage is',
@@ -155,7 +155,7 @@ module.exports = {
       h2Price: 'Price of anti-cellulite massage',
       priceName: 'Anti-Cellulite Massage',
       priceDesc: 'Intensive massage of problem areas. The price is final - we are not VAT payers.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -177,7 +177,7 @@ module.exports = {
       lead: 'Интенсивная работа с проблемными зонами. Массаж улучшает кровообращение, стимулирует расщепление жира и повышает упругость кожи.',
       photoAlt: 'Антицеллюлитный массаж ног в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Антицеллюлитный массаж - работа с ногами.',
-      factDurationV: '45 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое антицеллюлитный массаж',
@@ -219,7 +219,7 @@ module.exports = {
       h2Price: 'Цена антицеллюлитного массажа',
       priceName: 'Антицеллюлитный массаж',
       priceDesc: 'Интенсивный массаж проблемных зон. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '45 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [
