@@ -4,7 +4,7 @@
    ============================================================ */
 window.CONTENT = {
   contact: {
-    address: "Děkanská vinice I 819/16, Praha 4 – Nusle",
+    address: "Děkanská vinice I 819/16, Praha 4 - Nusle",
     phone: "+420 721 761 411",
     email: "beautymassage.prague@gmail.com",
   },
@@ -189,7 +189,7 @@ window.CONTENT = {
       pricesEyebrow: "Ceník", pricesH2: "Procedury a ceny",
       groupFace: "Obličej", groupBody: "Tělo",
       contactEyebrow: "Kontakt", contactH2: "Objednejte se",
-      contactSub: "Napište nám a pomůžeme vám vybrat vhodnou proceduru i termín návštěvy.",
+      contactSub: "Masáže Praha 4 - Nusle, pár minut od Pankráce a Vyšehradu. Napište nám a pomůžeme vám vybrat vhodnou proceduru i termín návštěvy.",
       lblAddress: "Adresa", lblPhone: "Telefon", lblEmail: "E-mail",
       fName: "Vaše jméno", fPhone: "Telefon", fEmail: "E-mail", fPhoneInvalid: "Zadejte prosím telefonní číslo alespoň s 9 číslicemi.", fEmailInvalid: "Zadejte prosím platnou e-mailovou adresu.", fTreatment: "Procedura (volitelné)", fMessage: "Zpráva", fSend: "Odeslat poptávku",
       formThanks: "Děkujeme! Brzy se vám ozveme.",
@@ -258,11 +258,11 @@ window.CONTENT = {
       visitHours: "St-Pá 9:00-20:00 · So-Ne 10:00-17:00 · Po, Út zavřeno",
       visitNav: "Navigovat",
       visitMore: "Kontakt a mapa",
-      contactTitle: "Kontakt - masážní studio Praha 4 Nusle | Massage 4 Beauty",
-      contactDesc: "Massage 4 Beauty, Děkanská vinice I 819/16, Praha 4 - Nusle. Otevírací doba, telefon, e-mail, mapa a navigace do studia.",
+      contactTitle: "Kontakt - masáže Praha 4, Nusle, Pankrác | Massage 4 Beauty",
+      contactDesc: "Massage 4 Beauty, Děkanská vinice I 819/16, Praha 4 - Nusle, kousek od Pankráce a Vyšehradu. Otevírací doba, telefon, e-mail, mapa a navigace do studia.",
       contactEyebrow: "Massage 4 Beauty · Praha 4",
       contactH1: "Kontakt a cesta do studia",
-      contactLead: "Studio najdete v Praze 4 - Nuslích. Objednejte se online, zavolejte nebo napište a podle mapy si naplánujte cestu.",
+      contactLead: "Studio najdete v Praze 4 - Nuslích, pár minut od Pankráce a Vyšehradu. Objednejte se online, zavolejte nebo napište a podle mapy si naplánujte cestu.",
       contactBookH: "Objednat masáž",
       mapBtn: "Zobrazit mapu",
       mapNote: "Mapa se načte z Google Maps až po kliknutí. Google pak může uložit cookies.",
