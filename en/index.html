@@ -58,7 +58,7 @@
   <!-- Fonts -->
   <link rel="stylesheet" href="../fonts.css?v=e7604ac8" />
 
-  <link rel="stylesheet" href="../styles.css?v=db843019" />
+  <link rel="stylesheet" href="../styles.css?v=143efcc7" />
   <link rel="stylesheet" href="../advent.css?v=7ede9353" />
 
   <script type="application/ld+json">
@@ -234,6 +234,7 @@
             <linearGradient id="hwGreen" x1="0" y1="0" x2=".16" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#173F2B"/><stop offset=".4" stop-color="#2B6446"/><stop offset=".75" stop-color="#123323"/><stop offset="1" stop-color="#173F2B"/></linearGradient>
             <linearGradient id="hwRed" x1="0" y1="0" x2=".16" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#5A1515"/><stop offset=".4" stop-color="#8E2A2A"/><stop offset=".75" stop-color="#461010"/><stop offset="1" stop-color="#5A1515"/></linearGradient>
             <linearGradient id="hwFrost" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".42"/></linearGradient>
+            <radialGradient id="hwFlame" cx="50%" cy="60%" r="50%"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".9"/><stop offset=".5" stop-color="#FFB45C" stop-opacity=".35"/><stop offset="1" stop-color="#FFB45C" stop-opacity="0"/></radialGradient>
             <filter id="hwBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4"/></filter>
             <filter id="hwShadow" x="-10%" y="-10%" width="120%" height="125%"><feGaussianBlur stdDeviation="10"/></filter>
             <clipPath id="hwGlass"><rect x="132" y="132" width="336" height="456"/></clipPath>
@@ -243,22 +244,47 @@
           <rect x="104" y="104" width="392" height="512" rx="5" fill="#F4F1EA"/>
           <g clip-path="url(#hwGlass)">
             <rect x="132" y="132" width="336" height="456" fill="url(#hwRoom)"/>
-            <rect x="132" y="132" width="336" height="456" fill="url(#hwGlow)"/>
+            <rect class="hw-glow" x="132" y="132" width="336" height="456" fill="url(#hwGlow)"/>
             <g fill="#0B2116" stroke="#F2B66C" stroke-opacity=".38" stroke-width="1.6" stroke-linejoin="round"><path d="M300 318 L266 406 Q300 420 334 406 Z"/><path d="M300 364 L245 452 Q300 466 355 452 Z"/><path d="M300 410 L224 498 Q300 512 376 498 Z"/><path d="M300 456 L203 544 Q300 558 397 544 Z"/><path d="M300 502 L182 590 Q300 604 418 590 Z"/></g>
             <rect x="291" y="574" width="18" height="20" fill="#0A1A11"/>
-            <g fill="#FFD98F" filter="url(#hwBlur)"><circle cx="281.4" cy="407" r="2.8"/><circle cx="300" cy="411" r="2.2"/><circle cx="318.6" cy="407" r="2.8"/><circle cx="266.2" cy="451.9" r="2.8"/><circle cx="288.7" cy="456.4" r="2.2"/><circle cx="311.3" cy="456.4" r="2.8"/><circle cx="333.8" cy="451.9" r="2.8"/><circle cx="250.1" cy="497.2" r="2.8"/><circle cx="275.1" cy="501.6" r="2.2"/><circle cx="300" cy="503" r="2.8"/><circle cx="324.9" cy="501.6" r="2.8"/><circle cx="349.9" cy="497.2" r="2.2"/><circle cx="233.7" cy="542.8" r="2.8"/><circle cx="260.2" cy="546.8" r="2.2"/><circle cx="286.7" cy="548.8" r="2.8"/><circle cx="313.3" cy="548.8" r="2.8"/><circle cx="339.8" cy="546.8" r="2.2"/><circle cx="366.3" cy="542.8" r="2.8"/><circle cx="217.1" cy="588.4" r="2.8"/><circle cx="244.7" cy="592.1" r="2.2"/><circle cx="272.4" cy="594.3" r="2.8"/><circle cx="300" cy="595" r="2.8"/><circle cx="327.6" cy="594.3" r="2.2"/><circle cx="355.3" cy="592.1" r="2.8"/><circle cx="382.9" cy="588.4" r="2.8"/></g>
+            <g class="hw-lights" fill="#FFD98F" filter="url(#hwBlur)"><circle cx="281.4" cy="407" r="2.8"/><circle cx="300" cy="411" r="2.2"/><circle cx="318.6" cy="407" r="2.8"/><circle cx="266.2" cy="451.9" r="2.8"/><circle cx="288.7" cy="456.4" r="2.2"/><circle cx="311.3" cy="456.4" r="2.8"/><circle cx="333.8" cy="451.9" r="2.8"/><circle cx="250.1" cy="497.2" r="2.8"/><circle cx="275.1" cy="501.6" r="2.2"/><circle cx="300" cy="503" r="2.8"/><circle cx="324.9" cy="501.6" r="2.8"/><circle cx="349.9" cy="497.2" r="2.2"/><circle cx="233.7" cy="542.8" r="2.8"/><circle cx="260.2" cy="546.8" r="2.2"/><circle cx="286.7" cy="548.8" r="2.8"/><circle cx="313.3" cy="548.8" r="2.8"/><circle cx="339.8" cy="546.8" r="2.2"/><circle cx="366.3" cy="542.8" r="2.8"/><circle cx="217.1" cy="588.4" r="2.8"/><circle cx="244.7" cy="592.1" r="2.2"/><circle cx="272.4" cy="594.3" r="2.8"/><circle cx="300" cy="595" r="2.8"/><circle cx="327.6" cy="594.3" r="2.2"/><circle cx="355.3" cy="592.1" r="2.8"/><circle cx="382.9" cy="588.4" r="2.8"/></g>
             <g fill="#FFF1C9"><circle cx="281.4" cy="407" r="1.3"/><circle cx="300" cy="411" r="1"/><circle cx="318.6" cy="407" r="1.3"/><circle cx="266.2" cy="451.9" r="1.3"/><circle cx="288.7" cy="456.4" r="1"/><circle cx="311.3" cy="456.4" r="1.3"/><circle cx="333.8" cy="451.9" r="1.3"/><circle cx="250.1" cy="497.2" r="1.3"/><circle cx="275.1" cy="501.6" r="1"/><circle cx="300" cy="503" r="1.3"/><circle cx="324.9" cy="501.6" r="1.3"/><circle cx="349.9" cy="497.2" r="1"/><circle cx="233.7" cy="542.8" r="1.3"/><circle cx="260.2" cy="546.8" r="1"/><circle cx="286.7" cy="548.8" r="1.3"/><circle cx="313.3" cy="548.8" r="1.3"/><circle cx="339.8" cy="546.8" r="1"/><circle cx="366.3" cy="542.8" r="1.3"/><circle cx="217.1" cy="588.4" r="1.3"/><circle cx="244.7" cy="592.1" r="1"/><circle cx="272.4" cy="594.3" r="1.3"/><circle cx="300" cy="595" r="1.3"/><circle cx="327.6" cy="594.3" r="1"/><circle cx="355.3" cy="592.1" r="1.3"/><circle cx="382.9" cy="588.4" r="1.3"/></g>
             <path d="M300 299L303.2 307.6L312.4 308L305.2 313.7L307.6 322.5L300 317.5L292.4 322.5L294.8 313.7L287.6 308L296.8 307.6Z" fill="#E9C46A" filter="url(#hwBlur)"/>
             <path d="M300 301L302.7 308.3L310.5 308.6L304.4 313.4L306.5 320.9L300 316.6L293.5 320.9L295.6 313.4L289.5 308.6L297.3 308.3Z" fill="#F6DC8E"/>
-            <path d="M132 132 L250 132 C240 230 202.2 340 184 408 C206.2 478 236 548 244 588 L132 588 Z" fill="url(#hwRed)"/>
-            <path d="M132 132 L228 132 C218 230 182.4 340 168 408 C186.4 478 214 548 222 588 L132 588 Z" fill="url(#hwGreen)"/>
-            <path d="M468 132 L350 132 C360 230 397.8 340 416 408 C393.8 478 364 548 356 588 L468 588 Z" fill="url(#hwRed)"/>
-            <path d="M468 132 L372 132 C382 230 417.6 340 432 408 C413.6 478 386 548 378 588 L468 588 Z" fill="url(#hwGreen)"/>
-            <rect x="150" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
-            <rect x="424" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            <g class="hw-cur hw-cur-l">
+              <path d="M132 132 L250 132 C240 230 202.2 340 184 408 C206.2 478 236 548 244 588 L132 588 Z" fill="url(#hwRed)"/>
+              <path d="M132 132 L228 132 C218 230 182.4 340 168 408 C186.4 478 214 548 222 588 L132 588 Z" fill="url(#hwGreen)"/>
+              <rect x="150" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            </g>
+            <g class="hw-cur hw-cur-r">
+              <path d="M468 132 L350 132 C360 230 397.8 340 416 408 C393.8 478 364 548 356 588 L468 588 Z" fill="url(#hwRed)"/>
+              <path d="M468 132 L372 132 C382 230 417.6 340 432 408 C413.6 478 386 548 378 588 L468 588 Z" fill="url(#hwGreen)"/>
+              <rect x="424" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            </g>
             <path d="M132 132H468V156Q412 198 356 160Q300 202 244 160Q188 198 132 156Z" fill="url(#hwRed)"/>
             <path d="M132 156Q188 198 244 160Q300 202 356 160Q412 198 468 156" fill="none" stroke="#C9A256" stroke-width="2.5"/>
-            <rect x="132" y="540" width="336" height="48" fill="url(#hwFrost)"/>
+            <rect x="132" y="540" width="336" height="48" fill="url(#hwFrost)" opacity=".7"/>
+            <g class="hw-candle">
+              <circle class="hw-halo" cx="196" cy="543" r="26" fill="url(#hwFlame)"/>
+              <rect x="189" y="552" width="14" height="36" rx="2" fill="#EFE4CC"/>
+              <rect x="189" y="552" width="5" height="36" rx="2" fill="#fff" opacity=".35"/>
+              <path d="M196 552 v-4" stroke="#3A2A1A" stroke-width="1.4"/>
+              <path class="hw-flame" d="M196 534 C201 541 200 548 196 549 C192 548 191 541 196 534Z" fill="#FFD27A"/>
+            </g>
+            <g class="hw-candle">
+              <circle class="hw-halo" cx="404" cy="543" r="26" fill="url(#hwFlame)"/>
+              <rect x="397" y="552" width="14" height="36" rx="2" fill="#EFE4CC"/>
+              <rect x="397" y="552" width="5" height="36" rx="2" fill="#fff" opacity=".35"/>
+              <path d="M404 552 v-4" stroke="#3A2A1A" stroke-width="1.4"/>
+              <path class="hw-flame" d="M404 534 C409 541 408 548 404 549 C400 548 399 541 404 534Z" fill="#FFD27A"/>
+            </g>
+            <g class="hw-candle">
+              <circle class="hw-halo" cx="222" cy="557" r="26" fill="url(#hwFlame)"/>
+              <rect x="215" y="566" width="14" height="22" rx="2" fill="#EFE4CC"/>
+              <rect x="215" y="566" width="5" height="22" rx="2" fill="#fff" opacity=".35"/>
+              <path d="M222 566 v-4" stroke="#3A2A1A" stroke-width="1.4"/>
+              <path class="hw-flame" d="M222 548 C227 555 226 562 222 563 C218 562 217 555 222 548Z" fill="#FFD27A"/>
+            </g>
             <path d="M132 132H262L132 336Z" fill="#fff" opacity=".05"/>
             <path d="M300 132H330L132 448V400Z" fill="#fff" opacity=".035"/>
           </g>
@@ -379,272 +405,232 @@
       <div class="prices-grid">
         <div class="price-col">
           <div class="group-head"><span>Face</span><span class="group-rule"></span></div>
-          <div id="faceList">
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Signature Massage by Liudmyla - Neck, Décolleté, Face &amp; Head</div>
-              <div class="price-desc">My own technique combining specialised massage methods: improves skin tone, relieves facial tension, reduces puffiness and restores a fresh, radiant look - visible straight away.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 600 CZK</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Signature%20Massage%20by%20Liudmyla%20-%20Neck%2C%20D%C3%A9collet%C3%A9%2C%20Face%20%26%20Head#contact"
-                 data-treatment="Signature Massage by Liudmyla - Neck, Décolleté, Face &amp; Head"
-                 aria-label="Order Signature Massage by Liudmyla - Neck, Décolleté, Face &amp; Head">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Facial Lymphatic Massage</div>
-              <div class="price-desc">Very gentle drainage that clears puffiness, reduces under-eye bags and sharpens the contours of the face.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 000 CZK</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Facial%20Lymphatic%20Massage#contact"
-                 data-treatment="Facial Lymphatic Massage"
-                 aria-label="Order Facial Lymphatic Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Myofascial Facial Massage</div>
-              <div class="price-desc">Intensive work with facial muscles, including the inner cheek area. Sculpts the contour, reduces nasolabial folds and sagging.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 300 CZK</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Myofascial%20Facial%20Massage#contact"
-                 data-treatment="Myofascial Facial Massage"
-                 aria-label="Order Myofascial Facial Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Neck, Décolleté &amp; Hands Massage</div>
-              <div class="price-desc">Improves blood flow and lymph drainage while relaxing the muscles of the neck and chest area.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 200 CZK</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Neck%2C%20D%C3%A9collet%C3%A9%20%26%20Hands%20Massage#contact"
-                 data-treatment="Neck, Décolleté &amp; Hands Massage"
-                 aria-label="Order Neck, Décolleté &amp; Hands Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Lifting Massage</div>
-              <div class="price-desc">Reduces puffiness under the eyes, improves lymphatic drainage, gives the face a lighter, more lifted appearance.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 000 CZK</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Lifting%20Massage#contact"
-                 data-treatment="Lifting Massage"
-                 aria-label="Order Lifting Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Vacuum (Cupping) Facial Massage</div>
-              <div class="price-desc">Focuses on muscle toning and strengthening, enhancing skin elasticity and facial contours.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">800 CZK</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Vacuum%20(Cupping)%20Facial%20Massage#contact"
-                 data-treatment="Vacuum (Cupping) Facial Massage"
-                 aria-label="Order Vacuum (Cupping) Facial Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Gua Sha Massage</div>
-              <div class="price-desc">A draining, contouring treatment that relieves tension and enhances skin tone using traditional Gua Sha techniques.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">800 CZK</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Gua%20Sha%20Massage#contact"
-                 data-treatment="Gua Sha Massage"
-                 aria-label="Order Gua Sha Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Buccal Massage</div>
-              <div class="price-desc">A facial massage technique performed both externally and through the oral cavity. Helps relieve facial muscle tension, improve microcirculation, increase skin tone and define facial contours. Promotes natural rejuvenation and deep relaxation.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">800 CZK</div>
-              <div class="price-min">30 min</div>
-              <a class="price-order" href="?treatment=Buccal%20Massage#contact"
-                 data-treatment="Buccal Massage"
-                 aria-label="Order Buccal Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Alginate Mask · add to your massage</div>
-              <div class="price-desc">Reduces swelling and redness, evens out skin tone, deeply moisturises and soothes the skin.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">250 CZK</div>
-              <div class="price-min">15 min</div>
-              <a class="price-order" href="?treatment=Alginate%20Mask%20%C2%B7%20add%20to%20your%20massage#contact"
-                 data-treatment="Alginate Mask · add to your massage"
-                 aria-label="Order Alginate Mask · add to your massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Head Massage</div>
-              <div class="price-desc">Relaxes the nervous system, stimulates hair growth, reduces stress and helps prevent headaches.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">600 CZK</div>
-              <div class="price-min">30 min</div>
-              <a class="price-order" href="?treatment=Head%20Massage#contact"
-                 data-treatment="Head Massage"
-                 aria-label="Order Head Massage">Order</a>
-            </div>
-          </div>
+          <div class="price-cards" id="faceList">
+          <a class="price-card" href="?treatment=Signature%20Massage%20by%20Liudmyla%20-%20Neck%2C%20D%C3%A9collet%C3%A9%2C%20Face%20%26%20Head#contact"
+             data-treatment="Signature Massage by Liudmyla - Neck, Décolleté, Face &amp; Head"
+             aria-label="Order Signature Massage by Liudmyla - Neck, Décolleté, Face &amp; Head, 1 600 CZK">
+            <span class="price-name">Signature Massage by Liudmyla - Neck, Décolleté, Face &amp; Head</span>
+            <span class="price-desc">My own technique combining specialised massage methods: improves skin tone, relieves facial tension, reduces puffiness and restores a fresh, radiant look - visible straight away.</span>
+            <span class="price-foot">
+              <span class="price-val">1 600 CZK</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Facial%20Lymphatic%20Massage#contact"
+             data-treatment="Facial Lymphatic Massage"
+             aria-label="Order Facial Lymphatic Massage, 1 000 CZK">
+            <span class="price-name">Facial Lymphatic Massage</span>
+            <span class="price-desc">Very gentle drainage that clears puffiness, reduces under-eye bags and sharpens the contours of the face.</span>
+            <span class="price-foot">
+              <span class="price-val">1 000 CZK</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Myofascial%20Facial%20Massage#contact"
+             data-treatment="Myofascial Facial Massage"
+             aria-label="Order Myofascial Facial Massage, 1 300 CZK">
+            <span class="price-name">Myofascial Facial Massage</span>
+            <span class="price-desc">Intensive work with facial muscles, including the inner cheek area. Sculpts the contour, reduces nasolabial folds and sagging.</span>
+            <span class="price-foot">
+              <span class="price-val">1 300 CZK</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Neck%2C%20D%C3%A9collet%C3%A9%20%26%20Hands%20Massage#contact"
+             data-treatment="Neck, Décolleté &amp; Hands Massage"
+             aria-label="Order Neck, Décolleté &amp; Hands Massage, 1 200 CZK">
+            <span class="price-name">Neck, Décolleté &amp; Hands Massage</span>
+            <span class="price-desc">Improves blood flow and lymph drainage while relaxing the muscles of the neck and chest area.</span>
+            <span class="price-foot">
+              <span class="price-val">1 200 CZK</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Lifting%20Massage#contact"
+             data-treatment="Lifting Massage"
+             aria-label="Order Lifting Massage, 1 000 CZK">
+            <span class="price-name">Lifting Massage</span>
+            <span class="price-desc">Reduces puffiness under the eyes, improves lymphatic drainage, gives the face a lighter, more lifted appearance.</span>
+            <span class="price-foot">
+              <span class="price-val">1 000 CZK</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Vacuum%20(Cupping)%20Facial%20Massage#contact"
+             data-treatment="Vacuum (Cupping) Facial Massage"
+             aria-label="Order Vacuum (Cupping) Facial Massage, 800 CZK">
+            <span class="price-name">Vacuum (Cupping) Facial Massage</span>
+            <span class="price-desc">Focuses on muscle toning and strengthening, enhancing skin elasticity and facial contours.</span>
+            <span class="price-foot">
+              <span class="price-val">800 CZK</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Gua%20Sha%20Massage#contact"
+             data-treatment="Gua Sha Massage"
+             aria-label="Order Gua Sha Massage, 800 CZK">
+            <span class="price-name">Gua Sha Massage</span>
+            <span class="price-desc">A draining, contouring treatment that relieves tension and enhances skin tone using traditional Gua Sha techniques.</span>
+            <span class="price-foot">
+              <span class="price-val">800 CZK</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Buccal%20Massage#contact"
+             data-treatment="Buccal Massage"
+             aria-label="Order Buccal Massage, 800 CZK">
+            <span class="price-name">Buccal Massage</span>
+            <span class="price-desc">A facial massage technique performed both externally and through the oral cavity. Helps relieve facial muscle tension, improve microcirculation, increase skin tone and define facial contours. Promotes natural rejuvenation and deep relaxation.</span>
+            <span class="price-foot">
+              <span class="price-val">800 CZK</span>
+              <span class="price-min">30 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Alginate%20Mask%20%C2%B7%20add%20to%20your%20massage#contact"
+             data-treatment="Alginate Mask · add to your massage"
+             aria-label="Order Alginate Mask · add to your massage, 250 CZK">
+            <span class="price-name">Alginate Mask · add to your massage</span>
+            <span class="price-desc">Reduces swelling and redness, evens out skin tone, deeply moisturises and soothes the skin.</span>
+            <span class="price-foot">
+              <span class="price-val">250 CZK</span>
+              <span class="price-min">15 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Head%20Massage#contact"
+             data-treatment="Head Massage"
+             aria-label="Order Head Massage, 600 CZK">
+            <span class="price-name">Head Massage</span>
+            <span class="price-desc">Relaxes the nervous system, stimulates hair growth, reduces stress and helps prevent headaches.</span>
+            <span class="price-foot">
+              <span class="price-val">600 CZK</span>
+              <span class="price-min">30 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
           </div>
         </div>
         <div class="price-col">
           <div class="group-head"><span>Body</span><span class="group-rule"></span></div>
-          <div id="bodyList">
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Sports Massage</div>
-              <div class="price-desc">Muscle recovery after exertion and intense training - relieves tension, reduces soreness, speeds up recovery.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 600 CZK</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Sports%20Massage#contact"
-                 data-treatment="Sports Massage"
-                 aria-label="Order Sports Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Massage with Bamboo Whisks</div>
-              <div class="price-desc">The body is gently warmed and massaged with bamboo whisks, improving circulation, lymph flow and skin tone.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 600 CZK</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Massage%20with%20Bamboo%20Whisks#contact"
-                 data-treatment="Massage with Bamboo Whisks"
-                 aria-label="Order Massage with Bamboo Whisks">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Lymphatic Drainage Massage</div>
-              <div class="price-desc">Improves lymph flow, reduces swelling and puffiness, supports metabolism and overall well-being.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 500 CZK</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Lymphatic%20Drainage%20Massage#contact"
-                 data-treatment="Lymphatic Drainage Massage"
-                 aria-label="Order Lymphatic Drainage Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Anti-Cellulite Massage</div>
-              <div class="price-desc">Intensive work on problem areas - improves circulation, stimulates fat breakdown, increases skin firmness.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 500 CZK</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Anti-Cellulite%20Massage#contact"
-                 data-treatment="Anti-Cellulite Massage"
-                 aria-label="Order Anti-Cellulite Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Honey Massage</div>
-              <div class="price-desc">Natural honey cleanses the skin and activates metabolism, leaving skin smoother, softer and refreshed.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 500 CZK</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Honey%20Massage#contact"
-                 data-treatment="Honey Massage"
-                 aria-label="Order Honey Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Classic Massage</div>
-              <div class="price-desc">A universal procedure for relaxation and overall wellness - improves circulation and restores energy.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 300 CZK</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Classic%20Massage#contact"
-                 data-treatment="Classic Massage"
-                 aria-label="Order Classic Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Aroma Massage</div>
-              <div class="price-desc">Classic techniques with individually selected essential oils - deeply relaxing, lowers stress, improves mood.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 300 CZK</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Aroma%20Massage#contact"
-                 data-treatment="Aroma Massage"
-                 aria-label="Order Aroma Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Vacuum (Cupping) Body Massage</div>
-              <div class="price-desc">Suction cups actively stimulate blood and lymph circulation - reduces swelling, fights cellulite.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 200 CZK</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Vacuum%20(Cupping)%20Body%20Massage#contact"
-                 data-treatment="Vacuum (Cupping) Body Massage"
-                 aria-label="Order Vacuum (Cupping) Body Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Back Massage</div>
-              <div class="price-desc">Relieves tension in the back muscles, reduces pain and fatigue, improves circulation and brings deep relaxation and a sense of lightness in the body.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">700 CZK</div>
-              <div class="price-min">30 min</div>
-              <a class="price-order" href="?treatment=Back%20Massage#contact"
-                 data-treatment="Back Massage"
-                 aria-label="Order Back Massage">Order</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Reflexology Foot Massage</div>
-              <div class="price-desc">A technique targeting biologically active points and zones connected to internal organs and body systems. Stimulation of these points activates natural regeneration processes and overall relaxation.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">600 CZK</div>
-              <div class="price-min">30 min</div>
-              <a class="price-order" href="?treatment=Reflexology%20Foot%20Massage#contact"
-                 data-treatment="Reflexology Foot Massage"
-                 aria-label="Order Reflexology Foot Massage">Order</a>
-            </div>
-          </div>
+          <div class="price-cards" id="bodyList">
+          <a class="price-card" href="?treatment=Sports%20Massage#contact"
+             data-treatment="Sports Massage"
+             aria-label="Order Sports Massage, 1 600 CZK">
+            <span class="price-name">Sports Massage</span>
+            <span class="price-desc">Muscle recovery after exertion and intense training - relieves tension, reduces soreness, speeds up recovery.</span>
+            <span class="price-foot">
+              <span class="price-val">1 600 CZK</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Massage%20with%20Bamboo%20Whisks#contact"
+             data-treatment="Massage with Bamboo Whisks"
+             aria-label="Order Massage with Bamboo Whisks, 1 600 CZK">
+            <span class="price-name">Massage with Bamboo Whisks</span>
+            <span class="price-desc">The body is gently warmed and massaged with bamboo whisks, improving circulation, lymph flow and skin tone.</span>
+            <span class="price-foot">
+              <span class="price-val">1 600 CZK</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Lymphatic%20Drainage%20Massage#contact"
+             data-treatment="Lymphatic Drainage Massage"
+             aria-label="Order Lymphatic Drainage Massage, 1 500 CZK">
+            <span class="price-name">Lymphatic Drainage Massage</span>
+            <span class="price-desc">Improves lymph flow, reduces swelling and puffiness, supports metabolism and overall well-being.</span>
+            <span class="price-foot">
+              <span class="price-val">1 500 CZK</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Anti-Cellulite%20Massage#contact"
+             data-treatment="Anti-Cellulite Massage"
+             aria-label="Order Anti-Cellulite Massage, 1 500 CZK">
+            <span class="price-name">Anti-Cellulite Massage</span>
+            <span class="price-desc">Intensive work on problem areas - improves circulation, stimulates fat breakdown, increases skin firmness.</span>
+            <span class="price-foot">
+              <span class="price-val">1 500 CZK</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Honey%20Massage#contact"
+             data-treatment="Honey Massage"
+             aria-label="Order Honey Massage, 1 500 CZK">
+            <span class="price-name">Honey Massage</span>
+            <span class="price-desc">Natural honey cleanses the skin and activates metabolism, leaving skin smoother, softer and refreshed.</span>
+            <span class="price-foot">
+              <span class="price-val">1 500 CZK</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Classic%20Massage#contact"
+             data-treatment="Classic Massage"
+             aria-label="Order Classic Massage, 1 300 CZK">
+            <span class="price-name">Classic Massage</span>
+            <span class="price-desc">A universal procedure for relaxation and overall wellness - improves circulation and restores energy.</span>
+            <span class="price-foot">
+              <span class="price-val">1 300 CZK</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Aroma%20Massage#contact"
+             data-treatment="Aroma Massage"
+             aria-label="Order Aroma Massage, 1 300 CZK">
+            <span class="price-name">Aroma Massage</span>
+            <span class="price-desc">Classic techniques with individually selected essential oils - deeply relaxing, lowers stress, improves mood.</span>
+            <span class="price-foot">
+              <span class="price-val">1 300 CZK</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Vacuum%20(Cupping)%20Body%20Massage#contact"
+             data-treatment="Vacuum (Cupping) Body Massage"
+             aria-label="Order Vacuum (Cupping) Body Massage, 1 200 CZK">
+            <span class="price-name">Vacuum (Cupping) Body Massage</span>
+            <span class="price-desc">Suction cups actively stimulate blood and lymph circulation - reduces swelling, fights cellulite.</span>
+            <span class="price-foot">
+              <span class="price-val">1 200 CZK</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Back%20Massage#contact"
+             data-treatment="Back Massage"
+             aria-label="Order Back Massage, 700 CZK">
+            <span class="price-name">Back Massage</span>
+            <span class="price-desc">Relieves tension in the back muscles, reduces pain and fatigue, improves circulation and brings deep relaxation and a sense of lightness in the body.</span>
+            <span class="price-foot">
+              <span class="price-val">700 CZK</span>
+              <span class="price-min">30 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Reflexology%20Foot%20Massage#contact"
+             data-treatment="Reflexology Foot Massage"
+             aria-label="Order Reflexology Foot Massage, 600 CZK">
+            <span class="price-name">Reflexology Foot Massage</span>
+            <span class="price-desc">A technique targeting biologically active points and zones connected to internal organs and body systems. Stimulation of these points activates natural regeneration processes and overall relaxation.</span>
+            <span class="price-foot">
+              <span class="price-val">600 CZK</span>
+              <span class="price-min">30 min</span>
+              <span class="price-order">Order</span>
+            </span>
+          </a>
           </div>
         </div>
       </div>
@@ -794,7 +780,7 @@
   </a>
 
   <script src="../advent-site.js?v=af4174b7" defer></script>
-  <script src="../script.js?v=39c465d6"></script>
+  <script src="../script.js?v=d7faa0fa"></script>
   <script src="../advent.js?v=cb336805"></script>
 </body>
 </html>

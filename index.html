@@ -58,7 +58,7 @@
   <!-- Fonts -->
   <link rel="stylesheet" href="fonts.css?v=e7604ac8" />
 
-  <link rel="stylesheet" href="styles.css?v=db843019" />
+  <link rel="stylesheet" href="styles.css?v=143efcc7" />
   <link rel="stylesheet" href="advent.css?v=7ede9353" />
 
   <script type="application/ld+json">
@@ -234,6 +234,7 @@
             <linearGradient id="hwGreen" x1="0" y1="0" x2=".16" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#173F2B"/><stop offset=".4" stop-color="#2B6446"/><stop offset=".75" stop-color="#123323"/><stop offset="1" stop-color="#173F2B"/></linearGradient>
             <linearGradient id="hwRed" x1="0" y1="0" x2=".16" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#5A1515"/><stop offset=".4" stop-color="#8E2A2A"/><stop offset=".75" stop-color="#461010"/><stop offset="1" stop-color="#5A1515"/></linearGradient>
             <linearGradient id="hwFrost" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".42"/></linearGradient>
+            <radialGradient id="hwFlame" cx="50%" cy="60%" r="50%"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".9"/><stop offset=".5" stop-color="#FFB45C" stop-opacity=".35"/><stop offset="1" stop-color="#FFB45C" stop-opacity="0"/></radialGradient>
             <filter id="hwBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4"/></filter>
             <filter id="hwShadow" x="-10%" y="-10%" width="120%" height="125%"><feGaussianBlur stdDeviation="10"/></filter>
             <clipPath id="hwGlass"><rect x="132" y="132" width="336" height="456"/></clipPath>
@@ -243,22 +244,47 @@
           <rect x="104" y="104" width="392" height="512" rx="5" fill="#F4F1EA"/>
           <g clip-path="url(#hwGlass)">
             <rect x="132" y="132" width="336" height="456" fill="url(#hwRoom)"/>
-            <rect x="132" y="132" width="336" height="456" fill="url(#hwGlow)"/>
+            <rect class="hw-glow" x="132" y="132" width="336" height="456" fill="url(#hwGlow)"/>
             <g fill="#0B2116" stroke="#F2B66C" stroke-opacity=".38" stroke-width="1.6" stroke-linejoin="round"><path d="M300 318 L266 406 Q300 420 334 406 Z"/><path d="M300 364 L245 452 Q300 466 355 452 Z"/><path d="M300 410 L224 498 Q300 512 376 498 Z"/><path d="M300 456 L203 544 Q300 558 397 544 Z"/><path d="M300 502 L182 590 Q300 604 418 590 Z"/></g>
             <rect x="291" y="574" width="18" height="20" fill="#0A1A11"/>
-            <g fill="#FFD98F" filter="url(#hwBlur)"><circle cx="281.4" cy="407" r="2.8"/><circle cx="300" cy="411" r="2.2"/><circle cx="318.6" cy="407" r="2.8"/><circle cx="266.2" cy="451.9" r="2.8"/><circle cx="288.7" cy="456.4" r="2.2"/><circle cx="311.3" cy="456.4" r="2.8"/><circle cx="333.8" cy="451.9" r="2.8"/><circle cx="250.1" cy="497.2" r="2.8"/><circle cx="275.1" cy="501.6" r="2.2"/><circle cx="300" cy="503" r="2.8"/><circle cx="324.9" cy="501.6" r="2.8"/><circle cx="349.9" cy="497.2" r="2.2"/><circle cx="233.7" cy="542.8" r="2.8"/><circle cx="260.2" cy="546.8" r="2.2"/><circle cx="286.7" cy="548.8" r="2.8"/><circle cx="313.3" cy="548.8" r="2.8"/><circle cx="339.8" cy="546.8" r="2.2"/><circle cx="366.3" cy="542.8" r="2.8"/><circle cx="217.1" cy="588.4" r="2.8"/><circle cx="244.7" cy="592.1" r="2.2"/><circle cx="272.4" cy="594.3" r="2.8"/><circle cx="300" cy="595" r="2.8"/><circle cx="327.6" cy="594.3" r="2.2"/><circle cx="355.3" cy="592.1" r="2.8"/><circle cx="382.9" cy="588.4" r="2.8"/></g>
+            <g class="hw-lights" fill="#FFD98F" filter="url(#hwBlur)"><circle cx="281.4" cy="407" r="2.8"/><circle cx="300" cy="411" r="2.2"/><circle cx="318.6" cy="407" r="2.8"/><circle cx="266.2" cy="451.9" r="2.8"/><circle cx="288.7" cy="456.4" r="2.2"/><circle cx="311.3" cy="456.4" r="2.8"/><circle cx="333.8" cy="451.9" r="2.8"/><circle cx="250.1" cy="497.2" r="2.8"/><circle cx="275.1" cy="501.6" r="2.2"/><circle cx="300" cy="503" r="2.8"/><circle cx="324.9" cy="501.6" r="2.8"/><circle cx="349.9" cy="497.2" r="2.2"/><circle cx="233.7" cy="542.8" r="2.8"/><circle cx="260.2" cy="546.8" r="2.2"/><circle cx="286.7" cy="548.8" r="2.8"/><circle cx="313.3" cy="548.8" r="2.8"/><circle cx="339.8" cy="546.8" r="2.2"/><circle cx="366.3" cy="542.8" r="2.8"/><circle cx="217.1" cy="588.4" r="2.8"/><circle cx="244.7" cy="592.1" r="2.2"/><circle cx="272.4" cy="594.3" r="2.8"/><circle cx="300" cy="595" r="2.8"/><circle cx="327.6" cy="594.3" r="2.2"/><circle cx="355.3" cy="592.1" r="2.8"/><circle cx="382.9" cy="588.4" r="2.8"/></g>
             <g fill="#FFF1C9"><circle cx="281.4" cy="407" r="1.3"/><circle cx="300" cy="411" r="1"/><circle cx="318.6" cy="407" r="1.3"/><circle cx="266.2" cy="451.9" r="1.3"/><circle cx="288.7" cy="456.4" r="1"/><circle cx="311.3" cy="456.4" r="1.3"/><circle cx="333.8" cy="451.9" r="1.3"/><circle cx="250.1" cy="497.2" r="1.3"/><circle cx="275.1" cy="501.6" r="1"/><circle cx="300" cy="503" r="1.3"/><circle cx="324.9" cy="501.6" r="1.3"/><circle cx="349.9" cy="497.2" r="1"/><circle cx="233.7" cy="542.8" r="1.3"/><circle cx="260.2" cy="546.8" r="1"/><circle cx="286.7" cy="548.8" r="1.3"/><circle cx="313.3" cy="548.8" r="1.3"/><circle cx="339.8" cy="546.8" r="1"/><circle cx="366.3" cy="542.8" r="1.3"/><circle cx="217.1" cy="588.4" r="1.3"/><circle cx="244.7" cy="592.1" r="1"/><circle cx="272.4" cy="594.3" r="1.3"/><circle cx="300" cy="595" r="1.3"/><circle cx="327.6" cy="594.3" r="1"/><circle cx="355.3" cy="592.1" r="1.3"/><circle cx="382.9" cy="588.4" r="1.3"/></g>
             <path d="M300 299L303.2 307.6L312.4 308L305.2 313.7L307.6 322.5L300 317.5L292.4 322.5L294.8 313.7L287.6 308L296.8 307.6Z" fill="#E9C46A" filter="url(#hwBlur)"/>
             <path d="M300 301L302.7 308.3L310.5 308.6L304.4 313.4L306.5 320.9L300 316.6L293.5 320.9L295.6 313.4L289.5 308.6L297.3 308.3Z" fill="#F6DC8E"/>
-            <path d="M132 132 L250 132 C240 230 202.2 340 184 408 C206.2 478 236 548 244 588 L132 588 Z" fill="url(#hwRed)"/>
-            <path d="M132 132 L228 132 C218 230 182.4 340 168 408 C186.4 478 214 548 222 588 L132 588 Z" fill="url(#hwGreen)"/>
-            <path d="M468 132 L350 132 C360 230 397.8 340 416 408 C393.8 478 364 548 356 588 L468 588 Z" fill="url(#hwRed)"/>
-            <path d="M468 132 L372 132 C382 230 417.6 340 432 408 C413.6 478 386 548 378 588 L468 588 Z" fill="url(#hwGreen)"/>
-            <rect x="150" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
-            <rect x="424" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            <g class="hw-cur hw-cur-l">
+              <path d="M132 132 L250 132 C240 230 202.2 340 184 408 C206.2 478 236 548 244 588 L132 588 Z" fill="url(#hwRed)"/>
+              <path d="M132 132 L228 132 C218 230 182.4 340 168 408 C186.4 478 214 548 222 588 L132 588 Z" fill="url(#hwGreen)"/>
+              <rect x="150" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            </g>
+            <g class="hw-cur hw-cur-r">
+              <path d="M468 132 L350 132 C360 230 397.8 340 416 408 C393.8 478 364 548 356 588 L468 588 Z" fill="url(#hwRed)"/>
+              <path d="M468 132 L372 132 C382 230 417.6 340 432 408 C413.6 478 386 548 378 588 L468 588 Z" fill="url(#hwGreen)"/>
+              <rect x="424" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            </g>
             <path d="M132 132H468V156Q412 198 356 160Q300 202 244 160Q188 198 132 156Z" fill="url(#hwRed)"/>
             <path d="M132 156Q188 198 244 160Q300 202 356 160Q412 198 468 156" fill="none" stroke="#C9A256" stroke-width="2.5"/>
-            <rect x="132" y="540" width="336" height="48" fill="url(#hwFrost)"/>
+            <rect x="132" y="540" width="336" height="48" fill="url(#hwFrost)" opacity=".7"/>
+            <g class="hw-candle">
+              <circle class="hw-halo" cx="196" cy="543" r="26" fill="url(#hwFlame)"/>
+              <rect x="189" y="552" width="14" height="36" rx="2" fill="#EFE4CC"/>
+              <rect x="189" y="552" width="5" height="36" rx="2" fill="#fff" opacity=".35"/>
+              <path d="M196 552 v-4" stroke="#3A2A1A" stroke-width="1.4"/>
+              <path class="hw-flame" d="M196 534 C201 541 200 548 196 549 C192 548 191 541 196 534Z" fill="#FFD27A"/>
+            </g>
+            <g class="hw-candle">
+              <circle class="hw-halo" cx="404" cy="543" r="26" fill="url(#hwFlame)"/>
+              <rect x="397" y="552" width="14" height="36" rx="2" fill="#EFE4CC"/>
+              <rect x="397" y="552" width="5" height="36" rx="2" fill="#fff" opacity=".35"/>
+              <path d="M404 552 v-4" stroke="#3A2A1A" stroke-width="1.4"/>
+              <path class="hw-flame" d="M404 534 C409 541 408 548 404 549 C400 548 399 541 404 534Z" fill="#FFD27A"/>
+            </g>
+            <g class="hw-candle">
+              <circle class="hw-halo" cx="222" cy="557" r="26" fill="url(#hwFlame)"/>
+              <rect x="215" y="566" width="14" height="22" rx="2" fill="#EFE4CC"/>
+              <rect x="215" y="566" width="5" height="22" rx="2" fill="#fff" opacity=".35"/>
+              <path d="M222 566 v-4" stroke="#3A2A1A" stroke-width="1.4"/>
+              <path class="hw-flame" d="M222 548 C227 555 226 562 222 563 C218 562 217 555 222 548Z" fill="#FFD27A"/>
+            </g>
             <path d="M132 132H262L132 336Z" fill="#fff" opacity=".05"/>
             <path d="M300 132H330L132 448V400Z" fill="#fff" opacity=".035"/>
           </g>
@@ -379,272 +405,232 @@
       <div class="prices-grid">
         <div class="price-col">
           <div class="group-head"><span>Obličej</span><span class="group-rule"></span></div>
-          <div id="faceList">
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Autorská masáž od Liudmyly - krk, dekolt, obličej a hlava</div>
-              <div class="price-desc">Moje vlastní technika, která spojuje specializované masážní metody: zlepšuje tonus pleti, uvolňuje napětí v obličeji, zmírňuje otoky a vrací svěží, zářivý vzhled - viditelně hned.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 600 Kč</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Autorsk%C3%A1%20mas%C3%A1%C5%BE%20od%20Liudmyly%20-%20krk%2C%20dekolt%2C%20obli%C4%8Dej%20a%20hlava#contact"
-                 data-treatment="Autorská masáž od Liudmyly - krk, dekolt, obličej a hlava"
-                 aria-label="Objednat Autorská masáž od Liudmyly - krk, dekolt, obličej a hlava">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Lymfatická masáž obličeje</div>
-              <div class="price-desc">Velmi jemná lymfodrenáž, která odvede otoky, zmenší váčky pod očima a zostří kontury obličeje.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 000 Kč</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Lymfatick%C3%A1%20mas%C3%A1%C5%BE%20obli%C4%8Deje#contact"
-                 data-treatment="Lymfatická masáž obličeje"
-                 aria-label="Objednat Lymfatická masáž obličeje">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Myofasciální masáž obličeje</div>
-              <div class="price-desc">Intenzivní práce s obličejovými svaly včetně vnitřní strany tváří. Modeluje konturu, redukuje nosoretní rýhy a povadlost.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 300 Kč</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Myofasci%C3%A1ln%C3%AD%20mas%C3%A1%C5%BE%20obli%C4%8Deje#contact"
-                 data-treatment="Myofasciální masáž obličeje"
-                 aria-label="Objednat Myofasciální masáž obličeje">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Masáž krku, dekoltu a rukou</div>
-              <div class="price-desc">Zlepšuje prokrvení a lymfatickou drenáž a uvolňuje svaly krku a hrudníku.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 200 Kč</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Mas%C3%A1%C5%BE%20krku%2C%20dekoltu%20a%20rukou#contact"
-                 data-treatment="Masáž krku, dekoltu a rukou"
-                 aria-label="Objednat Masáž krku, dekoltu a rukou">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Liftingová masáž</div>
-              <div class="price-desc">Redukuje otoky pod očima, zlepšuje lymfatickou drenáž a dodává obličeji lehčí, vypnutější vzhled.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 000 Kč</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Liftingov%C3%A1%20mas%C3%A1%C5%BE#contact"
-                 data-treatment="Liftingová masáž"
-                 aria-label="Objednat Liftingová masáž">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Vakuová (baňková) masáž obličeje</div>
-              <div class="price-desc">Zaměřuje se na tonizaci a posílení svalů, zvyšuje pružnost pleti a zvýrazňuje kontury.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">800 Kč</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Vakuov%C3%A1%20(ba%C5%88kov%C3%A1)%20mas%C3%A1%C5%BE%20obli%C4%8Deje#contact"
-                 data-treatment="Vakuová (baňková) masáž obličeje"
-                 aria-label="Objednat Vakuová (baňková) masáž obličeje">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Masáž Gua Sha</div>
-              <div class="price-desc">Drenážní a konturovací procedura, která uvolňuje napětí a zlepšuje tonus pleti tradičními technikami gua sha.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">800 Kč</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Mas%C3%A1%C5%BE%20Gua%20Sha#contact"
-                 data-treatment="Masáž Gua Sha"
-                 aria-label="Objednat Masáž Gua Sha">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Bukální masáž</div>
-              <div class="price-desc">Technika masáže obličeje prováděná zvenčí i přes ústní dutinu. Pomáhá uvolnit napětí svalů obličeje, zlepšit mikrocirkulaci, zvýšit tonus pleti a zpřesnit kontury obličeje. Podporuje přirozené omlazení a hlubokou relaxaci.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">800 Kč</div>
-              <div class="price-min">30 min</div>
-              <a class="price-order" href="?treatment=Buk%C3%A1ln%C3%AD%20mas%C3%A1%C5%BE#contact"
-                 data-treatment="Bukální masáž"
-                 aria-label="Objednat Bukální masáž">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Alginátová maska · přidejte k masáži</div>
-              <div class="price-desc">Zmírňuje otoky a zarudnutí, sjednocuje tón pleti, hloubkově hydratuje a zklidňuje.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">250 Kč</div>
-              <div class="price-min">15 min</div>
-              <a class="price-order" href="?treatment=Algin%C3%A1tov%C3%A1%20maska%20%C2%B7%20p%C5%99idejte%20k%20mas%C3%A1%C5%BEi#contact"
-                 data-treatment="Alginátová maska · přidejte k masáži"
-                 aria-label="Objednat Alginátová maska · přidejte k masáži">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Masáž hlavy</div>
-              <div class="price-desc">Uvolňuje nervový systém, stimuluje růst vlasů, snižuje stres a pomáhá předcházet bolestem hlavy.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">600 Kč</div>
-              <div class="price-min">30 min</div>
-              <a class="price-order" href="?treatment=Mas%C3%A1%C5%BE%20hlavy#contact"
-                 data-treatment="Masáž hlavy"
-                 aria-label="Objednat Masáž hlavy">Objednat</a>
-            </div>
-          </div>
+          <div class="price-cards" id="faceList">
+          <a class="price-card" href="?treatment=Autorsk%C3%A1%20mas%C3%A1%C5%BE%20od%20Liudmyly%20-%20krk%2C%20dekolt%2C%20obli%C4%8Dej%20a%20hlava#contact"
+             data-treatment="Autorská masáž od Liudmyly - krk, dekolt, obličej a hlava"
+             aria-label="Objednat Autorská masáž od Liudmyly - krk, dekolt, obličej a hlava, 1 600 Kč">
+            <span class="price-name">Autorská masáž od Liudmyly - krk, dekolt, obličej a hlava</span>
+            <span class="price-desc">Moje vlastní technika, která spojuje specializované masážní metody: zlepšuje tonus pleti, uvolňuje napětí v obličeji, zmírňuje otoky a vrací svěží, zářivý vzhled - viditelně hned.</span>
+            <span class="price-foot">
+              <span class="price-val">1 600 Kč</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Lymfatick%C3%A1%20mas%C3%A1%C5%BE%20obli%C4%8Deje#contact"
+             data-treatment="Lymfatická masáž obličeje"
+             aria-label="Objednat Lymfatická masáž obličeje, 1 000 Kč">
+            <span class="price-name">Lymfatická masáž obličeje</span>
+            <span class="price-desc">Velmi jemná lymfodrenáž, která odvede otoky, zmenší váčky pod očima a zostří kontury obličeje.</span>
+            <span class="price-foot">
+              <span class="price-val">1 000 Kč</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Myofasci%C3%A1ln%C3%AD%20mas%C3%A1%C5%BE%20obli%C4%8Deje#contact"
+             data-treatment="Myofasciální masáž obličeje"
+             aria-label="Objednat Myofasciální masáž obličeje, 1 300 Kč">
+            <span class="price-name">Myofasciální masáž obličeje</span>
+            <span class="price-desc">Intenzivní práce s obličejovými svaly včetně vnitřní strany tváří. Modeluje konturu, redukuje nosoretní rýhy a povadlost.</span>
+            <span class="price-foot">
+              <span class="price-val">1 300 Kč</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Mas%C3%A1%C5%BE%20krku%2C%20dekoltu%20a%20rukou#contact"
+             data-treatment="Masáž krku, dekoltu a rukou"
+             aria-label="Objednat Masáž krku, dekoltu a rukou, 1 200 Kč">
+            <span class="price-name">Masáž krku, dekoltu a rukou</span>
+            <span class="price-desc">Zlepšuje prokrvení a lymfatickou drenáž a uvolňuje svaly krku a hrudníku.</span>
+            <span class="price-foot">
+              <span class="price-val">1 200 Kč</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Liftingov%C3%A1%20mas%C3%A1%C5%BE#contact"
+             data-treatment="Liftingová masáž"
+             aria-label="Objednat Liftingová masáž, 1 000 Kč">
+            <span class="price-name">Liftingová masáž</span>
+            <span class="price-desc">Redukuje otoky pod očima, zlepšuje lymfatickou drenáž a dodává obličeji lehčí, vypnutější vzhled.</span>
+            <span class="price-foot">
+              <span class="price-val">1 000 Kč</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Vakuov%C3%A1%20(ba%C5%88kov%C3%A1)%20mas%C3%A1%C5%BE%20obli%C4%8Deje#contact"
+             data-treatment="Vakuová (baňková) masáž obličeje"
+             aria-label="Objednat Vakuová (baňková) masáž obličeje, 800 Kč">
+            <span class="price-name">Vakuová (baňková) masáž obličeje</span>
+            <span class="price-desc">Zaměřuje se na tonizaci a posílení svalů, zvyšuje pružnost pleti a zvýrazňuje kontury.</span>
+            <span class="price-foot">
+              <span class="price-val">800 Kč</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Mas%C3%A1%C5%BE%20Gua%20Sha#contact"
+             data-treatment="Masáž Gua Sha"
+             aria-label="Objednat Masáž Gua Sha, 800 Kč">
+            <span class="price-name">Masáž Gua Sha</span>
+            <span class="price-desc">Drenážní a konturovací procedura, která uvolňuje napětí a zlepšuje tonus pleti tradičními technikami gua sha.</span>
+            <span class="price-foot">
+              <span class="price-val">800 Kč</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Buk%C3%A1ln%C3%AD%20mas%C3%A1%C5%BE#contact"
+             data-treatment="Bukální masáž"
+             aria-label="Objednat Bukální masáž, 800 Kč">
+            <span class="price-name">Bukální masáž</span>
+            <span class="price-desc">Technika masáže obličeje prováděná zvenčí i přes ústní dutinu. Pomáhá uvolnit napětí svalů obličeje, zlepšit mikrocirkulaci, zvýšit tonus pleti a zpřesnit kontury obličeje. Podporuje přirozené omlazení a hlubokou relaxaci.</span>
+            <span class="price-foot">
+              <span class="price-val">800 Kč</span>
+              <span class="price-min">30 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Algin%C3%A1tov%C3%A1%20maska%20%C2%B7%20p%C5%99idejte%20k%20mas%C3%A1%C5%BEi#contact"
+             data-treatment="Alginátová maska · přidejte k masáži"
+             aria-label="Objednat Alginátová maska · přidejte k masáži, 250 Kč">
+            <span class="price-name">Alginátová maska · přidejte k masáži</span>
+            <span class="price-desc">Zmírňuje otoky a zarudnutí, sjednocuje tón pleti, hloubkově hydratuje a zklidňuje.</span>
+            <span class="price-foot">
+              <span class="price-val">250 Kč</span>
+              <span class="price-min">15 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Mas%C3%A1%C5%BE%20hlavy#contact"
+             data-treatment="Masáž hlavy"
+             aria-label="Objednat Masáž hlavy, 600 Kč">
+            <span class="price-name">Masáž hlavy</span>
+            <span class="price-desc">Uvolňuje nervový systém, stimuluje růst vlasů, snižuje stres a pomáhá předcházet bolestem hlavy.</span>
+            <span class="price-foot">
+              <span class="price-val">600 Kč</span>
+              <span class="price-min">30 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
           </div>
         </div>
         <div class="price-col">
           <div class="group-head"><span>Tělo</span><span class="group-rule"></span></div>
-          <div id="bodyList">
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Sportovní masáž</div>
-              <div class="price-desc">Regenerace svalů po fyzické zátěži a intenzivním tréninku - uvolňuje napětí, zmírňuje bolestivost, urychluje zotavení.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 600 Kč</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Sportovn%C3%AD%20mas%C3%A1%C5%BE#contact"
-                 data-treatment="Sportovní masáž"
-                 aria-label="Objednat Sportovní masáž">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Masáž bambusovými metličkami</div>
-              <div class="price-desc">Tělo je jemně prohřáto a masírováno bambusovými metličkami - zlepšuje oběh, tok lymfy i tonus pleti.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 600 Kč</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Mas%C3%A1%C5%BE%20bambusov%C3%BDmi%20metli%C4%8Dkami#contact"
-                 data-treatment="Masáž bambusovými metličkami"
-                 aria-label="Objednat Masáž bambusovými metličkami">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Lymfodrenážní masáž</div>
-              <div class="price-desc">Zlepšuje tok lymfy, zmírňuje otoky, podporuje metabolismus a celkovou pohodu.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 500 Kč</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Lymfodren%C3%A1%C5%BEn%C3%AD%20mas%C3%A1%C5%BE#contact"
-                 data-treatment="Lymfodrenážní masáž"
-                 aria-label="Objednat Lymfodrenážní masáž">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Anticelulitidová masáž</div>
-              <div class="price-desc">Intenzivní práce na problémových partiích - zlepšuje prokrvení, stimuluje odbourávání tuku, zpevňuje pokožku.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 500 Kč</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Anticelulitidov%C3%A1%20mas%C3%A1%C5%BE#contact"
-                 data-treatment="Anticelulitidová masáž"
-                 aria-label="Objednat Anticelulitidová masáž">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Medová masáž</div>
-              <div class="price-desc">Přírodní med čistí pokožku a aktivuje metabolismus - pleť je hladší, jemnější a svěží.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 500 Kč</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Medov%C3%A1%20mas%C3%A1%C5%BE#contact"
-                 data-treatment="Medová masáž"
-                 aria-label="Objednat Medová masáž">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Klasická masáž</div>
-              <div class="price-desc">Univerzální procedura pro relaxaci a celkovou pohodu - zlepšuje prokrvení a obnovuje energii.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 300 Kč</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Klasick%C3%A1%20mas%C3%A1%C5%BE#contact"
-                 data-treatment="Klasická masáž"
-                 aria-label="Objednat Klasická masáž">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Aroma masáž</div>
-              <div class="price-desc">Klasické techniky s individuálně vybranými esenciálními oleji - hluboce uvolňuje, snižuje stres, zlepšuje náladu.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 300 Kč</div>
-              <div class="price-min">60 min</div>
-              <a class="price-order" href="?treatment=Aroma%20mas%C3%A1%C5%BE#contact"
-                 data-treatment="Aroma masáž"
-                 aria-label="Objednat Aroma masáž">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Vakuová (baňková) masáž těla</div>
-              <div class="price-desc">Baňky aktivně stimulují krevní a lymfatický oběh - zmírňují otoky, působí proti celulitidě.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">1 200 Kč</div>
-              <div class="price-min">45 min</div>
-              <a class="price-order" href="?treatment=Vakuov%C3%A1%20(ba%C5%88kov%C3%A1)%20mas%C3%A1%C5%BE%20t%C4%9Bla#contact"
-                 data-treatment="Vakuová (baňková) masáž těla"
-                 aria-label="Objednat Vakuová (baňková) masáž těla">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Masáž zad</div>
-              <div class="price-desc">Uvolňuje napětí ve svalech zad, zmírňuje bolest a únavu, zlepšuje prokrvení a přináší hlubokou relaxaci a pocit lehkosti v těle.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">700 Kč</div>
-              <div class="price-min">30 min</div>
-              <a class="price-order" href="?treatment=Mas%C3%A1%C5%BE%20zad#contact"
-                 data-treatment="Masáž zad"
-                 aria-label="Objednat Masáž zad">Objednat</a>
-            </div>
-          </div>
-          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">Reflexní masáž chodidel</div>
-              <div class="price-desc">Technika působení na biologicky aktivní body a zóny těla spojené s vnitřními orgány a soustavami. Stimulace těchto bodů aktivuje přirozené procesy regenerace a celkové uvolnění organismu.</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">600 Kč</div>
-              <div class="price-min">30 min</div>
-              <a class="price-order" href="?treatment=Reflexn%C3%AD%20mas%C3%A1%C5%BE%20chodidel#contact"
-                 data-treatment="Reflexní masáž chodidel"
-                 aria-label="Objednat Reflexní masáž chodidel">Objednat</a>
-            </div>
-          </div>
+          <div class="price-cards" id="bodyList">
+          <a class="price-card" href="?treatment=Sportovn%C3%AD%20mas%C3%A1%C5%BE#contact"
+             data-treatment="Sportovní masáž"
+             aria-label="Objednat Sportovní masáž, 1 600 Kč">
+            <span class="price-name">Sportovní masáž</span>
+            <span class="price-desc">Regenerace svalů po fyzické zátěži a intenzivním tréninku - uvolňuje napětí, zmírňuje bolestivost, urychluje zotavení.</span>
+            <span class="price-foot">
+              <span class="price-val">1 600 Kč</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Mas%C3%A1%C5%BE%20bambusov%C3%BDmi%20metli%C4%8Dkami#contact"
+             data-treatment="Masáž bambusovými metličkami"
+             aria-label="Objednat Masáž bambusovými metličkami, 1 600 Kč">
+            <span class="price-name">Masáž bambusovými metličkami</span>
+            <span class="price-desc">Tělo je jemně prohřáto a masírováno bambusovými metličkami - zlepšuje oběh, tok lymfy i tonus pleti.</span>
+            <span class="price-foot">
+              <span class="price-val">1 600 Kč</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Lymfodren%C3%A1%C5%BEn%C3%AD%20mas%C3%A1%C5%BE#contact"
+             data-treatment="Lymfodrenážní masáž"
+             aria-label="Objednat Lymfodrenážní masáž, 1 500 Kč">
+            <span class="price-name">Lymfodrenážní masáž</span>
+            <span class="price-desc">Zlepšuje tok lymfy, zmírňuje otoky, podporuje metabolismus a celkovou pohodu.</span>
+            <span class="price-foot">
+              <span class="price-val">1 500 Kč</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Anticelulitidov%C3%A1%20mas%C3%A1%C5%BE#contact"
+             data-treatment="Anticelulitidová masáž"
+             aria-label="Objednat Anticelulitidová masáž, 1 500 Kč">
+            <span class="price-name">Anticelulitidová masáž</span>
+            <span class="price-desc">Intenzivní práce na problémových partiích - zlepšuje prokrvení, stimuluje odbourávání tuku, zpevňuje pokožku.</span>
+            <span class="price-foot">
+              <span class="price-val">1 500 Kč</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Medov%C3%A1%20mas%C3%A1%C5%BE#contact"
+             data-treatment="Medová masáž"
+             aria-label="Objednat Medová masáž, 1 500 Kč">
+            <span class="price-name">Medová masáž</span>
+            <span class="price-desc">Přírodní med čistí pokožku a aktivuje metabolismus - pleť je hladší, jemnější a svěží.</span>
+            <span class="price-foot">
+              <span class="price-val">1 500 Kč</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Klasick%C3%A1%20mas%C3%A1%C5%BE#contact"
+             data-treatment="Klasická masáž"
+             aria-label="Objednat Klasická masáž, 1 300 Kč">
+            <span class="price-name">Klasická masáž</span>
+            <span class="price-desc">Univerzální procedura pro relaxaci a celkovou pohodu - zlepšuje prokrvení a obnovuje energii.</span>
+            <span class="price-foot">
+              <span class="price-val">1 300 Kč</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Aroma%20mas%C3%A1%C5%BE#contact"
+             data-treatment="Aroma masáž"
+             aria-label="Objednat Aroma masáž, 1 300 Kč">
+            <span class="price-name">Aroma masáž</span>
+            <span class="price-desc">Klasické techniky s individuálně vybranými esenciálními oleji - hluboce uvolňuje, snižuje stres, zlepšuje náladu.</span>
+            <span class="price-foot">
+              <span class="price-val">1 300 Kč</span>
+              <span class="price-min">60 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Vakuov%C3%A1%20(ba%C5%88kov%C3%A1)%20mas%C3%A1%C5%BE%20t%C4%9Bla#contact"
+             data-treatment="Vakuová (baňková) masáž těla"
+             aria-label="Objednat Vakuová (baňková) masáž těla, 1 200 Kč">
+            <span class="price-name">Vakuová (baňková) masáž těla</span>
+            <span class="price-desc">Baňky aktivně stimulují krevní a lymfatický oběh - zmírňují otoky, působí proti celulitidě.</span>
+            <span class="price-foot">
+              <span class="price-val">1 200 Kč</span>
+              <span class="price-min">45 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Mas%C3%A1%C5%BE%20zad#contact"
+             data-treatment="Masáž zad"
+             aria-label="Objednat Masáž zad, 700 Kč">
+            <span class="price-name">Masáž zad</span>
+            <span class="price-desc">Uvolňuje napětí ve svalech zad, zmírňuje bolest a únavu, zlepšuje prokrvení a přináší hlubokou relaxaci a pocit lehkosti v těle.</span>
+            <span class="price-foot">
+              <span class="price-val">700 Kč</span>
+              <span class="price-min">30 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
+          <a class="price-card" href="?treatment=Reflexn%C3%AD%20mas%C3%A1%C5%BE%20chodidel#contact"
+             data-treatment="Reflexní masáž chodidel"
+             aria-label="Objednat Reflexní masáž chodidel, 600 Kč">
+            <span class="price-name">Reflexní masáž chodidel</span>
+            <span class="price-desc">Technika působení na biologicky aktivní body a zóny těla spojené s vnitřními orgány a soustavami. Stimulace těchto bodů aktivuje přirozené procesy regenerace a celkové uvolnění organismu.</span>
+            <span class="price-foot">
+              <span class="price-val">600 Kč</span>
+              <span class="price-min">30 min</span>
+              <span class="price-order">Objednat</span>
+            </span>
+          </a>
           </div>
         </div>
       </div>
@@ -794,7 +780,7 @@
   </a>
 
   <script src="advent-site.js?v=af4174b7" defer></script>
-  <script src="script.js?v=39c465d6"></script>
+  <script src="script.js?v=d7faa0fa"></script>
   <script src="advent.js?v=cb336805"></script>
 </body>
 </html>

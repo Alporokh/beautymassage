@@ -171,38 +171,28 @@
     return SUPPORTED.indexOf(nav) !== -1 ? nav : "en";
   }
 
-  /* ---- build one price row ---- */
+  /* ---- build one price card (same markup as tools/render-home.js) ---- */
   function priceRow(item, locale) {
-    var row = document.createElement("div");
-    row.className = "price-row";
-
-    var left = document.createElement("div");
-    left.style.flex = "1";
-    var name = document.createElement("div");
-    name.className = "price-name";
-    name.textContent = item.name;
-    var desc = document.createElement("div");
-    desc.className = "price-desc";
-    desc.textContent = item.desc;
-    left.appendChild(name);
-    left.appendChild(desc);
-
-    var meta = document.createElement("div");
-    meta.className = "price-meta";
-    var val = document.createElement("div");
-    val.className = "price-val";
-    val.textContent = locale.currency(item.price);
-    meta.appendChild(val);
-    if (item.min) {
-      var min = document.createElement("div");
-      min.className = "price-min";
-      min.textContent = item.min + " " + locale.minLabel;
-      meta.appendChild(min);
-    }
-
-    row.appendChild(left);
-    row.appendChild(meta);
-    return row;
+    var st = locale.strings || {};
+    var card = document.createElement("a");
+    card.className = "price-card";
+    card.href = "?treatment=" + encodeURIComponent(item.name) + "#contact";
+    card.setAttribute("data-treatment", item.name);
+    card.setAttribute("aria-label", (st.orderAria || "") + " " + item.name + ", " + locale.currency(item.price));
+    var add = function (parent, cls, text) {
+      var el = document.createElement("span");
+      el.className = cls;
+      if (text != null) el.textContent = text;
+      parent.appendChild(el);
+      return el;
+    };
+    add(card, "price-name", item.name);
+    add(card, "price-desc", item.desc);
+    var foot = add(card, "price-foot");
+    add(foot, "price-val", locale.currency(item.price));
+    if (item.min) add(foot, "price-min", item.min + " " + locale.minLabel);
+    if (st.orderCta) add(foot, "price-order", st.orderCta);
+    return card;
   }
 
   function renderTreatmentSelect(data) {

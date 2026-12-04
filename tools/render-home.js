@@ -62,6 +62,14 @@ function windowScene() {
     }
     return d + 'Z';
   };
+  // a candle on the inner sill: wax, wick and a flickering flame with its halo
+  const candle = (x, top, h) => `<g class="hw-candle">
+              <circle class="hw-halo" cx="${x}" cy="${top - 9}" r="26" fill="url(#hwFlame)"/>
+              <rect x="${x - 7}" y="${top}" width="14" height="${h}" rx="2" fill="#EFE4CC"/>
+              <rect x="${x - 7}" y="${top}" width="5" height="${h}" rx="2" fill="#fff" opacity=".35"/>
+              <path d="M${x} ${top} v-4" stroke="#3A2A1A" stroke-width="1.4"/>
+              <path class="hw-flame" d="M${x} ${top - 18} C${x + 5} ${top - 11} ${x + 4} ${top - 4} ${x} ${top - 3} C${x - 4} ${top - 4} ${x - 5} ${top - 11} ${x} ${top - 18}Z" fill="#FFD27A"/>
+            </g>`;
   return `<svg class="hw-svg" viewBox="64 78 472 586" aria-hidden="true" focusable="false">
           <defs>
             <radialGradient id="hwWall" cx="50%" cy="46%" r="62%"><stop offset="0" stop-color="#1F3D2E"/><stop offset="1" stop-color="#11241B"/></radialGradient>
@@ -70,6 +78,7 @@ function windowScene() {
             <linearGradient id="hwGreen" x1="0" y1="0" x2=".16" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#173F2B"/><stop offset=".4" stop-color="#2B6446"/><stop offset=".75" stop-color="#123323"/><stop offset="1" stop-color="#173F2B"/></linearGradient>
             <linearGradient id="hwRed" x1="0" y1="0" x2=".16" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#5A1515"/><stop offset=".4" stop-color="#8E2A2A"/><stop offset=".75" stop-color="#461010"/><stop offset="1" stop-color="#5A1515"/></linearGradient>
             <linearGradient id="hwFrost" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".42"/></linearGradient>
+            <radialGradient id="hwFlame" cx="50%" cy="60%" r="50%"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".9"/><stop offset=".5" stop-color="#FFB45C" stop-opacity=".35"/><stop offset="1" stop-color="#FFB45C" stop-opacity="0"/></radialGradient>
             <filter id="hwBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4"/></filter>
             <filter id="hwShadow" x="-10%" y="-10%" width="120%" height="125%"><feGaussianBlur stdDeviation="10"/></filter>
             <clipPath id="hwGlass"><rect x="${W.x0}" y="${W.y0}" width="${W.x1 - W.x0}" height="${W.y1 - W.y0}"/></clipPath>
@@ -79,22 +88,29 @@ function windowScene() {
           <rect x="104" y="104" width="392" height="512" rx="5" fill="#F4F1EA"/>
           <g clip-path="url(#hwGlass)">
             <rect x="${W.x0}" y="${W.y0}" width="${W.x1 - W.x0}" height="${W.y1 - W.y0}" fill="url(#hwRoom)"/>
-            <rect x="${W.x0}" y="${W.y0}" width="${W.x1 - W.x0}" height="${W.y1 - W.y0}" fill="url(#hwGlow)"/>
+            <rect class="hw-glow" x="${W.x0}" y="${W.y0}" width="${W.x1 - W.x0}" height="${W.y1 - W.y0}" fill="url(#hwGlow)"/>
             <g fill="#0B2116" stroke="#F2B66C" stroke-opacity=".38" stroke-width="1.6" stroke-linejoin="round">${tiers}</g>
             <rect x="291" y="574" width="18" height="20" fill="#0A1A11"/>
-            <g fill="#FFD98F" filter="url(#hwBlur)">${lights}</g>
+            <g class="hw-lights" fill="#FFD98F" filter="url(#hwBlur)">${lights}</g>
             <g fill="#FFF1C9">${lights.replace(/r="2\.8"/g, 'r="1.3"').replace(/r="2\.2"/g, 'r="1"')}</g>
             <path d="${star(300, 312, 13, 5.5)}" fill="#E9C46A" filter="url(#hwBlur)"/>
             <path d="${star(300, 312, 11, 4.6)}" fill="#F6DC8E"/>
-            <path d="${drape(118, 184, false)}" fill="url(#hwRed)"/>
-            <path d="${drape(96, 168, false)}" fill="url(#hwGreen)"/>
-            <path d="${drape(118, 184, true)}" fill="url(#hwRed)"/>
-            <path d="${drape(96, 168, true)}" fill="url(#hwGreen)"/>
-            <rect x="150" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
-            <rect x="424" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            <g class="hw-cur hw-cur-l">
+              <path d="${drape(118, 184, false)}" fill="url(#hwRed)"/>
+              <path d="${drape(96, 168, false)}" fill="url(#hwGreen)"/>
+              <rect x="150" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            </g>
+            <g class="hw-cur hw-cur-r">
+              <path d="${drape(118, 184, true)}" fill="url(#hwRed)"/>
+              <path d="${drape(96, 168, true)}" fill="url(#hwGreen)"/>
+              <rect x="424" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            </g>
             <path d="M132 132H468V156Q412 198 356 160Q300 202 244 160Q188 198 132 156Z" fill="url(#hwRed)"/>
             <path d="M132 156Q188 198 244 160Q300 202 356 160Q412 198 468 156" fill="none" stroke="#C9A256" stroke-width="2.5"/>
-            <rect x="${W.x0}" y="540" width="${W.x1 - W.x0}" height="48" fill="url(#hwFrost)"/>
+            <rect x="${W.x0}" y="540" width="${W.x1 - W.x0}" height="48" fill="url(#hwFrost)" opacity=".7"/>
+            ${candle(196, 552, 36)}
+            ${candle(404, 552, 36)}
+            ${candle(222, 566, 22)}
             <path d="M132 132H262L132 336Z" fill="#fff" opacity=".05"/>
             <path d="M300 132H330L132 448V400Z" fill="#fff" opacity=".035"/>
           </g>
@@ -191,22 +207,21 @@ function homeLangSwitch(lang, extraClass) {
   return `      <div class="lang-switch${extraClass ? ' ' + extraClass : ''}" role="group" aria-label="Language">\n${links}\n      </div>`;
 }
 
-/* price rows, matching what script.js used to build at runtime */
+/* price cards: the whole card is a link that opens the booking form with this
+   treatment already chosen (script.js handles a[href*="treatment="]) */
 function priceRows(items, data) {
   const s = data.strings;
-  return items.map(it => `          <div class="price-row">
-            <div style="flex:1">
-              <div class="price-name">${esc(it.name)}</div>
-              <div class="price-desc">${esc(it.desc)}</div>
-            </div>
-            <div class="price-meta">
-              <div class="price-val">${esc(data.currency(it.price))}</div>${it.min ? `
-              <div class="price-min">${it.min} ${esc(data.minLabel)}</div>` : ''}
-              <a class="price-order" href="?treatment=${encodeURIComponent(it.name)}#contact"
-                 data-treatment="${attr(it.name)}"
-                 aria-label="${attr(s.orderAria + ' ' + it.name)}">${esc(s.orderCta)}</a>
-            </div>
-          </div>`).join('\n');
+  return items.map(it => `          <a class="price-card" href="?treatment=${encodeURIComponent(it.name)}#contact"
+             data-treatment="${attr(it.name)}"
+             aria-label="${attr(s.orderAria + ' ' + it.name + ', ' + data.currency(it.price))}">
+            <span class="price-name">${esc(it.name)}</span>
+            <span class="price-desc">${esc(it.desc)}</span>
+            <span class="price-foot">
+              <span class="price-val">${esc(data.currency(it.price))}</span>${it.min ? `
+              <span class="price-min">${it.min} ${esc(data.minLabel)}</span>` : ''}
+              <span class="price-order">${esc(s.orderCta)}</span>
+            </span>
+          </a>`).join('\n');
 }
 
 function treatmentOptions(data) {
@@ -375,13 +390,13 @@ ${calendarSection(lang, up, true)}
       <div class="prices-grid">
         <div class="price-col">
           <div class="group-head"><span>${esc(s.groupFace)}</span><span class="group-rule"></span></div>
-          <div id="faceList">
+          <div class="price-cards" id="faceList">
 ${priceRows(data.facial, data)}
           </div>
         </div>
         <div class="price-col">
           <div class="group-head"><span>${esc(s.groupBody)}</span><span class="group-rule"></span></div>
-          <div id="bodyList">
+          <div class="price-cards" id="bodyList">
 ${priceRows(data.body, data)}
           </div>
         </div>
