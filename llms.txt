@@ -16,6 +16,7 @@ Massage 4 Beauty (Beauty Massage) is a home-based massage studio located in Prah
 - [Home](https://beautymassage.cz/): Services overview, about the therapist, full price list and booking form. Available in all three languages via an on-page switch.
 - [All massages](https://beautymassage.cz/sluzby/): Index of every treatment, grouped into facial massage, body massage and gift vouchers. English: https://beautymassage.cz/en/sluzby/ - Russian: https://beautymassage.cz/ru/sluzby/
 - [Contact](https://beautymassage.cz/kontakt/): Address, opening hours, phone, email, map and directions. English: https://beautymassage.cz/en/kontakt/ - Russian: https://beautymassage.cz/ru/kontakt/
+- [Advent calendar 2026](https://beautymassage.cz/adventni-kalendar/): From 1 to 24 December one discounted treatment a day; the code is valid for 14 days. English: https://beautymassage.cz/en/adventni-kalendar/ - Russian: https://beautymassage.cz/ru/adventni-kalendar/
 - [Privacy Policy](https://beautymassage.cz/privacy): Data processing, analytics and cookie policy.
 
 ## Treatment pages

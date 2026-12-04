@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const R = require('./render.js');
 const { listed } = require('./render-hub.js');
+const { adventUrl } = require('./render-advent.js');
 
 const ROOT = path.join(__dirname, '..');
 const { LANGS, ORIGIN, pageUrl, hubUrl, homeUrl, contactUrl } = R;
@@ -27,6 +28,7 @@ const blocks = [
   entry(byLang(homeUrl), 'monthly', '1.0'),
   entry(byLang(hubUrl), 'monthly', '0.9'),
   entry(byLang(contactUrl), 'yearly', '0.6'),
+  entry(byLang(adventUrl), 'daily', '0.7'),
   ...listed.map(s => entry(byLang(l => pageUrl(l, s)), 'monthly', '0.8'))
 ];
 

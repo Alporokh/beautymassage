@@ -92,6 +92,36 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://beautymassage.cz/adventni-kalendar/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://beautymassage.cz/adventni-kalendar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://beautymassage.cz/en/adventni-kalendar/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beautymassage.cz/ru/adventni-kalendar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beautymassage.cz/adventni-kalendar/" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://beautymassage.cz/en/adventni-kalendar/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://beautymassage.cz/adventni-kalendar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://beautymassage.cz/en/adventni-kalendar/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beautymassage.cz/ru/adventni-kalendar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beautymassage.cz/adventni-kalendar/" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://beautymassage.cz/ru/adventni-kalendar/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://beautymassage.cz/adventni-kalendar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://beautymassage.cz/en/adventni-kalendar/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://beautymassage.cz/ru/adventni-kalendar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beautymassage.cz/adventni-kalendar/" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://beautymassage.cz/masaze/autorska-masaz-obliceje/</loc>
     <xhtml:link rel="alternate" hreflang="cs" href="https://beautymassage.cz/masaze/autorska-masaz-obliceje/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://beautymassage.cz/en/masaze/autorska-masaz-obliceje/" />

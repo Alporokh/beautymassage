@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const R = require('./render.js');
 const { listed } = require('./render-hub.js');
+const { adventUrl } = require('./render-advent.js');
 
 const ROOT = path.join(__dirname, '..');
 const { ORIGIN, pageUrl, hubUrl, contactUrl, allPages } = R;
@@ -38,6 +39,7 @@ Massage 4 Beauty (Beauty Massage) is a home-based massage studio located in Prah
 - [Home](${ORIGIN}/): Services overview, about the therapist, full price list and booking form. Available in all three languages via an on-page switch.
 - [All massages](${hubUrl('cs')}): Index of every treatment, grouped into facial massage, body massage and gift vouchers. English: ${hubUrl('en')} - Russian: ${hubUrl('ru')}
 - [Contact](${contactUrl('cs')}): Address, opening hours, phone, email, map and directions. English: ${contactUrl('en')} - Russian: ${contactUrl('ru')}
+- [Advent calendar 2026](${adventUrl('cs')}): From 1 to 24 December one discounted treatment a day; the code is valid for 14 days. English: ${adventUrl('en')} - Russian: ${adventUrl('ru')}
 - [Privacy Policy](${ORIGIN}/privacy): Data processing, analytics and cookie policy.
 
 ## Treatment pages
