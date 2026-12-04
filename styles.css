@@ -1196,7 +1196,7 @@ select.field {
 .hero-card {
   position: absolute; left: 32px; right: 32px; bottom: 32px; z-index: 2;
   background: rgba(246, 241, 231, .94); border-radius: 18px; padding: 22px 24px 24px;
-  border-top: 4px solid #B08A45; min-height: 172px;
+  border: 1px solid rgba(176, 138, 69, .45); min-height: 172px;
   box-shadow: 0 14px 40px rgba(0, 0, 0, .25);
 }
 .hero-card-kicker { font-family: var(--serif); font-style: italic; font-size: 19px; color: #9E2B2B; margin: 0 0 6px; }
@@ -1222,7 +1222,7 @@ select.field {
 .main-nav a.nav-advent:hover { color: #6E1C1C; }
 .adv-service {
   display: inline-block; margin: 0 0 26px; padding: 10px 16px; border-radius: 12px;
-  background: #F6EDE4; border-left: 4px solid #9E2B2B; font-size: 15px; font-variant-numeric: lining-nums;
+  background: #F6EDE4; border: 1px solid rgba(158, 43, 43, .25); font-size: 15px; font-variant-numeric: lining-nums;
 }
 .adv-service a { color: #9E2B2B; text-decoration: underline; text-underline-offset: 3px; }
 

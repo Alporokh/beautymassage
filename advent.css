@@ -141,7 +141,7 @@
 .adv-ov[hidden] { display: none; }
 .adv-pop {
   position: relative; width: 100%; max-width: 460px; max-height: 92vh; overflow: auto;
-  background: var(--sand); color: var(--adv-ink); border-radius: 22px; border-top: 6px solid var(--cran);
+  background: var(--sand); color: var(--adv-ink); border-radius: 22px;
   padding: 28px; box-shadow: 0 20px 60px rgba(0, 0, 0, .25); overscroll-behavior: contain;
 }
 .adv-pop:focus { outline: none; }
