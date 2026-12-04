@@ -1183,12 +1183,13 @@ select.field {
   display: flex; flex-direction: column; align-items: center; gap: .5em;
   padding: 4.4cqw 3.6cqw 4.2cqw; border-radius: 3cqw;
   background: linear-gradient(180deg, #A93232, #8A2222); color: #F6F1E7; text-align: center;
-  box-shadow: 0 1.8cqw 5cqw rgba(0, 0, 0, .5), inset 0 0 0 .55cqw #D7B46E, inset 0 1cqw 1.5cqw rgba(255, 255, 255, .12);
+  border: .55cqw solid #D7B46E;
+  box-shadow: 0 1.8cqw 5cqw rgba(0, 0, 0, .5), inset 0 1cqw 1.5cqw rgba(255, 255, 255, .12);
   transform-origin: 50% -10cqw; transform: rotate(-1.5deg);
   animation: hwSwing 6s ease-in-out infinite alternate;
   transition: background .2s ease, box-shadow .2s ease;
 }
-.hw-sign:hover { background: linear-gradient(180deg, #B83A3A, #962727); box-shadow: 0 2.5cqw 6cqw rgba(0, 0, 0, .55), inset 0 0 0 .55cqw #E8C878, inset 0 1cqw 1.5cqw rgba(255, 255, 255, .16); }
+.hw-sign:hover { background: linear-gradient(180deg, #B83A3A, #962727); border-color: #E8C878; box-shadow: 0 2.5cqw 6cqw rgba(0, 0, 0, .55), inset 0 1cqw 1.5cqw rgba(255, 255, 255, .16); }
 .hw-sign:active { background: #7C1E1E; }
 .hw-sign:focus-visible { outline: 3px solid #E0BC6E; outline-offset: 2cqw; }
 .hw-sign-title {

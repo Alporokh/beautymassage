@@ -35,7 +35,7 @@
   font: 500 16px var(--sans); letter-spacing: .02em;
   background: var(--cran); color: #fff; border: 0; border-radius: 999px;
   padding: 13px 26px; min-height: 48px; cursor: pointer; text-decoration: none;
-  box-shadow: 0 0 0 2px var(--gold-2) inset;
+  border: 2px solid var(--gold-2);
   transition: background .2s ease, transform .2s ease;
 }
 .adv-btn:hover { background: #87201F; }
@@ -90,7 +90,7 @@
 .adv-num {
   position: relative; font: 500 clamp(22px, 3.2vw, 40px) var(--serif); color: var(--n, #1E3A2B);
   background: var(--g, #F3EBDA); border-radius: 50%; width: 1.6em; height: 1.6em;
-  display: grid; place-items: center; box-shadow: 0 0 0 2px var(--r, #B08A45);
+  display: grid; place-items: center; border: 2px solid var(--r, #B08A45);
 }
 .adv-door:nth-child(4n+1) { --g: #1E3A2B; --r: #D7B46E; --n: #F6F1E7; }
 .adv-door:nth-child(4n+2) { --g: #F3EBDA; --r: #9E2B2B; --n: #9E2B2B; }
