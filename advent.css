@@ -212,3 +212,5 @@
 /* The font shorthand above resets the site-wide lining figures. */
 .adv-pc, .adv-num, .adv-medal b, .adv-medal small, .adv-price, .adv-code { font-variant-numeric: lining-nums; }
 .adv-btn[hidden], .adv-intro[hidden] { display: none; }
+/* keeps the button's space while today's door loads, so the calendar doesn't jump */
+.adv-btn.is-pending { visibility: hidden; }

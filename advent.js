@@ -112,8 +112,18 @@
     return "M4B-" + (day < 10 ? "0" : "") + day + "-" + s;
   }
 
+  // Turnstile is loaded only when a visitor opens today's door, so it doesn't slow the page.
+  function loadTurnstile() {
+    if (window.turnstile || document.getElementById("advTsJs")) return;
+    var sc = document.createElement("script");
+    sc.id = "advTsJs"; sc.async = true;
+    sc.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    document.head.appendChild(sc);
+  }
+
   function openToday(from) {
     if (!today) return;
+    loadTurnstile();
     opener = from || document.activeElement;
     var door = cal.querySelector(".adv-door.is-today");
     if (door) door.classList.add("is-open");
@@ -254,13 +264,17 @@
       if (data.phase === "live") {
         today = data.today;
         setDoors(data);
-        if (today) openBtn.hidden = false;
+        if (today) {
+          openBtn.classList.remove("is-pending");
+          openBtn.removeAttribute("aria-hidden"); openBtn.removeAttribute("tabindex");
+        } else openBtn.hidden = true;
       } else {
+        openBtn.hidden = true;
         document.getElementById("advLive").hidden = true;
         root.querySelector(".adv-intro").hidden = data.phase !== "before";
         document.getElementById(data.phase === "before" ? "advBefore" : "advAfter").hidden = false;
         document.getElementById("advInfo").hidden = data.phase !== "before";
       }
     })
-    .catch(function () { status.textContent = S.loadError; });
+    .catch(function () { openBtn.hidden = true; status.textContent = S.loadError; });
 })();
