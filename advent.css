@@ -71,7 +71,7 @@
 }
 .adv-in {
   position: absolute; inset: 0; border-radius: 10px; background: #FFFDF8; color: var(--adv-ink);
-  display: grid; place-content: center; text-align: center; padding: 6px; gap: 2px;
+  display: grid; place-content: center; text-align: center; padding: 12px 10px; gap: 4px;
 }
 .adv-pc { font: 500 clamp(18px, 2.3vw, 28px) var(--serif); color: var(--cran); white-space: nowrap; }
 .adv-pn { font-size: clamp(10px, 1.05vw, 13px); line-height: 1.2; color: var(--adv-mute); }
@@ -111,7 +111,7 @@
 }
 .adv-door.is-today::before {
   content: ""; position: absolute; inset: -6px; border-radius: 14px;
-  box-shadow: 0 0 22px 4px rgba(215, 180, 110, .55);
+  border: 3px solid var(--gold-2);
   animation: adv-pulse 2.2s ease-in-out infinite;
 }
 .adv-door.is-today.is-open .adv-lid { transform: rotateY(-108deg); }
