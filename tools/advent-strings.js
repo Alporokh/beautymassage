@@ -72,7 +72,10 @@ module.exports = {
     serviceLink: 'Otevřít okénko',
     winterKicker: 'Zima v Massage 4 Beauty',
     winterText: 'Teplé ruce, vůně oleje a hodina klidu jen pro vás. Darujte ji i svým blízkým.',
-    winterCta: 'Dárkový poukaz'
+    winterCta: 'Dárkový poukaz',
+    heroSign: 'Rezervujte si masáž',
+    heroSignSub: 'Vyberte si slevu',
+    rulesLink: 'Jak to funguje a pravidla akce'
   },
   en: {
     slug: 'adventni-kalendar',
@@ -140,7 +143,10 @@ module.exports = {
     serviceLink: 'Open the door',
     winterKicker: 'Winter at Massage 4 Beauty',
     winterText: 'Warm hands, the scent of oil and an hour of calm just for you. Give it to someone close, too.',
-    winterCta: 'Gift voucher'
+    winterCta: 'Gift voucher',
+    heroSign: 'Reserve your massage',
+    heroSignSub: 'Pick your discount',
+    rulesLink: 'How it works and the rules'
   },
   ru: {
     slug: 'adventni-kalendar',
@@ -208,6 +214,9 @@ module.exports = {
     serviceLink: 'Открыть окошко',
     winterKicker: 'Зима в Massage 4 Beauty',
     winterText: 'Тёплые руки, аромат масла и час покоя только для вас. Подарите его и близким.',
-    winterCta: 'Подарочный сертификат'
+    winterCta: 'Подарочный сертификат',
+    heroSign: 'Запишитесь на массаж',
+    heroSignSub: 'Выберите скидку',
+    rulesLink: 'Как это работает и правила акции'
   }
 };

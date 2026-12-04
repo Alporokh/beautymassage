@@ -69,19 +69,22 @@
     if (header && !document.querySelector(".adv-bar")) {
       var bar = document.createElement("a");
       bar.className = "adv-bar";
-      bar.href = cal + "?from=topbar";
+      if (document.getElementById("advent")) {
+        bar.href = "#advent";
+        bar.addEventListener("click", function () { window.m4bAdvFrom = "topbar"; });
+      } else bar.href = cal + "?from=topbar";
       bar.textContent = fill(t.barToday);
       header.parentNode.insertBefore(bar, header);
     }
 
-    // homepage hero card
-    var card = document.getElementById("heroSeason");
-    if (card) {
-      card.classList.add("is-advent");
-      card.innerHTML =
-        '<p class="hero-card-kicker">' + esc(t.heroKicker) + "</p>" +
-        '<p class="hero-card-text">' + esc(fill(t.heroToday)) + "</p>" +
-        '<a class="hero-card-btn" href="' + cal + '?from=hero">' + esc(t.heroCta) + "</a>";
+    // homepage hero: the sign leads down to the calendar block on the same page
+    var sign = document.getElementById("heroSeason");
+    if (sign) {
+      sign.classList.add("is-advent");
+      sign.href = document.getElementById("advent") ? "#advent" : cal + "?from=hero";
+      sign.addEventListener("click", function () { window.m4bAdvFrom = "hero"; });
+      var sub = sign.querySelector(".hw-sign-sub");
+      if (sub) sub.hidden = false;
     }
 
     // service page of today's treatment

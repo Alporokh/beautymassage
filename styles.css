@@ -1178,39 +1178,58 @@ select.field {
    advent door from 1 to 24 December, and adds the bar, the menu item
    and the service-page line. See tools/render-home.js (HERO_VIDEO).
    ============================================================ */
-.hero-winter { overflow: hidden; background: #1E3A2B; }
-.hero-winter img { object-position: 70% 50%; }
-.hero-winter::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(180deg, rgba(30, 58, 43, 0) 35%, rgba(30, 58, 43, .55) 70%, rgba(20, 38, 28, .85) 100%);
+.hero-winter {
+  overflow: hidden; background: #11241B;
+  container-type: size; display: grid; place-items: center;
 }
-/* still snow: two layers of soft dots, no animation */
-.hero-frost {
-  position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: .55;
-  background-image:
-    radial-gradient(circle, rgba(255, 255, 255, .9) 0 1.5px, transparent 2px),
-    radial-gradient(circle, rgba(255, 255, 255, .7) 0 1px, transparent 1.5px);
-  background-size: 90px 110px, 53px 61px;
-  background-position: 0 0, 27px 33px;
+/* the window keeps its 472 x 586 shape and fits the panel either way */
+.hw-scene {
+  position: relative; container-type: inline-size;
+  width: min(100cqw, calc(100cqh * 472 / 586)); aspect-ratio: 472 / 586;
 }
-.hero-card {
-  position: absolute; left: 32px; right: 32px; bottom: 32px; z-index: 2;
-  background: rgba(246, 241, 231, .94); border-radius: 18px; padding: 22px 24px 24px;
-  border: 1px solid rgba(176, 138, 69, .45); min-height: 172px;
-  box-shadow: 0 14px 40px rgba(0, 0, 0, .25);
+.hw-svg { display: block; width: 100%; height: 100%; }
+
+/* the sign hangs from two gold cords over the upper panes, styled as a button */
+.hw-sign {
+  position: absolute; left: 23.7%; right: 23.7%; top: 14%;
+  display: flex; flex-direction: column; align-items: center; gap: .5em;
+  padding: 4.4cqw 3.6cqw 4.2cqw; border-radius: 3cqw;
+  background: linear-gradient(180deg, #A93232, #8A2222); color: #F6F1E7; text-align: center;
+  box-shadow: 0 1.8cqw 5cqw rgba(0, 0, 0, .5), inset 0 0 0 .55cqw #D7B46E, inset 0 1cqw 1.5cqw rgba(255, 255, 255, .12);
+  transform-origin: 50% -10cqw; transform: rotate(-1.5deg);
+  animation: hwSwing 6s ease-in-out infinite alternate;
+  transition: background .2s ease, box-shadow .2s ease;
 }
-.hero-card-kicker { font-family: var(--serif); font-style: italic; font-size: 19px; color: #9E2B2B; margin: 0 0 6px; }
-.hero-card-text { font-size: 16px; line-height: 1.55; color: var(--ink); margin: 0 0 14px; font-weight: 300; }
-.hero-card.is-advent .hero-card-text {
-  font-family: var(--serif); font-size: 26px; line-height: 1.2; font-weight: 500; font-variant-numeric: lining-nums;
+.hw-sign:hover { background: linear-gradient(180deg, #B83A3A, #962727); box-shadow: 0 2.5cqw 6cqw rgba(0, 0, 0, .55), inset 0 0 0 .55cqw #E8C878, inset 0 1cqw 1.5cqw rgba(255, 255, 255, .16); }
+.hw-sign:active { background: #7C1E1E; }
+.hw-sign:focus-visible { outline: 3px solid #E0BC6E; outline-offset: 2cqw; }
+.hw-sign-title {
+  font-family: var(--serif); font-weight: 500;
+  font-size: 6.6cqw; line-height: 1.05;
 }
-.hero-card-link { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--deep); border-bottom: 1px solid currentColor; padding-bottom: 2px; }
-.hero-card-btn {
-  display: inline-flex; align-items: center; min-height: 46px; padding: 0 24px; border-radius: 999px;
-  background: #9E2B2B; color: #fff; font-weight: 500; box-shadow: 0 0 0 2px #D7B46E inset;
-  transition: background .2s ease;
+.hw-sign-sub {
+  display: inline-block; padding: .55em 1.3em; border-radius: 999px;
+  background: #F6F1E7; color: #8A2222;
+  font-size: 3cqw; font-weight: 500; letter-spacing: .1em; text-transform: uppercase;
 }
-.hero-card-btn:hover { background: #87201F; }
+.hw-sign-sub[hidden] { display: none; }
+@keyframes hwSwing { from { transform: rotate(-1.5deg); } to { transform: rotate(1.2deg); } }
+
+/* snow in front of everything */
+.hw-snow { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.hw-flake {
+  position: absolute; left: var(--x); top: -30px; width: var(--s); height: var(--s);
+  border-radius: 50%; background: #fff; opacity: var(--o);
+  animation: hwFall var(--d) linear var(--l) infinite;
+}
+.hw-flake.is-star {
+  border-radius: 0; background: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24' stroke='white' stroke-width='1.6' stroke-linecap='round' fill='none'%3E%3Cg id='a'%3E%3Cpath d='M0-11V11M0-7l-3-3M0-7l3-3M0 7l-3 3M0 7l3 3'/%3E%3C/g%3E%3Cuse href='%23a' transform='rotate(60)'/%3E%3Cuse href='%23a' transform='rotate(120)'/%3E%3C/svg%3E");
+  background-size: contain;
+}
+@keyframes hwFall {
+  to { transform: translate3d(var(--w), calc(100cqh + 60px), 0) rotate(160deg); }
+}
 
 .adv-bar {
   display: block; padding: 9px 16px; text-align: center;
@@ -1226,14 +1245,13 @@ select.field {
 }
 .adv-service a { color: #9E2B2B; text-decoration: underline; text-underline-offset: 3px; }
 
-@media (max-width: 1080px) {
-  .hero-card { left: 20px; right: 20px; bottom: 20px; }
-}
 @media (max-width: 560px) {
-  .hero-card { padding: 18px 18px 20px; min-height: 0; }
-  .hero-card.is-advent .hero-card-text { font-size: 22px; }
   .adv-bar { font-size: 13px; padding: 8px 12px; }
 }
+@media (max-width: 1080px) {
+  .hero-winter { min-height: 520px; }
+}
 @media (prefers-reduced-motion: reduce) {
-  .hero-card-btn { transition: none; }
+  .hw-sign { animation: none; transition: none; }
+  .hw-flake { animation: none; top: var(--y); }
 }

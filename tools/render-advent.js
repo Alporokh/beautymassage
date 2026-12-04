@@ -52,6 +52,81 @@ function doors() {
   }).join('\n');
 }
 
+// The calendar block. On its own page it carries the h1 and the breadcrumb;
+// embedded on the home page (embed = true) it starts hidden and advent.js
+// shows it only from 1 to 24 December.
+function calendarSection(lang, up, embed) {
+  const t = T[lang], sh = shared[lang];
+  const home = rel(homeUrl(lang));
+  const H = embed ? 'h2' : 'h1';
+  const crumb = embed ? '' : `
+        <nav class="breadcrumb adv-crumb" aria-label="Breadcrumb">
+          <a href="${home}">${esc(sh.crumbHome)}</a>
+          <span aria-hidden="true">›</span>
+          <span aria-current="page">${esc(t.crumb)}</span>
+        </nav>
+`;
+  const more = embed ? `
+          <p class="adv-more"><a href="${rel(adventUrl(lang))}">${esc(t.rulesLink)}</a></p>` : '';
+  return `    <!-- ============ ADVENT CALENDAR ============ -->
+    <section class="adv-hero${embed ? ' adv-embed' : ''}" id="advent" data-lang="${lang}"${embed ? ' data-embed="1" hidden' : ''}>
+      <div class="adv-snow" aria-hidden="true"></div>
+      <div class="adv-wrap">${crumb}
+        <div class="adv-top">
+          <div>
+            <p class="adv-kicker">${esc(t.kicker)}</p>
+            <${H} class="adv-title">${esc(t.h1)}</${H}>
+            <p class="adv-intro">${esc(t.intro)}</p>
+          </div>
+          <button type="button" class="adv-btn is-pending" id="advOpenToday" aria-hidden="true" tabindex="-1">${esc(t.openToday)}</button>
+        </div>
+
+        <div class="adv-live" id="advLive">
+          <div class="adv-box">
+            <svg class="adv-garland" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <defs><radialGradient id="advBauble" cx="35%" cy="35%"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient></defs>
+              <path d="M0 18 Q250 62 500 18 Q750 62 1000 18" fill="none" stroke="#2C5440" stroke-width="16" stroke-linecap="round"/>
+              <path d="M0 18 Q250 62 500 18 Q750 62 1000 18" fill="none" stroke="#3F6B50" stroke-width="7" stroke-dasharray="3 9" stroke-linecap="round"/>
+              <g class="adv-baubles"></g>
+            </svg>
+            <div class="adv-cal" id="advCal" role="group" aria-label="${attr(t.calLabel)}">
+${doors()}
+            </div>
+          </div>
+          <p class="adv-legend">${esc(t.legend)}</p>
+          <p class="adv-status" id="advStatus" role="status" aria-live="polite">${esc(t.loading)}</p>
+          <noscript><p class="adv-status">${esc(t.noscript)}</p></noscript>${more}
+        </div>
+
+        <div class="adv-after" id="advAfter" hidden>
+          <h2>${esc(t.afterH)}</h2>
+          <p>${esc(t.afterText)}</p>
+          <a class="adv-btn" href="${rel(voucherUrl(lang))}">${esc(t.afterCta)}</a>
+        </div>
+
+        <div class="adv-after" id="advBefore" hidden>
+          <h2>${esc(t.beforeH)}</h2>
+          <p>${esc(t.beforeText)}</p>
+        </div>
+      </div>
+    </section>`;
+}
+
+// The popup, the toast and the strings advent.js reads. `up` leads to the site root.
+function popupBlock(lang, up) {
+  const t = T[lang];
+  const clientStrings = {};
+  CLIENT_KEYS.forEach(k => { clientStrings[k] = t[k]; });
+  clientStrings.privacyHref = up + 'privacy';
+  clientStrings.siteKey = TURNSTILE_SITE_KEY;
+  return `  <!-- ============ ADVENT POPUP ============ -->
+  <div class="adv-ov" id="advOv" hidden>
+    <div class="adv-pop" id="advPop" role="dialog" aria-modal="true" aria-labelledby="advPopT" tabindex="-1"></div>
+  </div>
+  <div class="adv-toast" id="advToast" role="status" aria-live="polite" hidden></div>
+  <script type="application/json" id="advStrings">${JSON.stringify(clientStrings).replace(/</g, '\\u003c')}</script>`;
+}
+
 function renderAdvent(lang) {
   const sh = shared[lang];
   const t = T[lang];
@@ -75,11 +150,6 @@ function renderAdvent(lang) {
   const ld = '  <script type="application/ld+json">\n  ' +
     JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, null, 2)
       .split('\n').join('\n  ') + '\n  </script>';
-
-  const clientStrings = {};
-  CLIENT_KEYS.forEach(k => { clientStrings[k] = t[k]; });
-  clientStrings.privacyHref = up + 'privacy';
-  clientStrings.siteKey = TURNSTILE_SITE_KEY;
 
   return `<!DOCTYPE html>
 <html lang="${lang}" data-lang-fixed="${lang}">
@@ -139,54 +209,7 @@ ${langSwitch(lang)}
   </header>
 
   <main>
-    <!-- ============ CALENDAR ============ -->
-    <section class="adv-hero" id="advent" data-lang="${lang}">
-      <div class="adv-snow" aria-hidden="true"></div>
-      <div class="adv-wrap">
-        <nav class="breadcrumb adv-crumb" aria-label="Breadcrumb">
-          <a href="${home}">${esc(sh.crumbHome)}</a>
-          <span aria-hidden="true">›</span>
-          <span aria-current="page">${esc(t.crumb)}</span>
-        </nav>
-
-        <div class="adv-top">
-          <div>
-            <p class="adv-kicker">${esc(t.kicker)}</p>
-            <h1>${esc(t.h1)}</h1>
-            <p class="adv-intro">${esc(t.intro)}</p>
-          </div>
-          <button type="button" class="adv-btn is-pending" id="advOpenToday" aria-hidden="true" tabindex="-1">${esc(t.openToday)}</button>
-        </div>
-
-        <div class="adv-live" id="advLive">
-          <div class="adv-box">
-            <svg class="adv-garland" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-              <defs><radialGradient id="advBauble" cx="35%" cy="35%"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient></defs>
-              <path d="M0 18 Q250 62 500 18 Q750 62 1000 18" fill="none" stroke="#2C5440" stroke-width="16" stroke-linecap="round"/>
-              <path d="M0 18 Q250 62 500 18 Q750 62 1000 18" fill="none" stroke="#3F6B50" stroke-width="7" stroke-dasharray="3 9" stroke-linecap="round"/>
-              <g class="adv-baubles"></g>
-            </svg>
-            <div class="adv-cal" id="advCal" role="group" aria-label="${attr(t.calLabel)}">
-${doors()}
-            </div>
-          </div>
-          <p class="adv-legend">${esc(t.legend)}</p>
-          <p class="adv-status" id="advStatus" role="status" aria-live="polite">${esc(t.loading)}</p>
-          <noscript><p class="adv-status">${esc(t.noscript)}</p></noscript>
-        </div>
-
-        <div class="adv-after" id="advAfter" hidden>
-          <h2>${esc(t.afterH)}</h2>
-          <p>${esc(t.afterText)}</p>
-          <a class="adv-btn" href="${rel(voucherUrl(lang))}">${esc(t.afterCta)}</a>
-        </div>
-
-        <div class="adv-after" id="advBefore" hidden>
-          <h2>${esc(t.beforeH)}</h2>
-          <p>${esc(t.beforeText)}</p>
-        </div>
-      </div>
-    </section>
+${calendarSection(lang, up, false)}
 
     <!-- ============ HOW IT WORKS ============ -->
     <section class="adv-info" id="advInfo">
@@ -207,13 +230,7 @@ ${t.rules.map(x => `            <li>${esc(x)}</li>`).join('\n')}
     </section>
   </main>
 
-  <!-- ============ POPUP ============ -->
-  <div class="adv-ov" id="advOv" hidden>
-    <div class="adv-pop" id="advPop" role="dialog" aria-modal="true" aria-labelledby="advPopT" tabindex="-1"></div>
-  </div>
-  <div class="adv-toast" id="advToast" role="status" aria-live="polite" hidden></div>
-
-  <script type="application/json" id="advStrings">${JSON.stringify(clientStrings).replace(/</g, '\\u003c')}</script>
+${popupBlock(lang, up)}
 
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
@@ -256,7 +273,7 @@ ${langSwitch(lang, 'footer-lang')}
 }
 
 // advent-site.js: the entry points on every page, with only the strings they need.
-const SITE_KEYS = ['menu', 'barToday', 'heroKicker', 'heroToday', 'heroCta', 'serviceLine', 'serviceLink'];
+const SITE_KEYS = ['menu', 'barToday', 'heroToday', 'serviceLine', 'serviceLink'];
 function writeSiteScript() {
   const strings = {};
   LANGS.forEach(l => { strings[l] = {}; SITE_KEYS.forEach(k => { strings[l][k] = T[l][k]; }); });
@@ -268,7 +285,7 @@ function writeSiteScript() {
   console.log('  wrote  advent-site.js');
 }
 
-module.exports = { adventUrl, writeSiteScript };
+module.exports = { adventUrl, writeSiteScript, calendarSection, popupBlock };
 
 if (require.main === module) {
   writeSiteScript();

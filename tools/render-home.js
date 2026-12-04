@@ -27,7 +27,106 @@ const EMAIL = 'beautymassage.prague@gmail.com';
 // door into its card. In spring set HERO_VIDEO back to true and rebuild.
 const HERO_VIDEO = false;
 const ADV = require('./advent-strings.js');
+const { calendarSection, popupBlock } = require('./render-advent.js');
 const voucherPath = lang => lang === 'cs' ? '/masaze/darkovy-poukaz/' : `/${lang}/masaze/darkovy-poukaz/`;
+// The winter scene: a white window at night with green and dark red curtains,
+// a Christmas tree lit softly from behind, a hanging "choose your gift" sign
+// (a real link, so it is translated and clickable) and snow falling in front.
+// Drawn as inline SVG (viewBox 64 78 472 586), so it needs no image download.
+const W = { x0: 132, x1: 468, y0: 132, y1: 588 };   // the glass
+function windowScene() {
+  const f = n => Math.round(n * 10) / 10;
+  // tree: five tiers, dark against the light, with a warm rim
+  let tiers = '', lights = '';
+  for (let i = 0; i < 5; i++) {
+    const top = 318 + i * 46, base = top + 88, hw = 34 + i * 21;
+    tiers += `<path d="M300 ${top} L${300 - hw} ${base} Q300 ${base + 14} ${300 + hw} ${base} Z"/>`;
+    const n = 3 + i;
+    for (let k = 0; k < n; k++) {
+      const t = (k + .5) / n * 2 - 1;                       // -1 .. 1 across the tier
+      const x = 300 + t * hw * .82, y = base - 4 + (1 - t * t) * 9;
+      lights += `<circle cx="${f(x)}" cy="${f(y)}" r="${k % 3 === 1 ? 2.2 : 2.8}"/>`;
+    }
+  }
+  // curtain drape, mirrored for the right side
+  const drape = (w, tie, mir) => {
+    const X = x => mir ? 600 - x : x;
+    return `M${X(132)} 132 L${X(132 + w)} 132 C${X(122 + w)} 230 ${X(96 + w * .9)} 340 ${X(tie)} 408 ` +
+      `C${X(100 + w * .9)} 478 ${X(118 + w)} 548 ${X(126 + w)} 588 L${X(132)} 588 Z`;
+  };
+  const star = (cx, cy, R, r) => {
+    let d = '';
+    for (let i = 0; i < 10; i++) {
+      const a = Math.PI / 5 * i - Math.PI / 2, q = i % 2 ? r : R;
+      d += (i ? 'L' : 'M') + f(cx + Math.cos(a) * q) + ' ' + f(cy + Math.sin(a) * q);
+    }
+    return d + 'Z';
+  };
+  return `<svg class="hw-svg" viewBox="64 78 472 586" aria-hidden="true" focusable="false">
+          <defs>
+            <radialGradient id="hwWall" cx="50%" cy="46%" r="62%"><stop offset="0" stop-color="#1F3D2E"/><stop offset="1" stop-color="#11241B"/></radialGradient>
+            <linearGradient id="hwRoom" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26180F"/><stop offset="1" stop-color="#120B07"/></linearGradient>
+            <radialGradient id="hwGlow" cx="300" cy="470" r="230" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFC77A" stop-opacity=".78"/><stop offset=".38" stop-color="#E39550" stop-opacity=".3"/><stop offset="1" stop-color="#E39550" stop-opacity="0"/></radialGradient>
+            <linearGradient id="hwGreen" x1="0" y1="0" x2=".16" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#173F2B"/><stop offset=".4" stop-color="#2B6446"/><stop offset=".75" stop-color="#123323"/><stop offset="1" stop-color="#173F2B"/></linearGradient>
+            <linearGradient id="hwRed" x1="0" y1="0" x2=".16" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#5A1515"/><stop offset=".4" stop-color="#8E2A2A"/><stop offset=".75" stop-color="#461010"/><stop offset="1" stop-color="#5A1515"/></linearGradient>
+            <linearGradient id="hwFrost" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".42"/></linearGradient>
+            <filter id="hwBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4"/></filter>
+            <filter id="hwShadow" x="-10%" y="-10%" width="120%" height="125%"><feGaussianBlur stdDeviation="10"/></filter>
+            <clipPath id="hwGlass"><rect x="${W.x0}" y="${W.y0}" width="${W.x1 - W.x0}" height="${W.y1 - W.y0}"/></clipPath>
+          </defs>
+          <rect x="64" y="78" width="472" height="586" fill="url(#hwWall)"/>
+          <rect x="112" y="118" width="392" height="520" rx="6" fill="#000" opacity=".45" filter="url(#hwShadow)"/>
+          <rect x="104" y="104" width="392" height="512" rx="5" fill="#F4F1EA"/>
+          <g clip-path="url(#hwGlass)">
+            <rect x="${W.x0}" y="${W.y0}" width="${W.x1 - W.x0}" height="${W.y1 - W.y0}" fill="url(#hwRoom)"/>
+            <rect x="${W.x0}" y="${W.y0}" width="${W.x1 - W.x0}" height="${W.y1 - W.y0}" fill="url(#hwGlow)"/>
+            <g fill="#0B2116" stroke="#F2B66C" stroke-opacity=".38" stroke-width="1.6" stroke-linejoin="round">${tiers}</g>
+            <rect x="291" y="574" width="18" height="20" fill="#0A1A11"/>
+            <g fill="#FFD98F" filter="url(#hwBlur)">${lights}</g>
+            <g fill="#FFF1C9">${lights.replace(/r="2\.8"/g, 'r="1.3"').replace(/r="2\.2"/g, 'r="1"')}</g>
+            <path d="${star(300, 312, 13, 5.5)}" fill="#E9C46A" filter="url(#hwBlur)"/>
+            <path d="${star(300, 312, 11, 4.6)}" fill="#F6DC8E"/>
+            <path d="${drape(118, 184, false)}" fill="url(#hwRed)"/>
+            <path d="${drape(96, 168, false)}" fill="url(#hwGreen)"/>
+            <path d="${drape(118, 184, true)}" fill="url(#hwRed)"/>
+            <path d="${drape(96, 168, true)}" fill="url(#hwGreen)"/>
+            <rect x="150" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            <rect x="424" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            <path d="M132 132H468V156Q412 198 356 160Q300 202 244 160Q188 198 132 156Z" fill="url(#hwRed)"/>
+            <path d="M132 156Q188 198 244 160Q300 202 356 160Q412 198 468 156" fill="none" stroke="#C9A256" stroke-width="2.5"/>
+            <rect x="${W.x0}" y="540" width="${W.x1 - W.x0}" height="48" fill="url(#hwFrost)"/>
+            <path d="M132 132H262L132 336Z" fill="#fff" opacity=".05"/>
+            <path d="M300 132H330L132 448V400Z" fill="#fff" opacity=".035"/>
+          </g>
+          <g fill="#F4F1EA">
+            <rect x="294" y="${W.y0}" width="12" height="${W.y1 - W.y0}"/>
+            <rect x="${W.x0}" y="280" width="${W.x1 - W.x0}" height="12"/>
+            <rect x="${W.x0}" y="432" width="${W.x1 - W.x0}" height="12"/>
+          </g>
+          <rect x="${W.x0}" y="${W.y0}" width="${W.x1 - W.x0}" height="${W.y1 - W.y0}" fill="none" stroke="#000" stroke-opacity=".22" stroke-width="2"/>
+          <path d="M96 110C114 94 140 100 160 95C188 88 214 98 242 93C272 87 300 97 330 92C362 87 390 98 420 93C450 88 478 96 504 110Z" fill="#fff"/>
+          <rect x="84" y="612" width="432" height="22" rx="3" fill="#E6E0D4"/>
+          <rect x="84" y="630" width="432" height="5" fill="#000" opacity=".2"/>
+          <path d="M76 615C96 596 136 600 168 598C214 592 258 603 300 596C348 590 396 601 436 597C470 594 502 600 524 615Z" fill="#fff"/>
+          <g stroke="#C9A256" stroke-width="1.6"><path d="M228 108V164M372 108V164"/></g>
+          <g fill="#C9A256"><circle cx="228" cy="108" r="3"/><circle cx="372" cy="108" r="3"/></g>
+        </svg>`;
+}
+
+// snow in front: fixed pseudo-random flakes, so every build is the same
+function snow() {
+  let seed = 7, out = '';
+  const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  for (let i = 0; i < 42; i++) {
+    const big = i % 6 === 0;
+    const size = big ? 14 + rnd() * 10 : 3 + rnd() * 5;
+    out += `<i class="hw-flake${big ? ' is-star' : ''}" style="--x:${(rnd() * 100).toFixed(1)}%;--y:${(rnd() * 100).toFixed(1)}%;` +
+      `--s:${size.toFixed(1)}px;--d:${(9 + rnd() * 10).toFixed(1)}s;--l:-${(rnd() * 18).toFixed(1)}s;` +
+      `--o:${(.45 + rnd() * .5).toFixed(2)};--w:${((rnd() - .5) * 60).toFixed(0)}px"></i>`;
+  }
+  return out;
+}
+
 function heroMedia(lang, up) {
   if (HERO_VIDEO) {
     return `      <div class="hero-img">
@@ -36,13 +135,14 @@ function heroMedia(lang, up) {
   }
   const a = ADV[lang];
   return `      <div class="hero-img hero-winter">
-        <img src="${up}assets/25-aroma-masaz-photo.webp" alt="" width="1376" height="768" fetchpriority="high" />
-        <span class="hero-frost" aria-hidden="true"></span>
-        <div class="hero-card" id="heroSeason">
-          <p class="hero-card-kicker">${esc(a.winterKicker)}</p>
-          <p class="hero-card-text">${esc(a.winterText)}</p>
-          <a class="hero-card-link" href="${voucherPath(lang)}">${esc(a.winterCta)}</a>
+        <div class="hw-scene">
+          ${windowScene()}
+          <a class="hw-sign" id="heroSeason" href="#contact">
+            <span class="hw-sign-title">${esc(a.heroSign)}</span>
+            <span class="hw-sign-sub" hidden>${esc(a.heroSignSub)}</span>
+          </a>
         </div>
+        <div class="hw-snow" aria-hidden="true">${snow()}</div>
       </div>`;
 }
 
@@ -201,6 +301,7 @@ ${alternates}
   <link rel="stylesheet" href="${up}fonts.css" />
 
   <link rel="stylesheet" href="${up}styles.css" />
+  <link rel="stylesheet" href="${up}advent.css" />
 
 ${ldBlock}
 </head>
@@ -261,6 +362,8 @@ ${heroMedia(lang, up)}
         <p class="caption">${esc(s.aboutCaption)}</p>
       </div>
     </section>
+
+${calendarSection(lang, up, true)}
 
     <!-- ============ PRICE LIST ============ -->
     <section class="prices" id="prices">
@@ -348,6 +451,8 @@ ${treatmentOptions(data)}
     </section>
   </main>
 
+${popupBlock(lang, up)}
+
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
     <div class="footer-brand">
@@ -385,6 +490,7 @@ ${homeLangSwitch(lang, 'footer-lang')}
 
   <script src="${up}advent-site.js" defer></script>
   <script src="${up}script.js"></script>
+  <script src="${up}advent.js"></script>
 </body>
 </html>
 `;

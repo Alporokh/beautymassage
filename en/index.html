@@ -58,7 +58,8 @@
   <!-- Fonts -->
   <link rel="stylesheet" href="../fonts.css?v=e7604ac8" />
 
-  <link rel="stylesheet" href="../styles.css?v=1e52ca28" />
+  <link rel="stylesheet" href="../styles.css?v=db843019" />
+  <link rel="stylesheet" href="../advent.css?v=8d3144fa" />
 
   <script type="application/ld+json">
   {
@@ -224,13 +225,62 @@
         </div>
       </div>
       <div class="hero-img hero-winter">
-        <img src="../assets/25-aroma-masaz-photo.webp" alt="" width="1376" height="768" fetchpriority="high" />
-        <span class="hero-frost" aria-hidden="true"></span>
-        <div class="hero-card" id="heroSeason">
-          <p class="hero-card-kicker">Winter at Massage 4 Beauty</p>
-          <p class="hero-card-text">Warm hands, the scent of oil and an hour of calm just for you. Give it to someone close, too.</p>
-          <a class="hero-card-link" href="/en/masaze/darkovy-poukaz/">Gift voucher</a>
+        <div class="hw-scene">
+          <svg class="hw-svg" viewBox="64 78 472 586" aria-hidden="true" focusable="false">
+          <defs>
+            <radialGradient id="hwWall" cx="50%" cy="46%" r="62%"><stop offset="0" stop-color="#1F3D2E"/><stop offset="1" stop-color="#11241B"/></radialGradient>
+            <linearGradient id="hwRoom" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26180F"/><stop offset="1" stop-color="#120B07"/></linearGradient>
+            <radialGradient id="hwGlow" cx="300" cy="470" r="230" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFC77A" stop-opacity=".78"/><stop offset=".38" stop-color="#E39550" stop-opacity=".3"/><stop offset="1" stop-color="#E39550" stop-opacity="0"/></radialGradient>
+            <linearGradient id="hwGreen" x1="0" y1="0" x2=".16" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#173F2B"/><stop offset=".4" stop-color="#2B6446"/><stop offset=".75" stop-color="#123323"/><stop offset="1" stop-color="#173F2B"/></linearGradient>
+            <linearGradient id="hwRed" x1="0" y1="0" x2=".16" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#5A1515"/><stop offset=".4" stop-color="#8E2A2A"/><stop offset=".75" stop-color="#461010"/><stop offset="1" stop-color="#5A1515"/></linearGradient>
+            <linearGradient id="hwFrost" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".42"/></linearGradient>
+            <filter id="hwBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4"/></filter>
+            <filter id="hwShadow" x="-10%" y="-10%" width="120%" height="125%"><feGaussianBlur stdDeviation="10"/></filter>
+            <clipPath id="hwGlass"><rect x="132" y="132" width="336" height="456"/></clipPath>
+          </defs>
+          <rect x="64" y="78" width="472" height="586" fill="url(#hwWall)"/>
+          <rect x="112" y="118" width="392" height="520" rx="6" fill="#000" opacity=".45" filter="url(#hwShadow)"/>
+          <rect x="104" y="104" width="392" height="512" rx="5" fill="#F4F1EA"/>
+          <g clip-path="url(#hwGlass)">
+            <rect x="132" y="132" width="336" height="456" fill="url(#hwRoom)"/>
+            <rect x="132" y="132" width="336" height="456" fill="url(#hwGlow)"/>
+            <g fill="#0B2116" stroke="#F2B66C" stroke-opacity=".38" stroke-width="1.6" stroke-linejoin="round"><path d="M300 318 L266 406 Q300 420 334 406 Z"/><path d="M300 364 L245 452 Q300 466 355 452 Z"/><path d="M300 410 L224 498 Q300 512 376 498 Z"/><path d="M300 456 L203 544 Q300 558 397 544 Z"/><path d="M300 502 L182 590 Q300 604 418 590 Z"/></g>
+            <rect x="291" y="574" width="18" height="20" fill="#0A1A11"/>
+            <g fill="#FFD98F" filter="url(#hwBlur)"><circle cx="281.4" cy="407" r="2.8"/><circle cx="300" cy="411" r="2.2"/><circle cx="318.6" cy="407" r="2.8"/><circle cx="266.2" cy="451.9" r="2.8"/><circle cx="288.7" cy="456.4" r="2.2"/><circle cx="311.3" cy="456.4" r="2.8"/><circle cx="333.8" cy="451.9" r="2.8"/><circle cx="250.1" cy="497.2" r="2.8"/><circle cx="275.1" cy="501.6" r="2.2"/><circle cx="300" cy="503" r="2.8"/><circle cx="324.9" cy="501.6" r="2.8"/><circle cx="349.9" cy="497.2" r="2.2"/><circle cx="233.7" cy="542.8" r="2.8"/><circle cx="260.2" cy="546.8" r="2.2"/><circle cx="286.7" cy="548.8" r="2.8"/><circle cx="313.3" cy="548.8" r="2.8"/><circle cx="339.8" cy="546.8" r="2.2"/><circle cx="366.3" cy="542.8" r="2.8"/><circle cx="217.1" cy="588.4" r="2.8"/><circle cx="244.7" cy="592.1" r="2.2"/><circle cx="272.4" cy="594.3" r="2.8"/><circle cx="300" cy="595" r="2.8"/><circle cx="327.6" cy="594.3" r="2.2"/><circle cx="355.3" cy="592.1" r="2.8"/><circle cx="382.9" cy="588.4" r="2.8"/></g>
+            <g fill="#FFF1C9"><circle cx="281.4" cy="407" r="1.3"/><circle cx="300" cy="411" r="1"/><circle cx="318.6" cy="407" r="1.3"/><circle cx="266.2" cy="451.9" r="1.3"/><circle cx="288.7" cy="456.4" r="1"/><circle cx="311.3" cy="456.4" r="1.3"/><circle cx="333.8" cy="451.9" r="1.3"/><circle cx="250.1" cy="497.2" r="1.3"/><circle cx="275.1" cy="501.6" r="1"/><circle cx="300" cy="503" r="1.3"/><circle cx="324.9" cy="501.6" r="1.3"/><circle cx="349.9" cy="497.2" r="1"/><circle cx="233.7" cy="542.8" r="1.3"/><circle cx="260.2" cy="546.8" r="1"/><circle cx="286.7" cy="548.8" r="1.3"/><circle cx="313.3" cy="548.8" r="1.3"/><circle cx="339.8" cy="546.8" r="1"/><circle cx="366.3" cy="542.8" r="1.3"/><circle cx="217.1" cy="588.4" r="1.3"/><circle cx="244.7" cy="592.1" r="1"/><circle cx="272.4" cy="594.3" r="1.3"/><circle cx="300" cy="595" r="1.3"/><circle cx="327.6" cy="594.3" r="1"/><circle cx="355.3" cy="592.1" r="1.3"/><circle cx="382.9" cy="588.4" r="1.3"/></g>
+            <path d="M300 299L303.2 307.6L312.4 308L305.2 313.7L307.6 322.5L300 317.5L292.4 322.5L294.8 313.7L287.6 308L296.8 307.6Z" fill="#E9C46A" filter="url(#hwBlur)"/>
+            <path d="M300 301L302.7 308.3L310.5 308.6L304.4 313.4L306.5 320.9L300 316.6L293.5 320.9L295.6 313.4L289.5 308.6L297.3 308.3Z" fill="#F6DC8E"/>
+            <path d="M132 132 L250 132 C240 230 202.2 340 184 408 C206.2 478 236 548 244 588 L132 588 Z" fill="url(#hwRed)"/>
+            <path d="M132 132 L228 132 C218 230 182.4 340 168 408 C186.4 478 214 548 222 588 L132 588 Z" fill="url(#hwGreen)"/>
+            <path d="M468 132 L350 132 C360 230 397.8 340 416 408 C393.8 478 364 548 356 588 L468 588 Z" fill="url(#hwRed)"/>
+            <path d="M468 132 L372 132 C382 230 417.6 340 432 408 C413.6 478 386 548 378 588 L468 588 Z" fill="url(#hwGreen)"/>
+            <rect x="150" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            <rect x="424" y="400" width="26" height="12" rx="6" fill="#C9A256"/>
+            <path d="M132 132H468V156Q412 198 356 160Q300 202 244 160Q188 198 132 156Z" fill="url(#hwRed)"/>
+            <path d="M132 156Q188 198 244 160Q300 202 356 160Q412 198 468 156" fill="none" stroke="#C9A256" stroke-width="2.5"/>
+            <rect x="132" y="540" width="336" height="48" fill="url(#hwFrost)"/>
+            <path d="M132 132H262L132 336Z" fill="#fff" opacity=".05"/>
+            <path d="M300 132H330L132 448V400Z" fill="#fff" opacity=".035"/>
+          </g>
+          <g fill="#F4F1EA">
+            <rect x="294" y="132" width="12" height="456"/>
+            <rect x="132" y="280" width="336" height="12"/>
+            <rect x="132" y="432" width="336" height="12"/>
+          </g>
+          <rect x="132" y="132" width="336" height="456" fill="none" stroke="#000" stroke-opacity=".22" stroke-width="2"/>
+          <path d="M96 110C114 94 140 100 160 95C188 88 214 98 242 93C272 87 300 97 330 92C362 87 390 98 420 93C450 88 478 96 504 110Z" fill="#fff"/>
+          <rect x="84" y="612" width="432" height="22" rx="3" fill="#E6E0D4"/>
+          <rect x="84" y="630" width="432" height="5" fill="#000" opacity=".2"/>
+          <path d="M76 615C96 596 136 600 168 598C214 592 258 603 300 596C348 590 396 601 436 597C470 594 502 600 524 615Z" fill="#fff"/>
+          <g stroke="#C9A256" stroke-width="1.6"><path d="M228 108V164M372 108V164"/></g>
+          <g fill="#C9A256"><circle cx="228" cy="108" r="3"/><circle cx="372" cy="108" r="3"/></g>
+        </svg>
+          <a class="hw-sign" id="heroSeason" href="#contact">
+            <span class="hw-sign-title">Reserve your massage</span>
+            <span class="hw-sign-sub" hidden>Pick your discount</span>
+          </a>
         </div>
+        <div class="hw-snow" aria-hidden="true"><i class="hw-flake is-star" style="--x:56.1%;--y:11.5%;--s:18.9px;--d:11.4s;--l:-8.0s;--o:0.70;--w:-25px"></i><i class="hw-flake" style="--x:58.9%;--y:41.1%;--s:7.4px;--d:11.8s;--l:-14.1s;--o:0.78;--w:-25px"></i><i class="hw-flake" style="--x:23.5%;--y:67.2%;--s:5.5px;--d:10.6s;--l:-10.1s;--o:0.69;--w:-19px"></i><i class="hw-flake" style="--x:93.9%;--y:97.0%;--s:3.3px;--d:10.2s;--l:-8.0s;--o:0.93;--w:-19px"></i><i class="hw-flake" style="--x:55.0%;--y:67.2%;--s:5.1px;--d:11.8s;--l:-3.1s;--o:0.94;--w:-3px"></i><i class="hw-flake" style="--x:54.7%;--y:33.0%;--s:4.2px;--d:10.5s;--l:-13.9s;--o:0.63;--w:-9px"></i><i class="hw-flake is-star" style="--x:92.6%;--y:23.9%;--s:14.8px;--d:17.8s;--l:-8.5s;--o:0.57;--w:6px"></i><i class="hw-flake" style="--x:75.9%;--y:65.3%;--s:5.0px;--d:10.4s;--l:-4.0s;--o:0.68;--w:-25px"></i><i class="hw-flake" style="--x:41.2%;--y:68.1%;--s:3.2px;--d:15.5s;--l:-17.2s;--o:0.61;--w:-4px"></i><i class="hw-flake" style="--x:43.9%;--y:83.8%;--s:5.5px;--d:13.5s;--l:-7.9s;--o:0.58;--w:-16px"></i><i class="hw-flake" style="--x:13.2%;--y:27.0%;--s:6.7px;--d:16.7s;--l:-15.5s;--o:0.93;--w:26px"></i><i class="hw-flake" style="--x:74.7%;--y:64.0%;--s:7.3px;--d:14.5s;--l:-0.4s;--o:0.61;--w:-9px"></i><i class="hw-flake is-star" style="--x:39.4%;--y:68.6%;--s:16.2px;--d:16.4s;--l:-4.8s;--o:0.93;--w:-30px"></i><i class="hw-flake" style="--x:58.6%;--y:44.1%;--s:4.8px;--d:9.9s;--l:-17.8s;--o:0.68;--w:22px"></i><i class="hw-flake" style="--x:46.9%;--y:12.5%;--s:5.9px;--d:16.9s;--l:-16.1s;--o:0.58;--w:-29px"></i><i class="hw-flake" style="--x:70.7%;--y:69.8%;--s:3.8px;--d:15.6s;--l:-15.7s;--o:0.56;--w:20px"></i><i class="hw-flake" style="--x:3.7%;--y:8.2%;--s:3.8px;--d:9.2s;--l:-9.7s;--o:0.87;--w:21px"></i><i class="hw-flake" style="--x:49.4%;--y:5.2%;--s:3.7px;--d:11.8s;--l:-8.8s;--o:0.48;--w:-9px"></i><i class="hw-flake is-star" style="--x:29.6%;--y:79.1%;--s:16.3px;--d:10.4s;--l:-3.0s;--o:0.45;--w:7px"></i><i class="hw-flake" style="--x:40.3%;--y:10.9%;--s:3.4px;--d:13.8s;--l:-7.5s;--o:0.45;--w:15px"></i><i class="hw-flake" style="--x:73.9%;--y:33.8%;--s:5.3px;--d:18.3s;--l:-12.9s;--o:0.77;--w:-14px"></i><i class="hw-flake" style="--x:7.7%;--y:88.1%;--s:4.8px;--d:9.8s;--l:-1.2s;--o:0.54;--w:-12px"></i><i class="hw-flake" style="--x:60.0%;--y:44.0%;--s:3.1px;--d:12.8s;--l:-9.7s;--o:0.90;--w:2px"></i><i class="hw-flake" style="--x:12.0%;--y:89.9%;--s:5.1px;--d:15.6s;--l:-9.0s;--o:0.90;--w:11px"></i><i class="hw-flake is-star" style="--x:96.7%;--y:88.6%;--s:18.6px;--d:13.2s;--l:-9.0s;--o:0.80;--w:17px"></i><i class="hw-flake" style="--x:54.5%;--y:99.0%;--s:7.6px;--d:15.4s;--l:-14.9s;--o:0.67;--w:-25px"></i><i class="hw-flake" style="--x:55.5%;--y:65.2%;--s:7.9px;--d:12.9s;--l:-13.5s;--o:0.84;--w:0px"></i><i class="hw-flake" style="--x:88.2%;--y:72.2%;--s:5.2px;--d:9.5s;--l:-6.6s;--o:0.68;--w:29px"></i><i class="hw-flake" style="--x:15.4%;--y:67.7%;--s:6.3px;--d:10.7s;--l:-3.6s;--o:0.71;--w:-11px"></i><i class="hw-flake" style="--x:95.9%;--y:51.4%;--s:3.1px;--d:9.4s;--l:-7.0s;--o:0.54;--w:9px"></i><i class="hw-flake is-star" style="--x:74.0%;--y:30.5%;--s:16.3px;--d:18.1s;--l:-10.8s;--o:0.65;--w:20px"></i><i class="hw-flake" style="--x:34.4%;--y:41.7%;--s:3.9px;--d:17.9s;--l:-10.2s;--o:0.49;--w:-20px"></i><i class="hw-flake" style="--x:25.1%;--y:40.2%;--s:5.4px;--d:14.1s;--l:-6.0s;--o:0.46;--w:-26px"></i><i class="hw-flake" style="--x:45.6%;--y:55.3%;--s:6.7px;--d:18.0s;--l:-1.9s;--o:0.65;--w:-17px"></i><i class="hw-flake" style="--x:3.2%;--y:12.7%;--s:5.0px;--d:16.3s;--l:-15.3s;--o:0.46;--w:2px"></i><i class="hw-flake" style="--x:34.5%;--y:23.2%;--s:4.4px;--d:16.3s;--l:-8.9s;--o:0.56;--w:8px"></i><i class="hw-flake is-star" style="--x:94.8%;--y:38.2%;--s:22.9px;--d:18.5s;--l:-14.4s;--o:0.66;--w:-25px"></i><i class="hw-flake" style="--x:13.4%;--y:72.4%;--s:4.1px;--d:14.9s;--l:-17.4s;--o:0.59;--w:-9px"></i><i class="hw-flake" style="--x:15.9%;--y:92.0%;--s:4.6px;--d:15.2s;--l:-14.2s;--o:0.80;--w:-13px"></i><i class="hw-flake" style="--x:13.2%;--y:70.9%;--s:5.9px;--d:18.6s;--l:-11.0s;--o:0.62;--w:-10px"></i><i class="hw-flake" style="--x:56.7%;--y:12.4%;--s:5.8px;--d:12.9s;--l:-14.9s;--o:0.82;--w:2px"></i><i class="hw-flake" style="--x:61.0%;--y:38.4%;--s:5.6px;--d:9.9s;--l:-2.5s;--o:0.64;--w:25px"></i></div>
       </div>
     </section>
 
@@ -249,6 +299,73 @@
         <p>My goal is that after your treatment you leave not only feeling light and rested, but also with renewed energy, healthier skin and a greater sense of harmony between body and soul.</p>
         <img src="../assets/signature.svg" alt="" class="about-sig" width="714" height="213" />
         <p class="caption">Certified massage therapist · Prague</p>
+      </div>
+    </section>
+
+    <!-- ============ ADVENT CALENDAR ============ -->
+    <section class="adv-hero adv-embed" id="advent" data-lang="en" data-embed="1" hidden>
+      <div class="adv-snow" aria-hidden="true"></div>
+      <div class="adv-wrap">
+        <div class="adv-top">
+          <div>
+            <p class="adv-kicker">Christmas at Massage 4 Beauty</p>
+            <h2 class="adv-title">Beauty Advent Calendar</h2>
+            <p class="adv-intro">One door a day until 24 December, and one treatment at a discount. Open today's door, collect your code and book within 14 days.</p>
+          </div>
+          <button type="button" class="adv-btn is-pending" id="advOpenToday" aria-hidden="true" tabindex="-1">Open today's door</button>
+        </div>
+
+        <div class="adv-live" id="advLive">
+          <div class="adv-box">
+            <svg class="adv-garland" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <defs><radialGradient id="advBauble" cx="35%" cy="35%"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient></defs>
+              <path d="M0 18 Q250 62 500 18 Q750 62 1000 18" fill="none" stroke="#2C5440" stroke-width="16" stroke-linecap="round"/>
+              <path d="M0 18 Q250 62 500 18 Q750 62 1000 18" fill="none" stroke="#3F6B50" stroke-width="7" stroke-dasharray="3 9" stroke-linecap="round"/>
+              <g class="adv-baubles"></g>
+            </svg>
+            <div class="adv-cal" id="advCal" role="group" aria-label="Advent calendar, 24 doors">
+          <button type="button" class="adv-door is-future" data-d="1" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">1</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="2" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">2</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="3" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">3</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="4" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">4</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="5" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">5</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="6" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">6</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="7" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">7</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="8" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">8</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="9" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">9</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="10" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">10</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="11" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">11</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="12" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">12</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="13" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">13</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="14" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">14</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="15" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">15</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="16" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">16</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="17" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">17</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="18" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">18</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="19" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">19</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="20" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">20</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="21" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">21</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="22" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">22</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="23" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">23</span></span></button>
+          <button type="button" class="adv-door is-future" data-d="24" aria-disabled="true"><span class="adv-in"></span><span class="adv-lid"><span class="adv-num">24</span></span></button>
+            </div>
+          </div>
+          <p class="adv-legend">Open doors show the offers of past days.</p>
+          <p class="adv-status" id="advStatus" role="status" aria-live="polite">Loading the calendar…</p>
+          <noscript><p class="adv-status">Please turn on JavaScript to open a door.</p></noscript>
+          <p class="adv-more"><a href="/en/adventni-kalendar/">How it works and the rules</a></p>
+        </div>
+
+        <div class="adv-after" id="advAfter" hidden>
+          <h2>See you next Advent</h2>
+          <p>This year's advent calendar has ended. Thank you to everyone who opened a door. You can still give someone a lovely surprise with a massage gift voucher.</p>
+          <a class="adv-btn" href="/en/masaze/darkovy-poukaz/">Gift voucher</a>
+        </div>
+
+        <div class="adv-after" id="advBefore" hidden>
+          <h2>The advent calendar opens on 1 December</h2>
+          <p>One door a day until Christmas Eve, each with a massage at a discount.</p>
+        </div>
       </div>
     </section>
 
@@ -630,6 +747,13 @@
     </section>
   </main>
 
+  <!-- ============ ADVENT POPUP ============ -->
+  <div class="adv-ov" id="advOv" hidden>
+    <div class="adv-pop" id="advPop" role="dialog" aria-modal="true" aria-labelledby="advPopT" tabindex="-1"></div>
+  </div>
+  <div class="adv-toast" id="advToast" role="status" aria-live="polite" hidden></div>
+  <script type="application/json" id="advStrings">{"doorToday":"{d} December, today's door","doorPast":"{d} December, ended","doorFuture":"{d} December, not open yet","ended":"Ended","notYet":"Not yet! This door opens on {d} December.","loadError":"The calendar could not load just now. Please refresh the page, or give us a call.","popToday":"Today's door, {d} December.","popNote":"This offer is valid only today until midnight. The code is then valid for 14 days for booking.","anyTreatment":"{pct} % off one treatment of your choice","codeLbl":"Your code","codeHint":"Your code is ready. Fill in your contact details to confirm it.","fName":"Name","fPhone":"Phone","fEmail":"E-mail","consent":"I agree to the processing of my personal data for the purpose of booking.","privacy":"Privacy policy","submit":"Confirm my code","sending":"Sending…","errFields":"Please fill in your name, phone and a valid e-mail.","errConsent":"Please confirm your consent.","errCaptcha":"The check did not pass. Please try again.","errClosed":"Today's door has already closed. Please refresh the page.","errSend":"Something went wrong. Please try again, or call us on +420 721 761 411.","doneH":"The code is yours","doneText":"{name}, {pct} % off. Book by {until}.","doneCall":"Liudmyla will call you to agree a date. We have also sent the code to your e-mail.","doneExisting":"This number already has a code for today, here it is again.","close":"Close","privacyHref":"../privacy","siteKey":"0x4AAAAAAE17s4jikfB9lNDQ"}</script>
+
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
     <div class="footer-brand">
@@ -669,7 +793,8 @@
     <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3zm0 23.67c-2 0-3.95-.54-5.65-1.55l-.4-.24-3.97 1.04 1.06-3.86-.26-.4A10.6 10.6 0 0 1 5.4 16c0-5.86 4.77-10.63 10.64-10.63 5.86 0 10.6 4.77 10.6 10.63 0 5.87-4.75 10.67-10.6 10.67zm5.83-7.97c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.5-.16-.72.16-.21.32-.82 1.04-1 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59a9.6 9.6 0 0 1-1.78-2.2c-.19-.32-.02-.5.14-.65.14-.15.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.3.32-1.12 1.09-1.12 2.66 0 1.57 1.14 3.09 1.3 3.3.16.21 2.25 3.43 5.44 4.81.76.33 1.35.52 1.81.67.76.24 1.46.2 2 .12.61-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37z"/></svg>
   </a>
 
-  <script src="../advent-site.js?v=5989b250" defer></script>
+  <script src="../advent-site.js?v=af4174b7" defer></script>
   <script src="../script.js?v=39c465d6"></script>
+  <script src="../advent.js?v=cb336805"></script>
 </body>
 </html>

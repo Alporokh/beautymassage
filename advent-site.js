@@ -13,7 +13,7 @@
    ============================================================ */
 (function () {
   "use strict";
-  var T = {"cs":{"menu":"Adventní kalendář","barToday":"🎄 Dnešní okénko: {name} −{pct} %","heroKicker":"Adventní kalendář krásy","heroToday":"Dnes: {name} −{pct} %","heroCta":"Otevřít okénko","serviceLine":"Dnes v adventním kalendáři −{pct} %","serviceLink":"Otevřít okénko"},"en":{"menu":"Advent calendar","barToday":"🎄 Today’s door: {name}, {pct} % off","heroKicker":"Beauty Advent Calendar","heroToday":"Today: {name}, {pct} % off","heroCta":"Open the door","serviceLine":"In today's advent calendar: {pct} % off","serviceLink":"Open the door"},"ru":{"menu":"Адвент-календарь","barToday":"🎄 Сегодняшнее окошко: {name}, скидка {pct} %","heroKicker":"Адвент-календарь красоты","heroToday":"Сегодня: {name}, скидка {pct} %","heroCta":"Открыть окошко","serviceLine":"Сегодня в адвент-календаре скидка {pct} %","serviceLink":"Открыть окошко"}};
+  var T = {"cs":{"menu":"Adventní kalendář","barToday":"🎄 Dnešní okénko: {name} −{pct} %","heroToday":"Dnes: {name} −{pct} %","serviceLine":"Dnes v adventním kalendáři −{pct} %","serviceLink":"Otevřít okénko"},"en":{"menu":"Advent calendar","barToday":"🎄 Today’s door: {name}, {pct} % off","heroToday":"Today: {name}, {pct} % off","serviceLine":"In today's advent calendar: {pct} % off","serviceLink":"Open the door"},"ru":{"menu":"Адвент-календарь","barToday":"🎄 Сегодняшнее окошко: {name}, скидка {pct} %","heroToday":"Сегодня: {name}, скидка {pct} %","serviceLine":"Сегодня в адвент-календаре скидка {pct} %","serviceLink":"Открыть окошко"}};
   if (!T || !window.fetch) return;
 
   var root = document.documentElement;
@@ -70,19 +70,22 @@
     if (header && !document.querySelector(".adv-bar")) {
       var bar = document.createElement("a");
       bar.className = "adv-bar";
-      bar.href = cal + "?from=topbar";
+      if (document.getElementById("advent")) {
+        bar.href = "#advent";
+        bar.addEventListener("click", function () { window.m4bAdvFrom = "topbar"; });
+      } else bar.href = cal + "?from=topbar";
       bar.textContent = fill(t.barToday);
       header.parentNode.insertBefore(bar, header);
     }
 
-    // homepage hero card
-    var card = document.getElementById("heroSeason");
-    if (card) {
-      card.classList.add("is-advent");
-      card.innerHTML =
-        '<p class="hero-card-kicker">' + esc(t.heroKicker) + "</p>" +
-        '<p class="hero-card-text">' + esc(fill(t.heroToday)) + "</p>" +
-        '<a class="hero-card-btn" href="' + cal + '?from=hero">' + esc(t.heroCta) + "</a>";
+    // homepage hero: the sign leads down to the calendar block on the same page
+    var sign = document.getElementById("heroSeason");
+    if (sign) {
+      sign.classList.add("is-advent");
+      sign.href = document.getElementById("advent") ? "#advent" : cal + "?from=hero";
+      sign.addEventListener("click", function () { window.m4bAdvFrom = "hero"; });
+      var sub = sign.querySelector(".hw-sign-sub");
+      if (sub) sub.hidden = false;
     }
 
     // service page of today's treatment

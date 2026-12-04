@@ -21,7 +21,10 @@
   var today = null, opener = null, toastTimer = 0, widgetId = null, token = "";
 
   // Where the visitor came from: ?from=hero|topbar|menu|service_page
-  var placement = (location.search.match(/[?&]from=([a-z_]+)/) || [])[1] || "calendar_page";
+  var embed = root.getAttribute("data-embed") === "1";
+  var placement = (location.search.match(/[?&]from=([a-z_]+)/) || [])[1] || (embed ? "home_section" : "calendar_page");
+  // the home page hero sign sets this when clicked
+  var where = function () { return window.m4bAdvFrom || placement; };
 
   var fill = function (s, v) {
     return String(s).replace(/\{(\w+)\}/g, function (m, k) { return v[k] != null ? v[k] : m; });
@@ -221,7 +224,7 @@
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         name: name, phone: phone, email: email, lang: lang, consent: true,
-        website: v("website"), turnstile: token, code: pop.getAttribute("data-code"), placement: placement
+        website: v("website"), turnstile: token, code: pop.getAttribute("data-code"), placement: where()
       })
     })
       .then(function (r) { return r.json(); })
@@ -229,7 +232,7 @@
         if (!d.ok) throw d.error || "send";
         if (!d.existing) {
           var lead = { lead_source: "advent_calendar", treatment: d.treatment, campaign: "advent_2026",
-            language: lang, link_placement: placement };
+            language: lang, link_placement: where() };
           if (d.value) { lead.value = d.value; lead.currency = "CZK"; }
           track("generate_lead", lead);
         }
@@ -261,6 +264,8 @@
     .then(function (r) { if (!r.ok) throw 0; return r.json(); })
     .then(function (data) {
       status.textContent = "";
+      if (embed && data.phase !== "live") return;   // the home page block is for December only
+      if (embed) root.hidden = false;
       if (data.phase === "live") {
         today = data.today;
         setDoors(data);

@@ -1,8 +1,9 @@
 /* ============================================================
-   Advent calendar 2026 - only on /adventni-kalendar/ pages.
+   Advent calendar 2026 - the /adventni-kalendar/ pages and the
+   calendar block on the home page.
    Pine, cranberry and antique gold on the studio's ivory.
    ============================================================ */
-.advent-page {
+.advent-page, .adv-embed, .adv-ov, .adv-toast {
   --pine: #1E3A2B;
   --pine-2: #2C5440;
   --cran: #9E2B2B;
@@ -27,7 +28,7 @@
 .adv-crumb span[aria-current] { color: var(--sand); }
 .adv-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
 .adv-kicker { font-family: var(--serif); font-style: italic; font-size: 22px; color: var(--gold-2); margin: 0 0 6px; }
-.adv-hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 5.4vw, 60px); line-height: 1.05; margin: 0; color: var(--sand); }
+.adv-hero .adv-title { font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 5.4vw, 60px); line-height: 1.05; margin: 0; color: var(--sand); }
 .adv-intro { max-width: 56ch; color: #D9D3C4; margin: 12px 0 0; font-weight: 300; }
 .adv-btn {
   display: inline-flex; align-items: center; justify-content: center;
@@ -214,3 +215,10 @@
 .adv-btn[hidden], .adv-intro[hidden] { display: none; }
 /* keeps the button's space while today's door loads, so the calendar doesn't jump */
 .adv-btn.is-pending { visibility: hidden; }
+
+/* ---------- embedded on the home page ---------- */
+.adv-embed { padding-top: 72px; scroll-margin-top: 80px; }
+.adv-embed[hidden] { display: none; }
+.adv-more { margin: 4px 0 0; text-align: center; }
+.adv-more a { color: var(--gold-2); text-decoration: underline; text-underline-offset: 3px; }
+.adv-more a:hover { color: var(--sand); }
