@@ -82,5 +82,5 @@ Delete `ADVENT_TODAY` (and redeploy) once 25 December has passed. While it is se
 ## For the developer
 
 - The pages are built by `tools/render-advent.js`. Run it before the other render scripts, because it also writes `advent-site.js`.
-- From 25 December the home page shows a calm winter photo instead of the video. To bring the video back in spring, set `HERO_VIDEO = true` in `tools/render-home.js` and rebuild.
+- Over the winter the home page hero shows the window scene instead of the video. From 1 to 24 December its sign leads to the calendar block on the home page (shown only in those days); afterwards it leads to the booking form. To bring the video back in spring, set `HERO_VIDEO = true` in `tools/render-home.js` and rebuild.
 - For a 2027 calendar, update `YEAR` and `OFFERS` in `functions/api/_advent.js`, the dates in the strings, and the deletion date in the privacy policy.
