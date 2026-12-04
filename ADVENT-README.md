@@ -72,6 +72,8 @@ The campaign ends on its own on 25 December. To stop it sooner:
 
 The calendar page then shows the closing state, the banners disappear from the rest of the site, and no new codes can be claimed. Codes already issued stay valid. To turn the campaign back on, delete the variable and redeploy.
 
+Delete `ADVENT_TODAY` (and redeploy) once 25 December has passed. While it is set, the site believes it is 25 December 2026 forever, so the winter state would never end.
+
 ## After the campaign
 
 - Honour codes until their **plati_do** date. The last ones expire on 7 January 2027.

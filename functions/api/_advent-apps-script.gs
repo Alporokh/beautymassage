@@ -164,11 +164,14 @@ function expireCodes() {
   if (sh.getLastRow() < 2) return;
   var range = sh.getRange(2, 10, sh.getLastRow() - 1, 2);   // plati_do, stav
   var vals = range.getValues();
-  var now = new Date(); now.setHours(0, 0, 0, 0);
+  // Compare Prague calendar dates as text, whatever the script's own time zone is.
+  var tz = 'Europe/Prague';
+  var today = Utilities.formatDate(new Date(), tz, 'yyyy-MM-dd');
   var changed = false;
   vals.forEach(function (r) {
     var until = r[0] instanceof Date ? r[0] : new Date(r[0]);
-    if (r[1] === 'Vydáno' && until < now) { r[1] = 'Vypršelo'; changed = true; }
+    if (isNaN(until)) return;
+    if (r[1] === 'Vydáno' && Utilities.formatDate(until, tz, 'yyyy-MM-dd') < today) { r[1] = 'Vypršelo'; changed = true; }
   });
   if (changed) sh.getRange(2, 11, vals.length, 1).setValues(vals.map(function (r) { return [r[1]]; }));
 }
@@ -287,7 +290,8 @@ function makeCode_(day) {
 
 function parseIso_(s) {
   var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
-  return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
+  // Noon, so the date stays the same in Prague whatever the script time zone is.
+  return m ? new Date(+m[1], +m[2] - 1, +m[3], 12) : null;
 }
 
 function out_(obj) {

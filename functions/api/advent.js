@@ -128,8 +128,12 @@ export async function onRequestPost({ request, env, waitUntil }) {
 const TURNSTILE_TEST_SECRET = "1x0000000000000000000000000000000AA";
 async function verifyTurnstile(token, env, request) {
   if (!token) return false;
+  // The test secret accepts any token, so it is only allowed on a local dev server.
+  const local = /^(localhost|127\.0\.0\.1)$/.test(new URL(request.url).hostname);
+  const secret = env.TURNSTILE_SECRET || (local ? TURNSTILE_TEST_SECRET : "");
+  if (!secret) return false;
   const body = new FormData();
-  body.append("secret", env.TURNSTILE_SECRET || TURNSTILE_TEST_SECRET);
+  body.append("secret", secret);
   body.append("response", token);
   const ip = request.headers.get("CF-Connecting-IP");
   if (ip) body.append("remoteip", ip);
