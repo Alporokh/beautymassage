@@ -1171,3 +1171,69 @@ select.field {
 @media (prefers-reduced-motion: reduce) {
   .wa-float { transition: none; }
 }
+
+/* ============================================================
+   WINTER HERO AND ADVENT ENTRY POINTS
+   The hero card is static (winter); advent-site.js swaps in today's
+   advent door from 1 to 24 December, and adds the bar, the menu item
+   and the service-page line. See tools/render-home.js (HERO_VIDEO).
+   ============================================================ */
+.hero-winter { overflow: hidden; background: #1E3A2B; }
+.hero-winter img { object-position: 70% 50%; }
+.hero-winter::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(30, 58, 43, 0) 35%, rgba(30, 58, 43, .55) 70%, rgba(20, 38, 28, .85) 100%);
+}
+/* still snow: two layers of soft dots, no animation */
+.hero-frost {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: .55;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, .9) 0 1.5px, transparent 2px),
+    radial-gradient(circle, rgba(255, 255, 255, .7) 0 1px, transparent 1.5px);
+  background-size: 90px 110px, 53px 61px;
+  background-position: 0 0, 27px 33px;
+}
+.hero-card {
+  position: absolute; left: 32px; right: 32px; bottom: 32px; z-index: 2;
+  background: rgba(246, 241, 231, .94); border-radius: 18px; padding: 22px 24px 24px;
+  border-top: 4px solid #B08A45; min-height: 172px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, .25);
+}
+.hero-card-kicker { font-family: var(--serif); font-style: italic; font-size: 19px; color: #9E2B2B; margin: 0 0 6px; }
+.hero-card-text { font-size: 16px; line-height: 1.55; color: var(--ink); margin: 0 0 14px; font-weight: 300; }
+.hero-card.is-advent .hero-card-text {
+  font-family: var(--serif); font-size: 26px; line-height: 1.2; font-weight: 500; font-variant-numeric: lining-nums;
+}
+.hero-card-link { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--deep); border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+.hero-card-btn {
+  display: inline-flex; align-items: center; min-height: 46px; padding: 0 24px; border-radius: 999px;
+  background: #9E2B2B; color: #fff; font-weight: 500; box-shadow: 0 0 0 2px #D7B46E inset;
+  transition: background .2s ease;
+}
+.hero-card-btn:hover { background: #87201F; }
+
+.adv-bar {
+  display: block; padding: 9px 16px; text-align: center;
+  background: #1E3A2B; color: #F6F1E7; font-size: 14px; letter-spacing: .02em;
+  border-bottom: 1px solid #B08A45; font-variant-numeric: lining-nums;
+}
+.adv-bar:hover { background: #2C5440; }
+.main-nav a.nav-advent { color: #9E2B2B; }
+.main-nav a.nav-advent:hover { color: #6E1C1C; }
+.adv-service {
+  display: inline-block; margin: 0 0 26px; padding: 10px 16px; border-radius: 12px;
+  background: #F6EDE4; border-left: 4px solid #9E2B2B; font-size: 15px; font-variant-numeric: lining-nums;
+}
+.adv-service a { color: #9E2B2B; text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 1080px) {
+  .hero-card { left: 20px; right: 20px; bottom: 20px; }
+}
+@media (max-width: 560px) {
+  .hero-card { padding: 18px 18px 20px; min-height: 0; }
+  .hero-card.is-advent .hero-card-text { font-size: 22px; }
+  .adv-bar { font-size: 13px; padding: 8px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-card-btn { transition: none; }
+}
