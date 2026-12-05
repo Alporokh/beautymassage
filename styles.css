@@ -1264,3 +1264,17 @@ select.field {
   .price-card { transition: none; }
   .price-card:hover { transform: none; }
 }
+
+/* ---------- first-visit discount badge (home hero and booking block) ---------- */
+.first-offer {
+  display: inline-flex; align-items: center; gap: 12px; align-self: flex-start;
+  margin: 26px 0 0; padding: 8px 18px 8px 8px; border-radius: 999px;
+  background: #fff; border: 1px solid var(--line);
+  font-size: 15px; font-weight: 500; color: var(--ink);
+}
+.first-offer-pct {
+  display: inline-grid; place-items: center; min-width: 58px; height: 36px; padding: 0 10px;
+  border-radius: 999px; background: var(--deep); color: #fff;
+  font-family: var(--serif); font-size: 19px; font-weight: 600; font-variant-numeric: lining-nums;
+}
+.first-offer--contact { margin: 0 0 30px; }

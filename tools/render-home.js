@@ -352,6 +352,7 @@ ${homeLangSwitch(lang)}
         <p class="eyebrow">${esc(s.heroEyebrow)}</p>
         <h1>${esc(s.heroH1)}</h1>
         <p class="hero-sub">${esc(s.heroSub)}</p>
+        <p class="first-offer"><span class="first-offer-pct">−10 %</span><span>${esc(s.firstVisit)}</span></p>
         <div class="cta-row">
           <a href="#contact" class="btn-solid">${esc(s.ctaBook)}</a>
           <a href="#prices" class="link-underline">${esc(s.ctaPrices)}</a>
@@ -425,6 +426,7 @@ ${voucherCard(lang)}
         <p class="eyebrow">${esc(s.contactEyebrow)}</p>
         <h2>${esc(s.contactH2)}</h2>
         <p class="contact-sub">${esc(s.contactSub)}</p>
+        <p class="first-offer first-offer--contact"><span class="first-offer-pct">−10 %</span><span>${esc(s.firstVisit)}</span></p>
 
         <div class="info-block">
           <p class="info-label">${esc(s.lblAddress)}</p>
