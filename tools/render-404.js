@@ -70,7 +70,7 @@ ${GA}
 
   <header class="site-header">
     <a href="/" class="brand" aria-label="Massage 4 Beauty">
-      <img src="/assets/logo.png" alt="Massage 4 Beauty" width="806" height="146" />
+      <img src="/assets/logo.png" alt="Massage 4 Beauty" width="661" height="220" />
     </a>
   </header>
 

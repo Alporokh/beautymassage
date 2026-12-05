@@ -325,7 +325,7 @@ ${ldBlock}
   <!-- ============ HEADER ============ -->
   <header class="site-header" id="top">
     <a href="${rel(url)}" class="brand" aria-label="Massage 4 Beauty">
-      <img src="${up}assets/logo.png" alt="Massage 4 Beauty" width="806" height="146" />
+      <img src="${up}assets/logo.png" alt="Massage 4 Beauty" width="661" height="220" />
     </a>
 
     <nav class="main-nav" id="main-nav" aria-label="Main">
@@ -473,7 +473,7 @@ ${popupBlock(lang, up)}
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
     <div class="footer-brand">
-      <img src="${up}assets/logo-light.png" alt="Massage 4 Beauty" width="806" height="146" loading="lazy" />
+      <img src="${up}assets/logo-light.png" alt="Massage 4 Beauty" width="661" height="220" loading="lazy" />
       <p class="footer-copy">${esc(s.footerCopy)}</p>
       <p class="footer-credit">Website developed by <a href="https://imarket2web.com" target="_blank" rel="noopener">imarket2web</a></p>
     </div>
