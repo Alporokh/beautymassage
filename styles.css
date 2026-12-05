@@ -121,7 +121,8 @@ h1, h2 { font-family: var(--serif); font-weight: 500; margin: 0; letter-spacing:
 
 .main-nav {
   display: flex;
-  gap: 44px;
+  gap: clamp(18px, 2.3vw, 44px);
+  white-space: nowrap;
   justify-self: center;
   font-size: 13px;
   font-weight: 500;
@@ -187,7 +188,7 @@ html[lang="ru"] .nav-services[data-menu-lang="ru"] { display: flex; }
   display: grid;
   grid-template-columns: repeat(3, 1fr);
 }
-.mega-col { padding: 0 48px; border-left: 1px solid var(--line); }
+.mega-col { padding: 0 clamp(20px, 2.6vw, 48px); border-left: 1px solid var(--line); min-width: 0; }
 .mega-h {
   margin: 0 0 26px;
   font-family: var(--sans);
@@ -200,7 +201,8 @@ html[lang="ru"] .nav-services[data-menu-lang="ru"] { display: flex; }
 .mega ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
 .mega ul a {
   font-family: var(--serif);
-  font-size: 23px;
+  font-size: clamp(17px, 1.45vw, 23px);
+  white-space: nowrap;
   line-height: 1.25;
   color: var(--ink);
 }
@@ -299,7 +301,7 @@ html[lang="ru"] .nav-services[data-menu-lang="ru"] { display: flex; }
   .mega-col { padding: 14px 0 14px 18px; border-left: 1px solid var(--line); margin: 6px 0; }
   .mega-h { margin-bottom: 14px; font-size: 11px; }
   .mega ul { gap: 10px; }
-  .mega ul a { font-size: 21px; }
+  .mega ul a { font-size: 21px; white-space: normal; }
   .mega-all { margin-top: 18px; }
 }
 
