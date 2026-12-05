@@ -189,9 +189,10 @@
     add(card, "price-name", item.name);
     add(card, "price-desc", item.desc);
     var foot = add(card, "price-foot");
-    add(foot, "price-val", locale.currency(item.price));
-    if (item.min) add(foot, "price-min", item.min + " " + locale.minLabel);
-    if (st.orderCta) add(foot, "price-order", st.orderCta);
+    add(foot, "price-min", item.min ? item.min + " " + locale.minLabel : "");
+    var buy = add(foot, "price-buy");
+    add(buy, "price-val", locale.currency(item.price));
+    if (st.orderCta) add(buy, "price-order", st.orderCta);
     return card;
   }
 

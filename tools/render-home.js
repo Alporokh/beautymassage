@@ -217,9 +217,11 @@ function priceRows(items, data) {
             <span class="price-name">${esc(it.name)}</span>
             <span class="price-desc">${esc(it.desc)}</span>
             <span class="price-foot">
-              <span class="price-val">${esc(data.currency(it.price))}</span>${it.min ? `
-              <span class="price-min">${it.min} ${esc(data.minLabel)}</span>` : ''}
-              <span class="price-order">${esc(s.orderCta)}</span>
+              <span class="price-min">${it.min ? `${it.min} ${esc(data.minLabel)}` : ''}</span>
+              <span class="price-buy">
+                <span class="price-val">${esc(data.currency(it.price))}</span>
+                <span class="price-order">${esc(s.orderCta)}</span>
+              </span>
             </span>
           </a>`).join('\n');
 }
