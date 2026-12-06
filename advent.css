@@ -222,3 +222,7 @@
 .adv-more { margin: 4px 0 0; text-align: center; }
 .adv-more a { color: var(--gold-2); text-decoration: underline; text-underline-offset: 3px; }
 .adv-more a:hover { color: var(--sand); }
+
+/* gift and set-price offers */
+.adv-medal.is-long b { font-size: 20px; }
+.adv-gift { margin: -4px 0 12px; font-weight: 500; color: var(--cran); }

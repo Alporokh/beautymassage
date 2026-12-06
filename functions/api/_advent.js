@@ -13,18 +13,23 @@ export const CODE_DAYS = 14;
 // The calm winter look stays on the homepage until spring.
 export const WINTER_UNTIL = { month: 3, day: 20 };
 
-// [day, cs, en, ru, price CZK (0 = any treatment), discount %, service slug]
+// [day, cs, en, ru, price CZK (0 = any treatment), discount %, service slug, extra]
+// extra (optional): { gift: { cs, en, ru } } a free extra instead of a discount,
+//                   { fixed: 950 } a set price for the whole package.
 export const OFFERS = [
   [1, "Bukální masáž", "Buccal Massage", "Буккальный массаж", 800, 5, "bukalni-masaz"],
   [2, "Masáž Gua Sha", "Gua Sha Massage", "Массаж гуаша", 800, 3, "gua-sha-masaz-obliceje"],
   [3, "Medová masáž", "Honey Massage", "Медовый массаж", 1500, 7, "medova-masaz"],
   [4, "Lymfatická masáž obličeje", "Facial Lymphatic Massage", "Лимфодренажный массаж лица", 1000, 5, "lymfaticka-masaz-obliceje"],
   [5, "Masáž zad", "Back Massage", "Массаж спины", 700, 3, "masaz-zad"],
-  [6, "Liftingová masáž", "Lifting Massage", "Лифтинг-массаж", 1000, 10, "liftingova-masaz-obliceje"],
-  [7, "Aroma masáž", "Aroma Massage", "Арома-массаж", 1300, 5, "aroma-masaz"],
-  [8, "Reflexní masáž chodidel", "Reflexology Foot Massage", "Рефлекторный массаж стоп", 600, 7, "reflexni-masaz-chodidel"],
-  [9, "Myofasciální masáž obličeje", "Myofascial Facial Massage", "Миофасциальный массаж лица", 1300, 5, "myofascialni-masaz-obliceje"],
-  [10, "Anticelulitidová masáž", "Anti-Cellulite Massage", "Антицеллюлитный массаж", 1500, 7, "anticelulitidova-masaz"],
+  [6, "Autorská masáž od Liudmyly", "Signature Massage by Liudmyla", "Авторский массаж от Людмилы", 1600, 0, "autorska-masaz-obliceje",
+    { gift: { cs: "alginátová maska jako dárek", en: "an alginate mask as a gift", ru: "альгинатная маска в подарок" } }],
+  [7, "Bukální masáž", "Buccal Massage", "Буккальный массаж", 800, 0, "bukalni-masaz",
+    { gift: { cs: "masáž Gua Sha jako dárek", en: "a Gua Sha massage as a gift", ru: "массаж гуаша в подарок" } }],
+  [8, "Vakuová masáž obličeje + alginátová maska", "Vacuum (Cupping) Facial Massage + alginate mask", "Вакуумный массаж лица + альгинатная маска", 1050, 0, "vakuova-masaz-obliceje",
+    { fixed: 950 }],
+  [9, "Libovolná masáž", "Any massage", "Любой массаж", 0, 10, ""],
+  [10, "Autorská masáž od Liudmyly", "Signature Massage by Liudmyla", "Авторский массаж от Людмилы", 1600, 15, "autorska-masaz-obliceje"],
   [11, "Masáž hlavy", "Head Massage", "Массаж головы", 600, 3, "masaz-hlavy"],
   [12, "Vakuová masáž obličeje", "Vacuum (Cupping) Facial Massage", "Вакуумный массаж лица", 800, 7, "vakuova-masaz-obliceje"],
   [13, "Klasická masáž", "Classic Massage", "Классический массаж", 1300, 10, "klasicka-masaz"],
@@ -39,7 +44,8 @@ export const OFFERS = [
   [22, "Autorská masáž od Liudmyly + masáž hlavy", "Signature Massage by Liudmyla + head massage", "Авторский массаж от Людмилы + массаж головы", 2200, 10, "autorska-masaz-obliceje"],
   [23, "Medová masáž + masáž zad", "Honey Massage + back massage", "Медовый массаж + массаж спины", 2200, 10, "medova-masaz"],
   [24, "Libovolná procedura v lednu", "Any treatment in January", "Любая процедура в январе", 0, 15, ""],
-].map(([day, cs, en, ru, price, pct, slug]) => ({ day, cs, en, ru, price, pct, slug }));
+].map(([day, cs, en, ru, price, pct, slug, extra]) =>
+  ({ day, cs, en, ru, price, pct, slug, gift: (extra && extra.gift) || null, fixed: (extra && extra.fixed) || 0 }));
 
 export const LANGS = ["cs", "en", "ru"];
 
@@ -68,7 +74,25 @@ export function phaseOf({ y, m, d }) {
   return "off";
 }
 
-export const discounted = o => Math.round(o.price * (100 - o.pct) / 100 / 10) * 10;
+// The price the client pays: the set price, the full price with a gift, or the discount rounded to 10.
+export const discounted = o => o.fixed ? o.fixed : o.gift ? o.price
+  : Math.round(o.price * (100 - o.pct) / 100 / 10) * 10;
+
+// How the deal reads in each language: a short badge for the door and the
+// medal, and a phrase for the bar, the popup and the confirmations.
+const MONEY = { cs: " Kč", en: " CZK", ru: " крон" };
+const money = (n, lang) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ") + (MONEY[lang] || MONEY.cs);
+const DEAL = {
+  cs: { pct: "sleva {pct} %", fixed: "za {price}" },
+  en: { pct: "{pct} % off", fixed: "for {price}" },
+  ru: { pct: "скидка {pct} %", fixed: "за {price}" },
+};
+export function dealOf(o, lang) {
+  const t = DEAL[lang] || DEAL.cs;
+  if (o.gift) return { kind: "gift", badge: "🎁", deal: o.gift[lang] || o.gift.cs };
+  if (o.fixed) return { kind: "fixed", badge: money(o.fixed, lang), deal: t.fixed.replace("{price}", money(o.fixed, lang)) };
+  return { kind: "pct", badge: "−" + o.pct + " %", deal: t.pct.replace("{pct}", o.pct) };
+}
 
 // "1 000 Kč", with ordinary spaces (Telegram, e-mail, sheet).
 export const czk = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " Kč";
@@ -105,7 +129,7 @@ export function normPhone(p) {
 export async function loadOffers(env, ctx) {
   const url = env.ADVENT_SCRIPT_URL, key = env.ADVENT_SECRET;
   if (!url || !key) return OFFERS;
-  const cacheKey = new Request("https://advent.internal/offers-v1");
+  const cacheKey = new Request("https://advent.internal/offers-v2");
   const cache = caches.default;
   const hit = await cache.match(cacheKey);
   if (hit) return hit.json();
@@ -116,7 +140,9 @@ export async function loadOffers(env, ctx) {
       day: +r.den, cs: String(r.procedura_cs || ""), en: String(r.procedura_en || r.procedura_cs || ""),
       ru: String(r.procedura_ru || r.procedura_cs || ""), price: +r.cena_kc || 0, pct: +r.sleva_pct || 0,
       slug: String(r.url_sluzby || "").replace(/^.*\/masaze\//, "").replace(/\/$/, ""),
-    })).filter(o => o.day >= 1 && o.day <= 24 && o.cs && o.pct > 0) : [];
+      gift: r.darek_cs ? { cs: String(r.darek_cs), en: String(r.darek_en || r.darek_cs), ru: String(r.darek_ru || r.darek_cs) } : null,
+      fixed: +r.cena_akce || 0,
+    })).filter(o => o.day >= 1 && o.day <= 24 && o.cs && (o.pct > 0 || o.gift || o.fixed)) : [];
     if (rows.length !== 24) return OFFERS;
     rows.sort((a, b) => a.day - b.day);
     const put = cache.put(cacheKey, new Response(JSON.stringify(rows), {

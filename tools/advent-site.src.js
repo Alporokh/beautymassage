@@ -49,7 +49,7 @@
   today(function (d) {
     if (d.phase !== "live" || !d.today) return;
     var o = d.today;
-    var fill = function (s) { return s.replace("{name}", o.name).replace("{pct}", o.pct); };
+    var fill = function (s) { return s.replace("{name}", o.name).replace("{deal}", o.deal || ""); };
 
     // menu item, after "Home"
     var nav = document.getElementById("main-nav");

@@ -13,7 +13,7 @@
    ============================================================ */
 (function () {
   "use strict";
-  var T = {"cs":{"menu":"Adventní kalendář","barToday":"🎄 Dnešní okénko: {name} −{pct} %","heroToday":"Dnes: {name} −{pct} %","serviceLine":"Dnes v adventním kalendáři −{pct} %","serviceLink":"Otevřít okénko"},"en":{"menu":"Advent calendar","barToday":"🎄 Today’s door: {name}, {pct} % off","heroToday":"Today: {name}, {pct} % off","serviceLine":"In today's advent calendar: {pct} % off","serviceLink":"Open the door"},"ru":{"menu":"Адвент-календарь","barToday":"🎄 Сегодняшнее окошко: {name}, скидка {pct} %","heroToday":"Сегодня: {name}, скидка {pct} %","serviceLine":"Сегодня в адвент-календаре скидка {pct} %","serviceLink":"Открыть окошко"}};
+  var T = {"cs":{"menu":"Adventní kalendář","barToday":"🎄 Dnešní okénko: {name}, {deal}","heroToday":"Dnes: {name}, {deal}","serviceLine":"Dnes v adventním kalendáři: {deal}","serviceLink":"Otevřít okénko"},"en":{"menu":"Advent calendar","barToday":"🎄 Today’s door: {name}, {deal}","heroToday":"Today: {name}, {deal}","serviceLine":"In today's advent calendar: {deal}","serviceLink":"Open the door"},"ru":{"menu":"Адвент-календарь","barToday":"🎄 Сегодняшнее окошко: {name}, {deal}","heroToday":"Сегодня: {name}, {deal}","serviceLine":"Сегодня в адвент-календаре: {deal}","serviceLink":"Открыть окошко"}};
   if (!T || !window.fetch) return;
 
   var root = document.documentElement;
@@ -50,7 +50,7 @@
   today(function (d) {
     if (d.phase !== "live" || !d.today) return;
     var o = d.today;
-    var fill = function (s) { return s.replace("{name}", o.name).replace("{pct}", o.pct); };
+    var fill = function (s) { return s.replace("{name}", o.name).replace("{deal}", o.deal || ""); };
 
     // menu item, after "Home"
     var nav = document.getElementById("main-nav");

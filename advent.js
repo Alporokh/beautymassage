@@ -75,12 +75,12 @@
         btn.classList.add("is-today");
         btn.removeAttribute("aria-disabled");
         btn.setAttribute("aria-label", fill(S.doorToday, { d: d }));
-        inner.innerHTML = '<span class="adv-pc">−' + data.today.pct + ' %</span><span class="adv-pn">' + esc(data.today.name) + "</span>";
+        inner.innerHTML = '<span class="adv-pc">' + esc(data.today.badge) + '</span><span class="adv-pn">' + esc(data.today.name) + "</span>";
       } else if (past[d]) {
         btn.classList.add("is-past");
         btn.setAttribute("aria-disabled", "true");
-        btn.setAttribute("aria-label", fill(S.doorPast, { d: d }) + ", " + past[d].name + ", −" + past[d].pct + " %");
-        inner.innerHTML = '<span class="adv-pc">−' + past[d].pct + ' %</span><span class="adv-pn">' + esc(past[d].name) +
+        btn.setAttribute("aria-label", fill(S.doorPast, { d: d }) + ", " + past[d].name + ", " + past[d].deal);
+        inner.innerHTML = '<span class="adv-pc">' + esc(past[d].badge) + '</span><span class="adv-pn">' + esc(past[d].name) +
           '</span><span class="adv-ended">' + esc(S.ended) + "</span>";
       } else {
         btn.classList.add("is-future");
@@ -136,12 +136,14 @@
   function showForm() {
     var o = today;
     var code = makeCode(o.day);
-    var price = o.price
-      ? '<p class="adv-price"><s>' + czk(o.price) + "</s>" + czk(o.newPrice) + "</p>"
-      : '<p class="adv-price">' + esc(fill(S.anyTreatment, { pct: o.pct })) + "</p>";
+    var price = !o.price
+      ? '<p class="adv-price">' + esc(fill(S.anyTreatment, { pct: o.pct })) + "</p>"
+      : o.kind === "gift"
+        ? '<p class="adv-price">' + czk(o.price) + '</p><p class="adv-gift">🎁 ' + esc(o.deal) + "</p>"
+        : '<p class="adv-price"><s>' + czk(o.price) + "</s>" + czk(o.newPrice) + "</p>";
     pop.innerHTML =
       '<button type="button" class="adv-x" aria-label="' + esc(S.close) + '">×</button>' +
-      '<div class="adv-medal" aria-hidden="true"><b>−' + o.pct + ' %</b><small>' + o.day + '. 12.</small></div>' +
+      '<div class="adv-medal' + (o.badge.length > 5 ? " is-long" : "") + '" aria-hidden="true"><b>' + esc(o.badge) + "</b><small>" + o.day + '. 12.</small></div>' +
       '<h2 id="advPopT">' + esc(o.name) + "</h2>" +
       '<p class="adv-note">' + esc(fill(S.popToday, { d: o.day })) + " " + esc(S.popNote) + "</p>" +
       price +
@@ -253,7 +255,7 @@
         '<h2 id="advPopT">' + esc(S.doneH) + "</h2>" +
         (d.existing ? '<p class="adv-note">' + esc(S.doneExisting) + "</p>" : "") +
         '<div class="adv-tag"><small>' + esc(S.codeLbl) + '</small><span class="adv-code">' + esc(d.code) + "</span></div>" +
-        "<p>" + esc(fill(S.doneText, { name: today.name, pct: today.pct, until: d.expires })) + "</p>" +
+        "<p>" + esc(fill(S.doneText, { name: today.name, deal: today.deal, until: d.expires })) + "</p>" +
         '<p class="adv-note">' + esc(S.doneCall) + "</p>" +
       "</div>";
     pop.focus();

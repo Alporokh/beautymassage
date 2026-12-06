@@ -18,8 +18,7 @@
 //   ADVENT_TODAY        optional, YYYY-MM-DD, only to test other days on a preview
 import {
   CAMPAIGN, CODE_DAYS, LANGS, loadOffers, pragueDate, phaseOf, discounted, czk,
-  plusDays, makeCode, codeFits, normPhone, json, esc,
-} from "./_advent.js";
+  plusDays, makeCode, codeFits, normPhone, json, esc, dealOf } from "./_advent.js";
 
 export async function onRequestGet({ request, env, waitUntil }) {
   const url = new URL(request.url);
@@ -30,7 +29,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
 
   if (phase === "live") {
     const offers = await loadOffers(env, { waitUntil });
-    const pick = o => ({ day: o.day, name: o[lang], pct: o.pct, slug: o.slug });
+    const pick = o => ({ day: o.day, name: o[lang], pct: o.pct, slug: o.slug, ...dealOf(o, lang) });
     out.past = offers.filter(o => o.day < date.d).map(pick);
     const t = offers.find(o => o.day === date.d);
     if (t) out.today = { ...pick(t), price: t.price, newPrice: t.price ? discounted(t) : 0 };
@@ -79,6 +78,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
           body: JSON.stringify({
             key: env.ADVENT_SECRET, action: "claim", code, day: date.d,
             procedura: offer.cs, procedura_lang: offer[lang], pct: offer.pct,
+            akce: dealOf(offer, "cs").deal, akce_lang: dealOf(offer, lang).deal,
             cena: offer.price, cena_po_sleve: price,
             jmeno: name, telefon: phone, telefon_norm: normPhone(phone), email, jazyk: lang,
             vydano: plusDays(date, 0).iso, plati_do: expires.iso, plati_do_text: expires.text,
@@ -94,8 +94,10 @@ export async function onRequestPost({ request, env, waitUntil }) {
 
     // A repeat request from the same phone gets the same code and no new message.
     if (!existing) {
-      const deal = offer.price
-        ? `${offer.cs} −${offer.pct} %, ${czk(price)} místo ${czk(offer.price)}`
+      const d = dealOf(offer, "cs");
+      const deal = d.kind === "gift" ? `${offer.cs} (${czk(offer.price)}) + ${d.deal}`
+        : d.kind === "fixed" ? `${offer.cs} ${d.deal} místo ${czk(offer.price)}`
+        : offer.price ? `${offer.cs} −${offer.pct} %, ${czk(price)} místo ${czk(offer.price)}`
         : `${offer.cs}, −${offer.pct} %`;
       const text =
         `🎄 <b>Adventní kalendář, den ${date.d}</b>\n` +
