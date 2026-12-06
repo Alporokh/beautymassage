@@ -8,7 +8,7 @@ module.exports = {
   cs: {
     slug: 'adventni-kalendar',
     title: 'Adventní kalendář krásy 2026 | Massage 4 Beauty Praha 4',
-    desc: 'Každý den do 24. prosince jedno okénko a jedna masáž se slevou 3 až 15 %. Otevřete dnešní okénko a získejte osobní kód. Massage 4 Beauty, Praha 4 - Nusle.',
+    desc: 'Každý den do 24. prosince jedno okénko a jedna masáž se slevou 10 až 20 % nebo s dárkem. Otevřete dnešní okénko a získejte osobní kód. Massage 4 Beauty, Praha 4 - Nusle.',
     crumb: 'Adventní kalendář',
     menu: 'Adventní kalendář',
     kicker: 'Vánoce v Massage 4 Beauty',
@@ -36,7 +36,7 @@ module.exports = {
       'Jeden kód na jedno telefonní číslo a den.',
       'Nabídka platí jen v den svého okénka, do půlnoci.',
       'Slevu nelze kombinovat s dárkovými poukazy ani jinými slevami.',
-      'Slevy 3 až 15 %, nejvyšší o nedělích a na Štědrý den.'
+      'Slevy 10 až 20 %, v některé dny dárek k proceduře.'
     ],
     popToday: 'Dnešní okénko, {d}. 12.',
     popNote: 'Nabídka platí jen dnes do půlnoci. Kód pak platí 14 dní na rezervaci.',
@@ -55,7 +55,7 @@ module.exports = {
     errSend: 'Něco se nepovedlo. Zkuste to znovu, nebo nám zavolejte na +420 721 761 411.',
     doneH: 'Kód je váš',
     doneText: '{name}, {deal}. Rezervujte do {until}.',
-    doneCall: 'Liudmyla vám zavolá a domluví termín. Kód jsme poslali i na váš e-mail.',
+    doneCall: 'Děkujeme za váš zájem. V nejbližší době se vám ozveme a domluvíme si společný termín. Kód jsme vám zaslali také na e-mail.',
     doneExisting: 'Pro toto číslo už dnes kód máte, tady je znovu.',
     close: 'Zavřít',
     afterH: 'Uvidíme se příští advent',
@@ -80,7 +80,7 @@ module.exports = {
   en: {
     slug: 'adventni-kalendar',
     title: 'Beauty Advent Calendar 2026 | Massage 4 Beauty Prague 4',
-    desc: 'One door a day until 24 December, each with a massage at 3 to 15 % off. Open today\'s door and get your personal code. Massage 4 Beauty, Prague 4 - Nusle.',
+    desc: 'One door a day until 24 December, each with a massage at 10 to 20 % off or with a gift. Open today\'s door and get your personal code. Massage 4 Beauty, Prague 4 - Nusle.',
     crumb: 'Advent calendar',
     menu: 'Advent calendar',
     kicker: 'Christmas at Massage 4 Beauty',
@@ -108,7 +108,7 @@ module.exports = {
       'One code per phone number per day.',
       'Each offer is valid only on its own day, until midnight.',
       'The discount cannot be combined with gift vouchers or other discounts.',
-      'Discounts of 3 to 15 %, the biggest on Sundays and on Christmas Eve.'
+      'Discounts of 10 to 20 %, and on some days a gift with your treatment.'
     ],
     popToday: 'Today\'s door, {d} December.',
     popNote: 'This offer is valid only today until midnight. The code is then valid for 14 days for booking.',
@@ -127,7 +127,7 @@ module.exports = {
     errSend: 'Something went wrong. Please try again, or call us on +420 721 761 411.',
     doneH: 'The code is yours',
     doneText: '{name}, {deal}. Book by {until}.',
-    doneCall: 'Liudmyla will call you to agree a date. We have also sent the code to your e-mail.',
+    doneCall: 'Thank you for your interest. We will be in touch shortly to agree a time that suits you. We have also sent the code to your e-mail.',
     doneExisting: 'This number already has a code for today, here it is again.',
     close: 'Close',
     afterH: 'See you next Advent',
@@ -151,7 +151,7 @@ module.exports = {
   ru: {
     slug: 'adventni-kalendar',
     title: 'Адвент-календарь красоты 2026 | Massage 4 Beauty Прага 4',
-    desc: 'Каждый день до 24 декабря одно окошко и один массаж со скидкой от 3 до 15 %. Откройте сегодняшнее окошко и получите личный код. Massage 4 Beauty, Прага 4 - Нусле.',
+    desc: 'Каждый день до 24 декабря одно окошко и один массаж со скидкой от 10 до 20 % или с подарком. Откройте сегодняшнее окошко и получите личный код. Massage 4 Beauty, Прага 4 - Нусле.',
     crumb: 'Адвент-календарь',
     menu: 'Адвент-календарь',
     kicker: 'Рождество в Massage 4 Beauty',
@@ -179,7 +179,7 @@ module.exports = {
       'Один код на один номер телефона в день.',
       'Предложение действует только в свой день, до полуночи.',
       'Скидка не суммируется с подарочными сертификатами и другими скидками.',
-      'Скидки от 3 до 15 %, самые большие по воскресеньям и в Сочельник.'
+      'Скидки от 10 до 20 %, а в некоторые дни подарок к процедуре.'
     ],
     popToday: 'Сегодняшнее окошко, {d} декабря.',
     popNote: 'Предложение действует только сегодня до полуночи. Код затем действует 14 дней для записи.',
@@ -198,7 +198,7 @@ module.exports = {
     errSend: 'Что-то пошло не так. Попробуйте ещё раз или позвоните: +420 721 761 411.',
     doneH: 'Код ваш',
     doneText: '{name}, {deal}. Запишитесь до {until}.',
-    doneCall: 'Людмила позвонит вам и согласует время. Код мы также отправили на ваш e-mail.',
+    doneCall: 'Спасибо за интерес. Мы свяжемся с вами в ближайшее время и договоримся об удобном времени. Код мы также отправили вам на e-mail.',
     doneExisting: 'На этот номер код на сегодня уже есть, вот он.',
     close: 'Закрыть',
     afterH: 'До встречи в следующем адвенте',

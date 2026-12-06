@@ -37,7 +37,7 @@ Open the **Nabídky** tab. Each of the 24 rows is one day.
 
 - **procedura_cs / _en / _ru**: the treatment name shown on the website in each language
 - **cena_kc**: the full price; the site works out the discounted price and rounds it to 10 Kč
-- **sleva_pct**: the discount, chosen from the list (0, 3, 5, 7, 10 or 15 %)
+- **sleva_pct**: the discount, chosen from the list (0, 10, 15 or 20 %)
 - **url_sluzby**: the treatment page the offer links to
 - **darek_cs / _en / _ru**: a gift instead of a discount, such as "alginátová maska jako dárek". When filled in, the door shows 🎁 and the client pays the full price
 - **cena_akce**: a set offer price in Kč, such as 950. When filled in, it replaces the discount

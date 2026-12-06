@@ -23,30 +23,30 @@ var ABC = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 var SITE = 'https://beautymassage.cz';
 
 var SEED = [
-  [1, 'Bukální masáž', 'Buccal Massage', 'Буккальный массаж', 800, 5, 'bukalni-masaz'],
-  [2, 'Masáž Gua Sha', 'Gua Sha Massage', 'Массаж гуаша', 800, 3, 'gua-sha-masaz-obliceje'],
-  [3, 'Medová masáž', 'Honey Massage', 'Медовый массаж', 1500, 7, 'medova-masaz'],
-  [4, 'Lymfatická masáž obličeje', 'Facial Lymphatic Massage', 'Лимфодренажный массаж лица', 1000, 5, 'lymfaticka-masaz-obliceje'],
-  [5, 'Masáž zad', 'Back Massage', 'Массаж спины', 700, 3, 'masaz-zad'],
+  [1, 'Bukální masáž', 'Buccal Massage', 'Буккальный массаж', 800, 10, 'bukalni-masaz'],
+  [2, 'Masáž Gua Sha', 'Gua Sha Massage', 'Массаж гуаша', 800, 10, 'gua-sha-masaz-obliceje'],
+  [3, 'Medová masáž', 'Honey Massage', 'Медовый массаж', 1500, 15, 'medova-masaz'],
+  [4, 'Lymfatická masáž obličeje', 'Facial Lymphatic Massage', 'Лимфодренажный массаж лица', 1000, 10, 'lymfaticka-masaz-obliceje'],
+  [5, 'Masáž zad', 'Back Massage', 'Массаж спины', 700, 10, 'masaz-zad'],
   [6, 'Autorská masáž od Liudmyly', 'Signature Massage by Liudmyla', 'Авторский массаж от Людмилы', 1600, 0, 'autorska-masaz-obliceje', 'alginátová maska jako dárek', 'an alginate mask as a gift', 'альгинатная маска в подарок'],
   [7, 'Bukální masáž', 'Buccal Massage', 'Буккальный массаж', 800, 0, 'bukalni-masaz', 'masáž Gua Sha jako dárek', 'a Gua Sha massage as a gift', 'массаж гуаша в подарок'],
   [8, 'Vakuová masáž obličeje + alginátová maska', 'Vacuum (Cupping) Facial Massage + alginate mask', 'Вакуумный массаж лица + альгинатная маска', 1050, 0, 'vakuova-masaz-obliceje', '', '', '', 950],
   [9, 'Libovolná masáž', 'Any massage', 'Любой массаж', 0, 10, ''],
   [10, 'Autorská masáž od Liudmyly', 'Signature Massage by Liudmyla', 'Авторский массаж от Людмилы', 1600, 15, 'autorska-masaz-obliceje'],
-  [11, 'Masáž hlavy', 'Head Massage', 'Массаж головы', 600, 3, 'masaz-hlavy'],
-  [12, 'Vakuová masáž obličeje', 'Vacuum (Cupping) Facial Massage', 'Вакуумный массаж лица', 800, 7, 'vakuova-masaz-obliceje'],
+  [11, 'Masáž hlavy', 'Head Massage', 'Массаж головы', 600, 10, 'masaz-hlavy'],
+  [12, 'Vakuová masáž obličeje', 'Vacuum (Cupping) Facial Massage', 'Вакуумный массаж лица', 800, 15, 'vakuova-masaz-obliceje'],
   [13, 'Klasická masáž', 'Classic Massage', 'Классический массаж', 1300, 10, 'klasicka-masaz'],
-  [14, 'Masáž krku, dekoltu a rukou', 'Neck, Décolleté & Hands Massage', 'Массаж шеи, декольте и рук', 1200, 5, 'masaz-krku-dekoltu-a-rukou'],
-  [15, 'Lymfodrenážní masáž', 'Lymphatic Drainage Massage', 'Лимфодренажный массаж', 1500, 7, 'lymfaticka-masaz'],
-  [16, 'Masáž bambusovými metličkami', 'Massage with Bamboo Whisks', 'Массаж бамбуковыми вениками', 1600, 5, 'masaz-bambusovymi-metlickami'],
-  [17, 'Vakuová masáž těla', 'Vacuum (Cupping) Body Massage', 'Вакуумный массаж тела', 1200, 7, 'vakuova-masaz-tela'],
+  [14, 'Masáž krku, dekoltu a rukou', 'Neck, Décolleté & Hands Massage', 'Массаж шеи, декольте и рук', 1200, 10, 'masaz-krku-dekoltu-a-rukou'],
+  [15, 'Lymfodrenážní masáž', 'Lymphatic Drainage Massage', 'Лимфодренажный массаж', 1500, 15, 'lymfaticka-masaz'],
+  [16, 'Masáž bambusovými metličkami', 'Massage with Bamboo Whisks', 'Массаж бамбуковыми вениками', 1600, 10, 'masaz-bambusovymi-metlickami'],
+  [17, 'Vakuová masáž těla', 'Vacuum (Cupping) Body Massage', 'Вакуумный массаж тела', 1200, 15, 'vakuova-masaz-tela'],
   [18, 'Sportovní masáž', 'Sports Massage', 'Спортивный массаж', 1600, 10, 'sportovni-masaz'],
   [19, 'Autorská masáž od Liudmyly', 'Signature Massage by Liudmyla', 'Авторский массаж от Людмилы', 1600, 10, 'autorska-masaz-obliceje'],
   [20, 'Dárkový poukaz', 'Gift voucher', 'Подарочный сертификат', 2000, 10, 'darkovy-poukaz'],
-  [21, 'Lymfatická masáž obličeje + alginátová maska', 'Facial Lymphatic Massage + alginate mask', 'Лимфодренажный массаж лица + альгинатная маска', 1250, 7, 'lymfaticka-masaz-obliceje'],
+  [21, 'Lymfatická masáž obličeje + alginátová maska', 'Facial Lymphatic Massage + alginate mask', 'Лимфодренажный массаж лица + альгинатная маска', 1250, 15, 'lymfaticka-masaz-obliceje'],
   [22, 'Autorská masáž od Liudmyly + masáž hlavy', 'Signature Massage by Liudmyla + head massage', 'Авторский массаж от Людмилы + массаж головы', 2200, 10, 'autorska-masaz-obliceje'],
   [23, 'Medová masáž + masáž zad', 'Honey Massage + back massage', 'Медовый массаж + массаж спины', 2200, 10, 'medova-masaz'],
-  [24, 'Libovolná procedura v lednu', 'Any treatment in January', 'Любая процедура в январе', 0, 15, '']
+  [24, 'Libovolná procedura v lednu', 'Any treatment in January', 'Любая процедура в январе', 0, 20, '']
 ];
 
 /* ---------------- web app ---------------- */
@@ -125,7 +125,7 @@ var MAIL = {
     subject: 'Váš adventní kód {code}',
     body: 'Dobrý den, {name},\n\nděkujeme, že jste si otevřeli dnešní okénko adventního kalendáře.\n\n' +
       'Váš kód: {code}\nNabídka: {offer}, {deal}\nRezervujte do: {until}\n\n' +
-      'Liudmyla se vám ozve a domluví s vámi termín. Můžete také zavolat na +420 721 761 411.\n\n' +
+      'Děkujeme za váš zájem. V nejbližší době se vám ozveme a domluvíme si společný termín. Můžete nám také zavolat na +420 721 761 411.\n\n' +
       'Kód nelze kombinovat s dárkovými poukazy ani jinými slevami.\n\n' +
       'Massage 4 Beauty\nDěkanská vinice I 819/16, Praha 4 - Nusle\n' + SITE
   },
@@ -133,7 +133,7 @@ var MAIL = {
     subject: 'Your advent code {code}',
     body: 'Hello {name},\n\nthank you for opening today\'s door of our advent calendar.\n\n' +
       'Your code: {code}\nOffer: {offer}, {deal}\nBook by: {until}\n\n' +
-      'Liudmyla will get in touch to agree a date. You can also call +420 721 761 411.\n\n' +
+      'Thank you for your interest. We will be in touch shortly to agree a time that suits you. You can also call us on +420 721 761 411.\n\n' +
       'The code cannot be combined with gift vouchers or other discounts.\n\n' +
       'Massage 4 Beauty\nDěkanská vinice I 819/16, Prague 4 - Nusle\n' + SITE + '/en/'
   },
@@ -141,7 +141,7 @@ var MAIL = {
     subject: 'Ваш адвент-код {code}',
     body: 'Здравствуйте, {name}!\n\nСпасибо, что открыли сегодняшнее окошко адвент-календаря.\n\n' +
       'Ваш код: {code}\nПредложение: {offer}, {deal}\nЗапишитесь до: {until}\n\n' +
-      'Людмила свяжется с вами, чтобы согласовать время. Можно также позвонить: +420 721 761 411.\n\n' +
+      'Спасибо за интерес. Мы свяжемся с вами в ближайшее время и договоримся об удобном времени. Можно также позвонить нам: +420 721 761 411.\n\n' +
       'Код не суммируется с подарочными сертификатами и другими скидками.\n\n' +
       'Massage 4 Beauty\nDěkanská vinice I 819/16, Прага 4 - Нусле\n' + SITE + '/ru/'
   }
@@ -193,7 +193,7 @@ function setup() {
   }
   styleHeader_(off, OFFER_HEAD.length);
   off.getRange('F2:F25').setDataValidation(SpreadsheetApp.newDataValidation()
-    .requireValueInList(['0', '3', '5', '7', '10', '15'], true).setAllowInvalid(false).build());
+    .requireValueInList(['0', '10', '15', '20'], true).setAllowInvalid(false).build());
 
   // Kódy
   var codes = sheet_(TABS.codes, true);
