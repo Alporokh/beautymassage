@@ -35,7 +35,7 @@ export const OFFERS = [
   [13, "Klasická masáž", "Classic Massage", "Классический массаж", 1300, 10, "klasicka-masaz"],
   [14, "Masáž krku, dekoltu a rukou", "Neck, Décolleté & Hands Massage", "Массаж шеи, декольте и рук", 1200, 10, "masaz-krku-dekoltu-a-rukou"],
   [15, "Lymfodrenážní masáž", "Lymphatic Drainage Massage", "Лимфодренажный массаж", 1500, 15, "lymfaticka-masaz"],
-  [16, "Masáž bambusovými metličkami", "Massage with Bamboo Whisks", "Массаж бамбуковыми вениками", 1600, 10, "masaz-bambusovymi-metlickami"],
+  [16, "Masáž bambusovými metličkami", "Massage with Bamboo Whisks", "Массаж бамбуковыми вениками", 1200, 10, "masaz-bambusovymi-metlickami"],
   [17, "Vakuová masáž těla", "Vacuum (Cupping) Body Massage", "Вакуумный массаж тела", 1200, 15, "vakuova-masaz-tela"],
   [18, "Sportovní masáž", "Sports Massage", "Спортивный массаж", 1600, 10, "sportovni-masaz"],
   [19, "Autorská masáž od Liudmyly", "Signature Massage by Liudmyla", "Авторский массаж от Людмилы", 1600, 10, "autorska-masaz-obliceje"],

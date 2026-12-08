@@ -1,7 +1,7 @@
 /* Masáž bambusovými metličkami. Keywords: masáž bambusovými metličkami praha,
    bambusová masáž, masáž bambusovými košťátky, prohřívací masáž těla
 
-   Cena 1 600 Kč / 60 min podle ceníku v content.js. */
+   Cena 1 200 Kč / 60 min podle ceníku v content.js. */
 module.exports = {
   slug: 'masaz-bambusovymi-metlickami',
   hero: '21-masaz-bambusovymi-metlickami-photo.webp',
@@ -9,28 +9,28 @@ module.exports = {
   heroH: 768,
   kind: 'service',
   group: 'body',
-  price: 1600,
+  price: 1200,
   minutes: 60,
   related: ['aroma-masaz', 'klasicka-masaz', 'medova-masaz', 'lymfaticka-masaz'],
 
   meta: {
     cs: {
-      title: 'Masáž bambusovými metličkami Praha - 1 600 Kč | Massage 4 Beauty',
-      desc: 'Masáž bambusovými metličkami v Praze 4. Tělo se jemně prohřeje, zlepší se prokrvení, tok lymfy i tonus pokožky. 60 minut za 1 600 Kč, online rezervace.',
+      title: 'Masáž bambusovými metličkami Praha - 1 200 Kč | Massage 4 Beauty',
+      desc: 'Masáž bambusovými metličkami v Praze 4. Tělo se jemně prohřeje, zlepší se prokrvení, tok lymfy i tonus pokožky. 60 minut za 1 200 Kč, online rezervace.',
       ogTitle: 'Masáž bambusovými metličkami Praha | Massage 4 Beauty',
-      ogDesc: 'Prohřívací masáž bambusovými metličkami v Praze 4 - prokrvení a tonus pokožky. 60 minut za 1 600 Kč.'
+      ogDesc: 'Prohřívací masáž bambusovými metličkami v Praze 4 - prokrvení a tonus pokožky. 60 minut za 1 200 Kč.'
     },
     en: {
-      title: 'Massage with Bamboo Whisks Prague - 1 600 CZK | Massage 4 Beauty',
-      desc: 'Massage with bamboo whisks in Prague 4. The body is gently warmed, improving circulation, lymph flow and skin tone. 60 minutes, 1 600 CZK. Book online.',
+      title: 'Massage with Bamboo Whisks Prague - 1 200 CZK | Massage 4 Beauty',
+      desc: 'Massage with bamboo whisks in Prague 4. The body is gently warmed, improving circulation, lymph flow and skin tone. 60 minutes, 1 200 CZK. Book online.',
       ogTitle: 'Massage with Bamboo Whisks Prague | Massage 4 Beauty',
-      ogDesc: 'A warming bamboo whisk massage in Prague 4 - better circulation and skin tone. 60 minutes, 1 600 CZK.'
+      ogDesc: 'A warming bamboo whisk massage in Prague 4 - better circulation and skin tone. 60 minutes, 1 200 CZK.'
     },
     ru: {
-      title: 'Массаж бамбуковыми вениками Прага - 1 600 Kč | Massage 4 Beauty',
-      desc: 'Массаж бамбуковыми вениками в Праге 4. Тело мягко прогревается, улучшаются кровообращение, лимфоток и тонус кожи. 60 минут, 1 600 Kč. Запись онлайн.',
+      title: 'Массаж бамбуковыми вениками Прага - 1 200 Kč | Massage 4 Beauty',
+      desc: 'Массаж бамбуковыми вениками в Праге 4. Тело мягко прогревается, улучшаются кровообращение, лимфоток и тонус кожи. 60 минут, 1 200 Kč. Запись онлайн.',
       ogTitle: 'Массаж бамбуковыми вениками Прага | Massage 4 Beauty',
-      ogDesc: 'Прогревающий массаж бамбуковыми вениками в Праге 4 - кровообращение и тонус кожи. 60 минут, 1 600 Kč.'
+      ogDesc: 'Прогревающий массаж бамбуковыми вениками в Праге 4 - кровообращение и тонус кожи. 60 минут, 1 200 Kč.'
     }
   },
 

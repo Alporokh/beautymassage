@@ -33,6 +33,8 @@ Each page covers one treatment in depth - what it is, how the session runs, its 
   English: https://beautymassage.cz/en/masaze/liftingova-masaz-obliceje/ - Russian: https://beautymassage.cz/ru/masaze/liftingova-masaz-obliceje/
 - [Buccal massage](https://beautymassage.cz/masaze/bukalni-masaz/): A massage worked from inside the mouth - the only technique that reaches the chewing muscles directly. The most effective way to firm the contour and release a jaw clenched for years.
   English: https://beautymassage.cz/en/masaze/bukalni-masaz/ - Russian: https://beautymassage.cz/ru/masaze/bukalni-masaz/
+- [Honey SPA Facial Ritual](https://beautymassage.cz/masaze/medovy-spa-ritual-obliceje/): Manual massage, the warmth of herbal compresses and natural honey in one ritual. The skin becomes smoother, softer and nourished, and the face looks fresh, rested and radiant.
+  English: https://beautymassage.cz/en/masaze/medovy-spa-ritual-obliceje/ - Russian: https://beautymassage.cz/ru/masaze/medovy-spa-ritual-obliceje/
 - [Facial lymphatic massage](https://beautymassage.cz/masaze/lymfaticka-masaz-obliceje/): The gentlest of all facial massages. It carries away retained water, reduces under-eye bags and gives the face its sharp contours back - often within a single treatment.
   English: https://beautymassage.cz/en/masaze/lymfaticka-masaz-obliceje/ - Russian: https://beautymassage.cz/ru/masaze/lymfaticka-masaz-obliceje/
 - [Vacuum facial massage](https://beautymassage.cz/masaze/vakuova-masaz-obliceje/): Gentle suction cups that lift the skin instead of pressing on it. They tone the muscles, improve skin elasticity and bring out the contours of the face.
@@ -51,6 +53,8 @@ Each page covers one treatment in depth - what it is, how the session runs, its 
   English: https://beautymassage.cz/en/masaze/masaz-bambusovymi-metlickami/ - Russian: https://beautymassage.cz/ru/masaze/masaz-bambusovymi-metlickami/
 - [Lymphatic drainage massage](https://beautymassage.cz/masaze/lymfaticka-masaz/): Manual lymphatic drainage that gets the lymph moving, eases swelling and gives your legs their lightness back. Gentle, slow and deeply calming - no pain, no machines.
   English: https://beautymassage.cz/en/masaze/lymfaticka-masaz/ - Russian: https://beautymassage.cz/ru/masaze/lymfaticka-masaz/
+- [Pressotherapy](https://beautymassage.cz/masaze/presoterapie/): A pleasant machine treatment using special compression trousers that create rhythmic air pressure. Gentle, gradual compression supports venous and lymphatic circulation and helps ease the feeling of heavy, tired legs.
+  English: https://beautymassage.cz/en/masaze/presoterapie/ - Russian: https://beautymassage.cz/ru/masaze/presoterapie/
 - [Anti-Cellulite Massage](https://beautymassage.cz/masaze/anticelulitidova-masaz/): Intensive work on problem areas. The massage improves circulation, stimulates fat breakdown and firms the skin.
   English: https://beautymassage.cz/en/masaze/anticelulitidova-masaz/ - Russian: https://beautymassage.cz/ru/masaze/anticelulitidova-masaz/
 - [Honey Massage](https://beautymassage.cz/masaze/medova-masaz/): A massage with natural honey that cleanses the skin and activates metabolism. Afterwards the skin is smoother, softer and refreshed.
@@ -78,14 +82,16 @@ Each page covers one treatment in depth - what it is, how the session runs, its 
 - Vacuum (Cupping) Facial Massage (45 min, 800 CZK)
 - Gua Sha Massage (45 min, 800 CZK)
 - Buccal Massage (30 min, 800 CZK)
+- Honey SPA Facial Ritual "Golden Glow" (60 min, 1300 CZK)
 - Alginate Mask · add to your massage (15 min, 250 CZK)
 - Head Massage (30 min, 600 CZK)
 
 ## Services (Body)
 
 - Sports Massage (60 min, 1600 CZK)
-- Massage with Bamboo Whisks (60 min, 1600 CZK)
+- Massage with Bamboo Whisks (60 min, 1200 CZK)
 - Lymphatic Drainage Massage (60 min, 1500 CZK)
+- Pressotherapy - machine lymphatic drainage of the legs (60 min, 1200 CZK)
 - Anti-Cellulite Massage (45 min, 1500 CZK)
 - Honey Massage (60 min, 1500 CZK)
 - Classic Massage (60 min, 1300 CZK)

@@ -281,9 +281,9 @@ function langSwitch(lang, slug, extraClass) {
    opens the panel (script.js), and without JS it simply goes to the hub. */
 const MENU_GROUPS = [
   { key: 'face', slugs: ['autorska-masaz-obliceje', 'masaz-obliceje', 'myofascialni-masaz-obliceje', 'liftingova-masaz-obliceje',
-                         'bukalni-masaz', 'lymfaticka-masaz-obliceje', 'vakuova-masaz-obliceje',
+                         'bukalni-masaz', 'medovy-spa-ritual-obliceje', 'lymfaticka-masaz-obliceje', 'vakuova-masaz-obliceje',
                          'gua-sha-masaz-obliceje', 'masaz-krku-dekoltu-a-rukou', 'masaz-hlavy', 'alginatova-maska'] },
-  { key: 'body', slugs: ['sportovni-masaz', 'masaz-bambusovymi-metlickami', 'lymfaticka-masaz', 'anticelulitidova-masaz',
+  { key: 'body', slugs: ['sportovni-masaz', 'masaz-bambusovymi-metlickami', 'lymfaticka-masaz', 'presoterapie', 'anticelulitidova-masaz',
                          'medova-masaz', 'klasicka-masaz', 'aroma-masaz', 'vakuova-masaz-tela', 'masaz-zad',
                          'reflexni-masaz-chodidel'] },
   { key: 'other', slugs: ['darkovy-poukaz'] }
