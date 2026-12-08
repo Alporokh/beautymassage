@@ -5,9 +5,9 @@
    přeloženo do en a ru. */
 module.exports = {
   slug: 'presoterapie',
-  hero: '',
-  heroW: 1376,
-  heroH: 768,
+  hero: '31-presoterapie-photo.webp',
+  heroW: 1280,
+  heroH: 853,
   kind: 'service',
   group: 'body',
   price: 1200,

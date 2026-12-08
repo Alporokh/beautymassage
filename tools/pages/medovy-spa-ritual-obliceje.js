@@ -5,7 +5,7 @@
    přeloženo do cs a en. */
 module.exports = {
   slug: 'medovy-spa-ritual-obliceje',
-  hero: '',
+  hero: '30-medovy-spa-ritual-obliceje-photo.webp',
   heroW: 1376,
   heroH: 768,
   kind: 'service',
