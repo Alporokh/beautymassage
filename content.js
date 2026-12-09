@@ -338,7 +338,7 @@ window.CONTENT = {
       { name: "Sportovní masáž", desc: "Regenerace svalů po fyzické zátěži a intenzivním tréninku - uvolňuje napětí, zmírňuje bolestivost, urychluje zotavení.", min: 60, price: 1600 },
       { name: "Masáž bambusovými metličkami", desc: "Tělo je jemně prohřáto a masírováno bambusovými metličkami - zlepšuje oběh, tok lymfy i tonus pleti.", min: 60, price: 1200 },
       { name: "Lymfodrenážní masáž", desc: "Zlepšuje tok lymfy, zmírňuje otoky, podporuje metabolismus a celkovou pohodu.", min: 60, price: 1500 },
-      { name: "Presoterapie - přístrojová lymfodrenáž nohou", desc: "Kompresní kalhoty s jemným rytmickým tlakem vzduchu a ruční masáž nohou. Podporuje oběh lymfy a zmírňuje pocit těžkých a unavených nohou.", min: 60, price: 1200 },
+      { name: "Přístrojová lymfodrenáž nohou", desc: "Kompresní kalhoty s jemným rytmickým tlakem vzduchu a ruční masáž nohou. Podporuje oběh lymfy a zmírňuje pocit těžkých a unavených nohou.", min: 60, price: 1200 },
       { name: "Anticelulitidová masáž", desc: "Intenzivní práce na problémových partiích - zlepšuje prokrvení, stimuluje odbourávání tuku, zpevňuje pokožku.", min: 45, price: 1500 },
       { name: "Medová masáž", desc: "Přírodní med čistí pokožku a aktivuje metabolismus - pleť je hladší, jemnější a svěží.", min: 60, price: 1500 },
       { name: "Klasická masáž", desc: "Univerzální procedura pro relaxaci a celkovou pohodu - zlepšuje prokrvení a obnovuje energii.", min: 60, price: 1300 },

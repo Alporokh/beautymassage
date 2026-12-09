@@ -16,9 +16,9 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Presoterapie Praha - lymfodrenáž nohou, 1 200 Kč | Massage 4 Beauty',
-      desc: 'Presoterapie v Praze 4: přístrojová lymfodrenáž nohou v kompresních kalhotách s ruční masáží. Pomáhá při pocitu těžkých a unavených nohou. 60 minut za 1 200 Kč.',
-      ogTitle: 'Presoterapie - přístrojová lymfodrenáž nohou | Massage 4 Beauty',
+      title: 'Přístrojová lymfodrenáž nohou Praha - 1 200 Kč | Massage 4 Beauty',
+      desc: 'Přístrojová lymfodrenáž nohou v Praze 4: kompresní kalhoty s jemným tlakem vzduchu a ruční masáž. Pomáhá při pocitu těžkých a unavených nohou. 60 minut za 1 200 Kč.',
+      ogTitle: 'Přístrojová lymfodrenáž nohou | Massage 4 Beauty',
       ogDesc: 'Kompresní kalhoty, jemný rytmický tlak vzduchu a pocit lehkých nohou. 60 minut za 1 200 Kč, Praha 4.'
     },
     en: {
@@ -36,20 +36,20 @@ module.exports = {
   },
 
   schema: {
-    name: 'Presoterapie - přístrojová lymfodrenáž nohou',
-    alternateName: ['Přístrojová lymfodrenáž', 'Lymfodrenážní kalhoty', 'Pressotherapy'],
+    name: 'Přístrojová lymfodrenáž nohou',
+    alternateName: ['Presoterapie', 'Přístrojová lymfodrenáž', 'Lymfodrenážní kalhoty', 'Pressotherapy'],
     serviceType: 'Přístrojová lymfodrenáž',
     description: 'Přístrojová procedura se speciálními kompresními kalhotami, které rytmickým tlakem vzduchu podporují lymfatický a žilní oběh v dolních končetinách.'
   },
 
   strings: {
     cs: {
-      crumb: 'Presoterapie',
+      crumb: 'Přístrojová lymfodrenáž nohou',
       eyebrow: 'Péče o tělo · Praha 4',
-      h1: 'Presoterapie - přístrojová lymfodrenáž nohou',
+      h1: 'Přístrojová lymfodrenáž nohou',
       lead: 'Příjemná přístrojová procedura se speciálními kompresními kalhotami, které vytvářejí rytmický tlak vzduchu. Jemné postupné stlačování podporuje žilní a lymfatický oběh a pomáhá zmírnit pocit těžkých a unavených nohou.',
-      photoAlt: 'Presoterapie: přístrojová lymfodrenáž nohou v kompresních kalhotách ve studiu Massage 4 Beauty v Praze 4',
-      photoCaption: 'Presoterapie - kompresní kalhoty napojené na přístroj.',
+      photoAlt: 'Přístrojová lymfodrenáž nohou v kompresních kalhotách ve studiu Massage 4 Beauty v Praze 4',
+      photoCaption: 'Přístrojová lymfodrenáž nohou - kompresní kalhoty napojené na přístroj.',
       factDurationV: '60 minut',
       factPlaceV: 'Praha 4 - Nusle',
 
@@ -94,8 +94,8 @@ module.exports = {
       ],
       contraNote: 'Nejste si jistí? Zavolejte nám před rezervací na +420 721 761 411 a probereme to.',
 
-      h2Price: 'Cena presoterapie',
-      priceName: 'Presoterapie - přístrojová lymfodrenáž nohou',
+      h2Price: 'Cena přístrojové lymfodrenáže nohou',
+      priceName: 'Přístrojová lymfodrenáž nohou',
       priceDesc: 'Konzultace, ruční masáž nohou a přístrojová lymfodrenáž v kompresních kalhotách. Cena je konečná - nejsme plátci DPH.',
       priceMin: '60 min',
 
@@ -107,7 +107,7 @@ module.exports = {
         { q: 'Mohu presoterapii spojit s jinou procedurou?', a: 'Ano, dobře doplňuje lymfodrenážní nebo anticelulitidovou masáž. Zavolejte nám a domluvíme kombinaci, která vám sedne.' }
       ],
 
-      h2Book: 'Objednejte se na presoterapii',
+      h2Book: 'Objednejte se na přístrojovou lymfodrenáž nohou',
       bookText: 'Studio najdete v Praze 4 - Nusle, kousek od Pankráce a Vyšehradu. Online rezervace zabere minutu.',
       h2Related: 'Další péče o tělo'
     },
