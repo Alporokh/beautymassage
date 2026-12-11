@@ -293,6 +293,7 @@ function renderHome(lang) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="business-profile-verification" content="-v3nuVxgz4CAu1SeFJE6SNbXm0fCmqq79h1OjQRIQ2E">
 
 ${GA}
 
