@@ -203,6 +203,7 @@ ${ld}
 ${servicesMenu(lang)}
       <a href="${home}#prices">${esc(sh.navPrices)}</a>
       <a href="${home}#about">${esc(sh.navAbout)}</a>
+      <a href="/blog/">${lang === 'ru' ? 'Блог' : 'Blog'}</a>
       <a href="${home}#contact">${esc(sh.navContact)}</a>
     </nav>
     <div class="header-right">
@@ -268,6 +269,7 @@ ${visitBlock(lang)}
       <a href="${home}">${esc(sh.crumbHome)}</a>
       <a href="${rel(url)}">${esc(sh.navServices)}</a>
       <a href="${home}#prices">${esc(sh.navPrices)}</a>
+      <a href="/blog/">${lang === 'ru' ? 'Блог' : 'Blog'}</a>
       <a href="${home}#contact">${esc(sh.navContact)}</a>
       <a href="${rel(contactUrl(lang))}">${esc(sh.visitMore)}</a>
 ${hubLangSwitch(lang, 'footer-lang')}

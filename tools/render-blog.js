@@ -115,6 +115,7 @@ ${ogImage ? `  <meta property="og:image" content="${ORIGIN}/assets/${ogImage}" /
 ${servicesMenu(LANG)}
       <a href="/#prices">${esc(sh.navPrices)}</a>
       <a href="/#about">${esc(sh.navAbout)}</a>
+      <a href="/blog/">Blog</a>
       <a href="/#contact">${esc(sh.navContact)}</a>
     </nav>
     <div class="header-right">

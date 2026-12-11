@@ -336,6 +336,7 @@ ${ldBlock}
 ${servicesMenu(lang)}
       <a href="#prices">${esc(s.navPrices)}</a>
       <a href="#about">${esc(s.navAbout)}</a>
+      <a href="/blog/">${lang === 'ru' ? 'Блог' : 'Blog'}</a>
       <a href="#contact">${esc(s.navContact)}</a>
     </nav>
 
@@ -486,6 +487,7 @@ ${popupBlock(lang, up)}
       <a href="#top">${esc(s.crumbHome)}</a>
       <a href="${hub}">${esc(s.navServices)}</a>
       <a href="#prices">${esc(s.navPrices)}</a>
+      <a href="/blog/">${lang === 'ru' ? 'Блог' : 'Blog'}</a>
       <a href="#contact">${esc(s.navContact)}</a>
       <a href="${rel(contactUrl(lang))}">${esc(s.visitMore)}</a>
       <a href="${up}privacy">${esc(s.privacyLink)}</a>
