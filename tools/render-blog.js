@@ -292,7 +292,7 @@ function renderIndex() {
   const sh = shared[LANG];
   const url = blogUrl();
   const items = posts.map(p => `          <li>
-            <a href="${rel(postUrl(p.slug))}">${esc(p.title)}</a>
+            <strong><a href="${rel(postUrl(p.slug))}" class="visit-more">${esc(p.title)}</a></strong>
             <span>${dateCs(p.published)} · ${esc(p.description)}</span>
           </li>`).join('\n');
   const ld = [

@@ -512,8 +512,12 @@ ${faq}
           </div>
         </div>
 
-${lang === 'cs' ? (POST_LINKS[p.slug] || []).map(bp => `        <p class="service-note">Přečtěte si také: <a href="/blog/${bp.slug}/" class="visit-more">${esc(bp.title)}</a></p>
-`).join('') : ''}        <h2 class="service-related-h">${esc(s.h2Related)}</h2>
+${lang === 'cs' && POST_LINKS[p.slug] ? `        <h2 class="service-related-h">Z blogu</h2>
+        <ul class="service-related">
+${POST_LINKS[p.slug].map(bp => `          <li><a href="/blog/${bp.slug}/">${esc(bp.title)}</a></li>`).join('\n')}
+        </ul>
+
+` : ''}        <h2 class="service-related-h">${esc(s.h2Related)}</h2>
         <ul class="service-related">
 ${related}
         </ul>
