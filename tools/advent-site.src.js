@@ -51,17 +51,6 @@
     var o = d.today;
     var fill = function (s) { return s.replace("{name}", o.name).replace("{deal}", o.deal || ""); };
 
-    // menu item, after "Home"
-    var nav = document.getElementById("main-nav");
-    if (nav && !nav.querySelector(".nav-advent")) {
-      var a = document.createElement("a");
-      a.className = "nav-advent";
-      a.href = onCalendar ? cal : cal + "?from=menu";
-      a.textContent = t.menu;
-      if (onCalendar) a.setAttribute("aria-current", "page");
-      var first = nav.querySelector("a");
-      nav.insertBefore(a, first ? first.nextSibling : null);
-    }
     if (onCalendar) return;
 
     // slim bar above the header
