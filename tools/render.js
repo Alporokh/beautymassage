@@ -512,7 +512,8 @@ ${faq}
           </div>
         </div>
 
-        <h2 class="service-related-h">${esc(s.h2Related)}</h2>
+${lang === 'cs' ? (POST_LINKS[p.slug] || []).map(bp => `        <p class="service-note">Přečtěte si také: <a href="/blog/${bp.slug}/" class="visit-more">${esc(bp.title)}</a></p>
+`).join('') : ''}        <h2 class="service-related-h">${esc(s.h2Related)}</h2>
         <ul class="service-related">
 ${related}
         </ul>
@@ -560,6 +561,17 @@ ${langSwitch(lang, p.slug, 'footer-lang')}
 </body>
 </html>
 `;
+}
+
+/* ---------- blog posts that discuss a treatment (Czech pages only) ----------
+   tools/posts/*.js are plain data files; render-blog.js builds the posts. */
+const POSTS_DIR = path.join(__dirname, 'posts');
+const POST_LINKS = {};
+if (fs.existsSync(POSTS_DIR)) {
+  for (const f of fs.readdirSync(POSTS_DIR).filter(f => f.endsWith('.js')).sort()) {
+    const bp = require(path.join(POSTS_DIR, f));
+    for (const s of bp.services || []) (POST_LINKS[s] = POST_LINKS[s] || []).push(bp);
+  }
 }
 
 /* ---------- main ---------- */

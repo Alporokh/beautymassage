@@ -72,6 +72,12 @@ Each page covers one treatment in depth - what it is, how the session runs, its 
 - [Gift voucher](https://beautymassage.cz/masaze/darkovy-poukaz/): A gift that never misses. Choose a massage or an amount and leave the rest to me - the voucher arrives by e-mail within 24 hours, ready to print or forward.
   English: https://beautymassage.cz/en/masaze/darkovy-poukaz/ - Russian: https://beautymassage.cz/ru/masaze/darkovy-poukaz/
 
+## Blog (Czech only)
+
+Articles answer the questions clients ask most often. Index: https://beautymassage.cz/blog/
+
+- [Lymfatická masáž: nežádoucí účinky a kdy ji nedělat](https://beautymassage.cz/blog/lymfaticka-masaz-nezadouci-ucinky/): Po lymfatické masáži častěji močíte, máte žízeň nebo jste unavení – během dne to odezní. Kdy masáž nedělat a jak se na ni připravit.
+
 ## Services (Face)
 
 - Signature Massage by Liudmyla - Neck, Décolleté, Face & Head (60 min, 1600 CZK)

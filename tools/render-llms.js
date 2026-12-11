@@ -5,6 +5,7 @@ const path = require('path');
 const R = require('./render.js');
 const { listed } = require('./render-hub.js');
 const { adventUrl } = require('./render-advent.js');
+const { posts, blogUrl, postUrl } = require('./render-blog.js');
 
 const ROOT = path.join(__dirname, '..');
 const { ORIGIN, pageUrl, hubUrl, contactUrl, allPages } = R;
@@ -47,6 +48,12 @@ Massage 4 Beauty (Beauty Massage) is a home-based massage studio located in Prah
 Each page covers one treatment in depth - what it is, how the session runs, its effects, who it suits, contraindications, price and FAQs.
 
 ${lines}
+
+## Blog (Czech only)
+
+Articles answer the questions clients ask most often. Index: ${blogUrl()}
+
+${posts.map(p => `- [${p.title}](${postUrl(p.slug)}): ${p.description}`).join('\n')}
 
 ## Services (Face)
 

@@ -5,6 +5,7 @@ const path = require('path');
 const R = require('./render.js');
 const { listed } = require('./render-hub.js');
 const { adventUrl } = require('./render-advent.js');
+const { posts, blogUrl, postUrl } = require('./render-blog.js');
 
 const ROOT = path.join(__dirname, '..');
 const { LANGS, ORIGIN, pageUrl, hubUrl, homeUrl, contactUrl } = R;
@@ -31,6 +32,16 @@ const blocks = [
   entry(byLang(adventUrl), 'daily', '0.7'),
   ...listed.map(s => entry(byLang(l => pageUrl(l, s)), 'monthly', '0.8'))
 ];
+
+// blog pages are Czech only for now, so they carry no hreflang alternates
+const single = (loc, freq, pri, lastmod) => `  <url>
+    <loc>${loc}</loc>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>${freq}</changefreq>
+    <priority>${pri}</priority>
+  </url>`;
+blocks.push(single(blogUrl(), 'weekly', '0.6', today),
+  ...posts.map(p => single(postUrl(p.slug), 'monthly', '0.7', p.modified)));
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"

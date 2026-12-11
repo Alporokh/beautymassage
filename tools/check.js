@@ -22,7 +22,7 @@ function hubFile(lang) {
     : path.join(ROOT, lang, 'sluzby', 'index.html');
 }
 
-function checkCommon(file, lang, expectCanonical, label) {
+function checkCommon(file, lang, expectCanonical, label, langs = LANGS) {
   if (!fs.existsSync(file)) { bad(label + ': file missing'); return null; }
   const html = fs.readFileSync(file, 'utf8');
 
@@ -34,7 +34,7 @@ function checkCommon(file, lang, expectCanonical, label) {
   // canonical + full hreflang set incl. x-default
   const canon = (html.match(/rel="canonical" href="([^"]+)"/) || [])[1];
   if (canon !== expectCanonical) bad(label + ': canonical is ' + canon + ', expected ' + expectCanonical);
-  for (const l of LANGS) {
+  for (const l of langs) {
     if (!html.includes(`hreflang="${l}"`)) bad(label + ': missing hreflang=' + l);
   }
   if (!html.includes('hreflang="x-default"')) bad(label + ': missing x-default');
@@ -103,6 +103,26 @@ for (const lang of LANGS) {
   const before = fail;
   checkCommon(hubFile(lang), lang, hubUrl(lang), 'sluzby/' + lang);
   console.log('  ' + ('sluzby (' + lang + ')').padEnd(30) + (fail === before ? 'ok' : 'FAIL'));
+}
+
+// blog: Czech only for now, so the hreflang set is cs + x-default
+const { posts, blogUrl, postUrl } = require('./render-blog.js');
+console.log('');
+const blogPages = [[path.join(ROOT, 'blog', 'index.html'), blogUrl(), 'blog']]
+  .concat(posts.map(p => [path.join(ROOT, 'blog', p.slug, 'index.html'), postUrl(p.slug), 'blog/' + p.slug]));
+for (const [file, url, label] of blogPages) {
+  const before = fail;
+  const html = checkCommon(file, 'cs', url, label, ['cs']);
+  if (html) {
+    if (/\[Ludmila|\{\{|\]\(\//.test(html)) bad(label + ': placeholder or raw markdown left in the page');
+    const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    const faq = graph['@graph'].find(n => n['@type'] === 'FAQPage');
+    const text = html.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
+    for (const q of (faq ? faq.mainEntity : [])) {
+      if (!text.includes(q.acceptedAnswer.text)) bad(label + ': FAQ answer not visible — "' + q.name + '"');
+    }
+  }
+  console.log('  ' + label.padEnd(30) + (fail === before ? 'ok' : 'FAIL'));
 }
 
 console.log('\n' + (fail ? fail + ' FAILURES' : 'all checks passed'));
