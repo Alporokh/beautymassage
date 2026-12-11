@@ -28,6 +28,7 @@ const EMAIL = 'beautymassage.prague@gmail.com';
 const HERO_VIDEO = false;
 const ADV = require('./advent-strings.js');
 const { calendarSection, popupBlock } = require('./render-advent.js');
+const { partnersSection } = require('./partners.js');
 const voucherPath = lang => lang === 'cs' ? '/masaze/darkovy-poukaz/' : `/${lang}/masaze/darkovy-poukaz/`;
 // The winter scene: a white window at night with green and dark red curtains,
 // a Christmas tree lit softly from behind, a hanging "choose your gift" sign
@@ -468,6 +469,8 @@ ${treatmentOptions(data)}
         <p class="form-thanks" id="formThanks" hidden></p>
       </form>
     </section>
+
+${partnersSection(lang, up)}
   </main>
 
 ${popupBlock(lang, up)}
