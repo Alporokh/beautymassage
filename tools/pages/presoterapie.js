@@ -1,4 +1,4 @@
-/* Presoterapie - přístrojová lymfodrenáž nohou. Keywords: presoterapie praha,
+/* Přístrojová lymfodrenáž nohou (presoterapie). Keywords: presoterapie praha,
    přístrojová lymfodrenáž nohou, lymfodrenážní kalhoty, těžké nohy
 
    Cena 1 200 Kč / 60 min podle ceníku v content.js. Text od klientky (cs),
@@ -22,15 +22,15 @@ module.exports = {
       ogDesc: 'Kompresní kalhoty, jemný rytmický tlak vzduchu a pocit lehkých nohou. 60 minut za 1 200 Kč, Praha 4.'
     },
     en: {
-      title: 'Pressotherapy Prague - Leg Lymphatic Drainage | Massage 4 Beauty',
-      desc: 'Pressotherapy in Prague 4: machine lymphatic drainage of the legs in compression trousers, with a manual leg massage. Eases heavy, tired legs. 60 minutes, 1 200 CZK.',
-      ogTitle: 'Pressotherapy - Machine Lymphatic Drainage of the Legs | Massage 4 Beauty',
+      title: 'Machine Lymphatic Drainage of the Legs Prague | Massage 4 Beauty',
+      desc: 'Machine lymphatic drainage of the legs in Prague 4: compression trousers with gentle air pressure and a manual leg massage. Eases heavy, tired legs. 60 minutes, 1 200 CZK.',
+      ogTitle: 'Machine Lymphatic Drainage of the Legs | Massage 4 Beauty',
       ogDesc: 'Compression trousers, gentle rhythmic air pressure and a feeling of light legs. 60 minutes, 1 200 CZK, Prague 4.'
     },
     ru: {
-      title: 'Прессотерапия Прага - лимфодренаж ног | Massage 4 Beauty',
-      desc: 'Прессотерапия в Праге 4: аппаратный лимфодренаж ног в компрессионных штанах с ручным массажем. Помогает при ощущении тяжёлых и уставших ног. 60 минут, 1 200 Kč.',
-      ogTitle: 'Прессотерапия - аппаратный лимфодренаж ног | Massage 4 Beauty',
+      title: 'Аппаратный лимфодренаж ног Прага | Massage 4 Beauty',
+      desc: 'Аппаратный лимфодренаж ног в Праге 4: компрессионные штаны с мягким давлением воздуха и ручной массаж. Помогает при ощущении тяжёлых и уставших ног. 60 минут, 1 200 Kč.',
+      ogTitle: 'Аппаратный лимфодренаж ног | Massage 4 Beauty',
       ogDesc: 'Компрессионные штаны, мягкое ритмичное давление воздуха и ощущение лёгкости в ногах. 60 минут, 1 200 Kč, Прага 4.'
     }
   },
@@ -53,14 +53,14 @@ module.exports = {
       factDurationV: '60 minut',
       factPlaceV: 'Praha 4 - Nusle',
 
-      h2What: 'Co je presoterapie',
+      h2What: 'Co je přístrojová lymfodrenáž nohou',
       what: [
-        'Presoterapie je příjemná přístrojová procedura zaměřená na podporu lymfatického a žilního oběhu v dolních končetinách. Probíhá pomocí speciálních kompresních kalhot, které se postupně nafukují a vyfukují.',
+        'Přístrojová lymfodrenáž nohou je příjemná procedura zaměřená na podporu lymfatického a žilního oběhu v dolních končetinách. Probíhá pomocí speciálních kompresních kalhot, které se postupně nafukují a vyfukují.',
         'Jemný rytmický tlak vytváří masážní efekt, který podporuje proudění lymfy a pomáhá uvolnit pocit těžkých a unavených nohou.',
         'Procedura je vhodná pro ty, kteří tráví hodně času na nohou nebo naopak dlouho sedí, a pro všechny, kteří chtějí dopřát svým nohám odpočinek a pocit lehkosti.'
       ],
 
-      h2How: 'Jak presoterapie probíhá',
+      h2How: 'Jak přístrojová lymfodrenáž nohou probíhá',
       steps: [
         { t: 'Konzultace', d: 'Nejprve společně probereme váš zdravotní stav, případné potíže s nohama a vaše očekávání. Ověříme, zda je pro vás procedura vhodná, a doporučíme optimální průběh ošetření.' },
         { t: 'Ruční masáž nohou', d: 'Před samotnou přístrojovou lymfodrenáží následuje jemná ruční masáž nohou, která pomáhá uvolnit dolní končetiny a příjemně vás připraví na další část procedury.' },
@@ -69,7 +69,7 @@ module.exports = {
         { t: 'Ukončení procedury', d: 'Po skončení se tlak postupně uvolní, kalhoty se vyfouknou a vy si můžete dopřát chvíli odpočinku.' }
       ],
 
-      h2Effects: 'Účinky presoterapie',
+      h2Effects: 'Účinky přístrojové lymfodrenáže nohou',
       effects: [
         'podpora lymfatického a žilního oběhu',
         'podpora odvodu přebytečné tekutiny z tkání',
@@ -80,8 +80,8 @@ module.exports = {
       ],
 
       h2Who: 'Pro koho je vhodná',
-      who: 'Presoterapie je vhodná pro lidi, kteří tráví dlouhé hodiny vsedě nebo vestoje, mají pocit těžkých a unavených nohou nebo chtějí dopřát dolním končetinám příjemnou relaxaci. Vhodnost procedury je vždy potřeba posoudit individuálně podle zdravotního stavu.',
-      h3Contra: 'Kdy presoterapii neprovádíme',
+      who: 'Přístrojová lymfodrenáž nohou je vhodná pro lidi, kteří tráví dlouhé hodiny vsedě nebo vestoje, mají pocit těžkých a unavených nohou nebo chtějí dopřát dolním končetinám příjemnou relaxaci. Vhodnost procedury je vždy potřeba posoudit individuálně podle zdravotního stavu.',
+      h3Contra: 'Kdy přístrojovou lymfodrenáž nohou neprovádíme',
       contra: [
         'při hluboké žilní trombóze nebo podezření na ni',
         'při akutním zánětu nebo infekčním onemocnění',
@@ -101,10 +101,10 @@ module.exports = {
 
       h2Faq: 'Časté dotazy',
       faq: [
-        { q: 'Je presoterapie příjemná?', a: 'Ano. Kalhoty se postupně nafukují a vyfukují a jemný rytmický tlak působí jako masáž. Intenzitu nastavíme tak, aby vám byla příjemná.' },
+        { q: 'Je přístrojová lymfodrenáž příjemná?', a: 'Ano. Kalhoty se postupně nafukují a vyfukují a jemný rytmický tlak působí jako masáž. Intenzitu nastavíme tak, aby vám byla příjemná.' },
         { q: 'Co si mám vzít s sebou?', a: 'Nic zvláštního. Kompresní kalhoty jsou připravené ve studiu, stačí pohodlné oblečení.' },
-        { q: 'Jak často presoterapii opakovat?', a: 'Pro výraznější a trvalejší pocit lehkosti se osvědčuje série několika procedur. Plán probereme společně při konzultaci.' },
-        { q: 'Mohu presoterapii spojit s jinou procedurou?', a: 'Ano, dobře doplňuje lymfodrenážní nebo anticelulitidovou masáž. Zavolejte nám a domluvíme kombinaci, která vám sedne.' }
+        { q: 'Jak často přístrojovou lymfodrenáž opakovat?', a: 'Pro výraznější a trvalejší pocit lehkosti se osvědčuje série několika procedur. Plán probereme společně při konzultaci.' },
+        { q: 'Mohu přístrojovou lymfodrenáž spojit s jinou procedurou?', a: 'Ano, dobře doplňuje lymfodrenážní nebo anticelulitidovou masáž. Zavolejte nám a domluvíme kombinaci, která vám sedne.' }
       ],
 
       h2Book: 'Objednejte se na přístrojovou lymfodrenáž nohou',
@@ -113,23 +113,23 @@ module.exports = {
     },
 
     en: {
-      crumb: 'Pressotherapy',
+      crumb: 'Machine Lymphatic Drainage of the Legs',
       eyebrow: 'Body care · Prague 4',
-      h1: 'Pressotherapy - Machine Lymphatic Drainage of the Legs',
+      h1: 'Machine Lymphatic Drainage of the Legs',
       lead: 'A pleasant machine treatment using special compression trousers that create rhythmic air pressure. Gentle, gradual compression supports venous and lymphatic circulation and helps ease the feeling of heavy, tired legs.',
-      photoAlt: 'Pressotherapy: machine lymphatic drainage of the legs in compression trousers at the Massage 4 Beauty studio in Prague 4',
-      photoCaption: 'Pressotherapy - compression trousers connected to the device.',
+      photoAlt: 'Machine lymphatic drainage of the legs in compression trousers at the Massage 4 Beauty studio in Prague 4',
+      photoCaption: 'Machine lymphatic drainage - compression trousers connected to the device.',
       factDurationV: '60 minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
-      h2What: 'What pressotherapy is',
+      h2What: 'What machine lymphatic drainage is',
       what: [
-        'Pressotherapy is a pleasant machine treatment that supports lymphatic and venous circulation in the legs. It uses special compression trousers that gradually inflate and deflate.',
+        'Machine lymphatic drainage of the legs is a pleasant treatment that supports lymphatic and venous circulation in the legs. It uses special compression trousers that gradually inflate and deflate.',
         'The gentle rhythmic pressure has a massaging effect that supports the flow of lymph and helps relieve the feeling of heavy, tired legs.',
         'It suits people who spend a lot of time on their feet or, on the contrary, sit for long hours, and anyone who wants to give their legs a rest and a feeling of lightness.'
       ],
 
-      h2How: 'How pressotherapy works',
+      h2How: 'How the treatment works',
       steps: [
         { t: 'Consultation', d: 'First we talk through your health, any problems with your legs and what you expect. We check that the treatment is right for you and recommend the best course.' },
         { t: 'Manual leg massage', d: 'Before the machine drainage comes a gentle manual leg massage, which relaxes the legs and prepares you for the next part of the treatment.' },
@@ -138,7 +138,7 @@ module.exports = {
         { t: 'Finishing', d: 'At the end the pressure is released gradually, the trousers deflate and you can take a moment to rest.' }
       ],
 
-      h2Effects: 'What pressotherapy does',
+      h2Effects: 'What machine lymphatic drainage does',
       effects: [
         'supports lymphatic and venous circulation',
         'helps remove excess fluid from the tissues',
@@ -149,8 +149,8 @@ module.exports = {
       ],
 
       h2Who: 'Who it suits',
-      who: 'Pressotherapy suits people who spend long hours sitting or standing, have heavy and tired legs, or simply want to give their legs a pleasant rest. Whether the treatment is right for you always needs to be judged individually, according to your health.',
-      h3Contra: 'When we do not perform pressotherapy',
+      who: 'Machine lymphatic drainage suits people who spend long hours sitting or standing, have heavy and tired legs, or simply want to give their legs a pleasant rest. Whether the treatment is right for you always needs to be judged individually, according to your health.',
+      h3Contra: 'When we do not perform machine lymphatic drainage',
       contra: [
         'deep vein thrombosis or a suspicion of it',
         'acute inflammation or an infectious illness',
@@ -163,42 +163,42 @@ module.exports = {
       ],
       contraNote: 'Not sure? Call us before booking on +420 721 761 411 and we will talk it through.',
 
-      h2Price: 'Price of pressotherapy',
-      priceName: 'Pressotherapy - Machine Lymphatic Drainage of the Legs',
+      h2Price: 'Price of machine lymphatic drainage',
+      priceName: 'Machine Lymphatic Drainage of the Legs',
       priceDesc: 'Consultation, manual leg massage and machine lymphatic drainage in compression trousers. The price is final - we are not VAT payers.',
       priceMin: '60 min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
-        { q: 'Is pressotherapy pleasant?', a: 'Yes. The trousers gradually inflate and deflate, and the gentle rhythmic pressure feels like a massage. We set the intensity so that it is comfortable for you.' },
+        { q: 'Is machine lymphatic drainage pleasant?', a: 'Yes. The trousers gradually inflate and deflate, and the gentle rhythmic pressure feels like a massage. We set the intensity so that it is comfortable for you.' },
         { q: 'What should I bring?', a: 'Nothing special. The compression trousers are ready at the studio; comfortable clothes are enough.' },
         { q: 'How often should I repeat it?', a: 'For a stronger, longer-lasting feeling of lightness, a course of several sessions works well. We will plan it together at the consultation.' },
-        { q: 'Can I combine pressotherapy with another treatment?', a: 'Yes, it complements a lymphatic drainage or anti-cellulite massage well. Call us and we will put together a combination that suits you.' }
+        { q: 'Can I combine it with another treatment?', a: 'Yes, it complements a lymphatic drainage or anti-cellulite massage well. Call us and we will put together a combination that suits you.' }
       ],
 
-      h2Book: 'Book pressotherapy',
+      h2Book: 'Book machine lymphatic drainage',
       bookText: 'The studio is in Prague 4 - Nusle, a short walk from Pankrác and Vyšehrad. Booking online takes a minute.',
       h2Related: 'Other body treatments'
     },
 
     ru: {
-      crumb: 'Прессотерапия',
+      crumb: 'Аппаратный лимфодренаж ног',
       eyebrow: 'Уход за телом · Прага 4',
-      h1: 'Прессотерапия - аппаратный лимфодренаж ног',
+      h1: 'Аппаратный лимфодренаж ног',
       lead: 'Приятная аппаратная процедура со специальными компрессионными штанами, которые создают ритмичное давление воздуха. Мягкое постепенное сжатие поддерживает венозный и лимфатический ток и помогает снять ощущение тяжёлых и уставших ног.',
-      photoAlt: 'Прессотерапия: аппаратный лимфодренаж ног в компрессионных штанах в студии Massage 4 Beauty в Праге 4',
-      photoCaption: 'Прессотерапия - компрессионные штаны, подключённые к аппарату.',
+      photoAlt: 'Аппаратный лимфодренаж ног в компрессионных штанах в студии Massage 4 Beauty в Праге 4',
+      photoCaption: 'Аппаратный лимфодренаж ног - компрессионные штаны, подключённые к аппарату.',
       factDurationV: '60 минут',
       factPlaceV: 'Прага 4 - Нусле',
 
-      h2What: 'Что такое прессотерапия',
+      h2What: 'Что такое аппаратный лимфодренаж ног',
       what: [
-        'Прессотерапия - приятная аппаратная процедура, которая поддерживает лимфатический и венозный ток в ногах. Она проходит в специальных компрессионных штанах, которые постепенно наполняются воздухом и сдуваются.',
+        'Аппаратный лимфодренаж ног - приятная процедура, которая поддерживает лимфатический и венозный ток в ногах. Она проходит в специальных компрессионных штанах, которые постепенно наполняются воздухом и сдуваются.',
         'Мягкое ритмичное давление создаёт массажный эффект, который поддерживает отток лимфы и помогает снять ощущение тяжёлых и уставших ног.',
         'Процедура подходит тем, кто много времени проводит на ногах или, наоборот, долго сидит, и всем, кто хочет дать ногам отдых и ощущение лёгкости.'
       ],
 
-      h2How: 'Как проходит прессотерапия',
+      h2How: 'Как проходит аппаратный лимфодренаж',
       steps: [
         { t: 'Консультация', d: 'Сначала мы вместе обсудим ваше самочувствие, возможные проблемы с ногами и ваши ожидания. Проверим, подходит ли вам процедура, и порекомендуем оптимальный ход ухода.' },
         { t: 'Ручной массаж ног', d: 'Перед аппаратным лимфодренажем делаем мягкий ручной массаж ног, который помогает расслабить ноги и приятно подготовить вас к следующей части процедуры.' },
@@ -207,7 +207,7 @@ module.exports = {
         { t: 'Завершение процедуры', d: 'В конце давление постепенно ослабевает, штаны сдуваются, и вы можете немного отдохнуть.' }
       ],
 
-      h2Effects: 'Эффекты прессотерапии',
+      h2Effects: 'Эффекты аппаратного лимфодренажа',
       effects: [
         'поддержка лимфатического и венозного тока',
         'помощь в выведении лишней жидкости из тканей',
@@ -218,8 +218,8 @@ module.exports = {
       ],
 
       h2Who: 'Кому подходит',
-      who: 'Прессотерапия подходит тем, кто долгие часы проводит сидя или стоя, чувствует тяжесть и усталость в ногах или просто хочет подарить ногам приятное расслабление. Подходит ли вам процедура, всегда нужно оценивать индивидуально, с учётом состояния здоровья.',
-      h3Contra: 'Когда прессотерапия не проводится',
+      who: 'Аппаратный лимфодренаж подходит тем, кто долгие часы проводит сидя или стоя, чувствует тяжесть и усталость в ногах или просто хочет подарить ногам приятное расслабление. Подходит ли вам процедура, всегда нужно оценивать индивидуально, с учётом состояния здоровья.',
+      h3Contra: 'Когда аппаратный лимфодренаж не проводится',
       contra: [
         'тромбоз глубоких вен или подозрение на него',
         'острое воспаление или инфекционное заболевание',
@@ -232,20 +232,20 @@ module.exports = {
       ],
       contraNote: 'Сомневаетесь? Позвоните нам до записи по номеру +420 721 761 411, и мы всё обсудим.',
 
-      h2Price: 'Цена прессотерапии',
-      priceName: 'Прессотерапия - аппаратный лимфодренаж ног',
+      h2Price: 'Цена аппаратного лимфодренажа ног',
+      priceName: 'Аппаратный лимфодренаж ног',
       priceDesc: 'Консультация, ручной массаж ног и аппаратный лимфодренаж в компрессионных штанах. Цена окончательная - мы не плательщики НДС.',
       priceMin: '60 мин',
 
       h2Faq: 'Частые вопросы',
       faq: [
-        { q: 'Приятна ли прессотерапия?', a: 'Да. Штаны постепенно наполняются воздухом и сдуваются, а мягкое ритмичное давление ощущается как массаж. Интенсивность настраиваем так, чтобы вам было комфортно.' },
+        { q: 'Приятен ли аппаратный лимфодренаж?', a: 'Да. Штаны постепенно наполняются воздухом и сдуваются, а мягкое ритмичное давление ощущается как массаж. Интенсивность настраиваем так, чтобы вам было комфортно.' },
         { q: 'Что взять с собой?', a: 'Ничего особенного. Компрессионные штаны есть в студии, достаточно удобной одежды.' },
         { q: 'Как часто повторять процедуру?', a: 'Для более заметного и стойкого ощущения лёгкости хорошо работает курс из нескольких процедур. План составим вместе на консультации.' },
-        { q: 'Можно ли совместить прессотерапию с другой процедурой?', a: 'Да, она хорошо дополняет лимфодренажный или антицеллюлитный массаж. Позвоните нам, и мы подберём подходящую комбинацию.' }
+        { q: 'Можно ли совместить аппаратный лимфодренаж с другой процедурой?', a: 'Да, он хорошо дополняет лимфодренажный или антицеллюлитный массаж. Позвоните нам, и мы подберём подходящую комбинацию.' }
       ],
 
-      h2Book: 'Запишитесь на прессотерапию',
+      h2Book: 'Запишитесь на аппаратный лимфодренаж ног',
       bookText: 'Студия находится в Праге 4 - Нусле, недалеко от Панкраца и Вышеграда. Запись онлайн займёт минуту.',
       h2Related: 'Другие процедуры для тела'
     }

@@ -53,7 +53,7 @@ Each page covers one treatment in depth - what it is, how the session runs, its 
   English: https://beautymassage.cz/en/masaze/masaz-bambusovymi-metlickami/ - Russian: https://beautymassage.cz/ru/masaze/masaz-bambusovymi-metlickami/
 - [Lymphatic drainage massage](https://beautymassage.cz/masaze/lymfaticka-masaz/): Manual lymphatic drainage that gets the lymph moving, eases swelling and gives your legs their lightness back. Gentle, slow and deeply calming - no pain, no machines.
   English: https://beautymassage.cz/en/masaze/lymfaticka-masaz/ - Russian: https://beautymassage.cz/ru/masaze/lymfaticka-masaz/
-- [Pressotherapy](https://beautymassage.cz/masaze/presoterapie/): A pleasant machine treatment using special compression trousers that create rhythmic air pressure. Gentle, gradual compression supports venous and lymphatic circulation and helps ease the feeling of heavy, tired legs.
+- [Machine Lymphatic Drainage of the Legs](https://beautymassage.cz/masaze/presoterapie/): A pleasant machine treatment using special compression trousers that create rhythmic air pressure. Gentle, gradual compression supports venous and lymphatic circulation and helps ease the feeling of heavy, tired legs.
   English: https://beautymassage.cz/en/masaze/presoterapie/ - Russian: https://beautymassage.cz/ru/masaze/presoterapie/
 - [Anti-Cellulite Massage](https://beautymassage.cz/masaze/anticelulitidova-masaz/): Intensive work on problem areas. The massage improves circulation, stimulates fat breakdown and firms the skin.
   English: https://beautymassage.cz/en/masaze/anticelulitidova-masaz/ - Russian: https://beautymassage.cz/ru/masaze/anticelulitidova-masaz/
@@ -97,7 +97,7 @@ Articles answer the questions clients ask most often. Index: https://beautymassa
 - Sports Massage (60 min, 1600 CZK)
 - Massage with Bamboo Whisks (60 min, 1200 CZK)
 - Lymphatic Drainage Massage (60 min, 1500 CZK)
-- Pressotherapy - machine lymphatic drainage of the legs (60 min, 1200 CZK)
+- Machine lymphatic drainage of the legs (60 min, 1200 CZK)
 - Anti-Cellulite Massage (45 min, 1500 CZK)
 - Honey Massage (60 min, 1500 CZK)
 - Classic Massage (60 min, 1300 CZK)
