@@ -1287,7 +1287,6 @@ select.field {
    ============================================================ */
 .pt-section { background: var(--paper); padding: clamp(80px, 9vw, 120px) var(--pad); }
 .pt-head { text-align: center; margin-bottom: 56px; }
-.pt-head .eyebrow { margin-bottom: 18px; }
 .pt-title { font-size: clamp(38px, 3.6vw, 54px); margin: 0; }
 .pt-grid {
   --pt-bg: var(--white); --pt-border: var(--line); --pt-text: var(--ink); --pt-muted: var(--soft);

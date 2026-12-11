@@ -57,7 +57,6 @@ const PARTNERS = [
 ];
 
 const UI = {
-  eyebrow: { cs: 'Doporučujeme', en: 'We recommend', ru: 'Рекомендуем' },
   title: { cs: 'Naši partneři', en: 'Our partners', ru: 'Наши партнёры' },
   soon: { cs: 'Brzy další partner', en: 'New partner coming soon', ru: 'Скоро новый партнёр' },
   logo: { cs: 'Logo', en: 'Logo', ru: 'Логотип' }
@@ -77,7 +76,6 @@ function partnersSection(lang, up) {
   return `    <!-- ============ PARTNERS (partners-kit) ============ -->
     <section class="pt-section" id="partners">
       <div class="pt-head">
-        <p class="eyebrow">${esc(UI.eyebrow[lang])}</p>
         <h2 class="pt-title">${esc(UI.title[lang])}</h2>
       </div>
       <div class="pt-grid">
