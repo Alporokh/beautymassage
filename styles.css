@@ -8,10 +8,10 @@
   --paper:     #FBFAF6;
   --white:     #FFFFFF;
   --sage-tint: #E9EEE3;
-  --deep:      #5A7352;
+  --deep:      #53694B;
   --deeper:    #39483C;
   --ink:       #272B25;
-  --soft:      #6E7468;
+  --soft:      #61675B;
   --line:      rgba(39, 43, 37, .14);
 
   --serif: "Cormorant Garamond", Georgia, serif;
@@ -518,9 +518,9 @@ select.field {
   flex-wrap: wrap;
 }
 .footer-brand img { height: 64px; width: auto; }
-.footer-copy { font-size: 13px; font-weight: 300; color: rgba(255, 255, 255, .55); margin: 14px 0 0; }
-.footer-credit { font-size: 12px; font-weight: 300; color: rgba(255, 255, 255, .4); margin: 6px 0 0; }
-.footer-credit a { color: rgba(255, 255, 255, .6); text-decoration: underline; text-underline-offset: 2px; }
+.footer-copy { font-size: 13px; font-weight: 300; color: rgba(255, 255, 255, .72); margin: 14px 0 0; }
+.footer-credit { font-size: 12px; font-weight: 300; color: rgba(255, 255, 255, .72); margin: 6px 0 0; }
+.footer-credit a { color: rgba(255, 255, 255, .88); text-decoration: underline; text-underline-offset: 2px; }
 .footer-credit a:hover { color: #fff; }
 .footer-right { display: flex; align-items: center; gap: 36px; flex-wrap: wrap; }
 .footer-right a {
@@ -532,6 +532,8 @@ select.field {
 .footer-right a:hover { color: #fff; }
 .footer-lang button { color: rgba(255, 255, 255, .65); }
 .footer-lang button.active { color: #fff; }
+.footer-lang a { color: rgba(255, 255, 255, .75); }
+.footer-lang a:hover, .footer-lang a.active { color: #fff; }
 
 /* ============================================================
    RESPONSIVE
@@ -1276,7 +1278,7 @@ select.field {
   font-size: 15px; font-weight: 500; color: var(--ink);
 }
 .first-offer-pct {
-  display: inline-grid; place-items: center; min-width: 58px; height: 36px; padding: 0 10px;
+  display: inline-grid; place-items: center; min-width: 58px; height: 36px; padding: 0 14px;
   border-radius: 999px; background: var(--deep); color: #fff;
   font-family: var(--serif); font-size: 19px; font-weight: 600; font-variant-numeric: lining-nums;
 }

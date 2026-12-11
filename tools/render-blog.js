@@ -14,6 +14,7 @@
 const fs = require('fs');
 const path = require('path');
 const R = require('./render.js');
+const { partnersSection } = require('./partners.js');
 
 const ROOT = path.join(__dirname, '..');
 const POSTS_DIR = path.join(__dirname, 'posts');
@@ -334,6 +335,8 @@ ${visitBlock(LANG)}
 
       </div>
     </section>
+
+${partnersSection(LANG, '../')}
   </main>
 ` + foot('../');
 }
