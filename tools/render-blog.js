@@ -289,14 +289,25 @@ ${visitBlock(LANG)}
 ` + foot('../../');
 }
 
+/* ---------- card helpers: category from the eyebrow, reading time from the text ---------- */
+const category = p => p.category || String(p.eyebrow || '').split('·').pop().trim() || 'Blog';
+function readMinutes(p) {
+  const parts = [p.lead];
+  for (const b of p.body) for (const v of Object.values(b)) parts.push(Array.isArray(v) ? v.flat().join(' ') : v);
+  for (const f of p.faq || []) parts.push(f.q, f.a);
+  const words = parts.join(' ').split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 200));
+}
+
 /* ---------- the post list ---------- */
 function renderIndex() {
   const sh = shared[LANG];
   const url = blogUrl();
-  const items = posts.map(p => `          <li>
-            <strong><a href="${rel(postUrl(p.slug))}" class="visit-more">${esc(p.title)}</a></strong>
-            <span>${dateCs(p.published)} · ${esc(p.description)}</span>
-          </li>`).join('\n');
+  const cards = posts.map(p => `          <a class="blog-card" href="${rel(postUrl(p.slug))}">
+            <span class="blog-card__img"><img src="../assets/${p.hero.src}" alt="${attr(p.hero.alt)}" width="${p.hero.w}" height="${p.hero.h}" loading="lazy" decoding="async" /></span>
+            <span class="blog-card__meta"><span class="blog-card__cat">${esc(category(p))}</span><span aria-hidden="true">·</span><span>${readMinutes(p)} min čtení</span></span>
+            <span class="blog-card__title">${esc(p.title)}</span>
+          </a>`).join('\n');
   const ld = [
     {
       '@type': 'Blog', '@id': url + '#blog', url, name: 'Blog Massage 4 Beauty', inLanguage: LANG,
@@ -316,7 +327,7 @@ function renderIndex() {
   return head({ title, desc, url, ogType: 'website', ld, up: '../' }) + `
   <main>
     <section class="service-page">
-      <div class="service-wrap">
+      <div class="service-wrap blog-index-head">
 
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/">${esc(sh.crumbHome)}</a>
@@ -328,9 +339,11 @@ function renderIndex() {
         <h1>Blog o masážích obličeje a těla</h1>
         <p class="service-lead">Odpovědi na otázky, které klientky kladou ve studiu nejčastěji: jak masáž působí, kdy ji nedělat a co čekat na první návštěvě.</p>
 
-        <ol class="service-steps">
-${items}
-        </ol>
+      </div>
+      <div class="blog-grid">
+${cards}
+      </div>
+      <div class="service-wrap">
 
 ${visitBlock(LANG)}
 

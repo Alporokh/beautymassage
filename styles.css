@@ -1314,3 +1314,28 @@ a.pt-card:focus-visible { outline: 2px solid var(--pt-accent); outline-offset: 3
 .pt-card__url { margin-top: auto; padding-top: 18px; font-size: 13px; letter-spacing: .04em; color: var(--pt-accent); }
 .pt-card--soon { align-items: center; justify-content: center; gap: 14px; min-height: 260px; background: transparent; border-style: dashed; border-color: rgba(39, 43, 37, .28); }
 .pt-card__logo--empty { display: block; border: 1px dashed rgba(39, 43, 37, .28); box-shadow: none; }
+
+/* ============================================================
+   BLOG INDEX: post cards
+   ============================================================ */
+.blog-grid {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 56px clamp(24px, 2.6vw, 40px);
+  max-width: var(--maxw); margin: 64px auto 72px;
+}
+@media (max-width: 1080px) { .blog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .blog-grid { grid-template-columns: 1fr; gap: 44px; } }
+.blog-card { display: flex; flex-direction: column; color: var(--deeper); }
+.blog-card__img { display: block; aspect-ratio: 10 / 9; overflow: hidden; border-radius: 8px; background: var(--sage-tint); }
+.blog-card__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.blog-card:hover .blog-card__img img { transform: scale(1.03); }
+.blog-card__meta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 24px;
+  font-size: 12.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--soft);
+}
+.blog-card__cat { color: #8A6236; }
+.blog-card__title { margin-top: 14px; font-family: var(--serif); font-size: clamp(26px, 2.2vw, 34px); line-height: 1.2; color: var(--deeper); }
+.blog-card:hover .blog-card__title { color: var(--deep); }
+.blog-card:focus-visible { outline: 2px solid var(--deep); outline-offset: 6px; border-radius: 8px; }
+@media (prefers-reduced-motion: reduce) { .blog-card__img img { transition: none; } .blog-card:hover .blog-card__img img { transform: none; } }
+.blog-index-head { max-width: var(--maxw); }
+.blog-index-head .service-lead { max-width: 62ch; }
