@@ -65,11 +65,13 @@ const UI = {
 function partnersSection(lang, up) {
   const cards = PARTNERS.map(p => `      <a class="pt-card" href="${p.url}" target="_blank" rel="noopener">
         <span class="pt-card__top">
-          <img class="pt-card__logo" src="${up}assets/partners/${p.logo}" width="88" height="88" alt="${attr(UI.logo[lang] + ' ' + p.name)}" loading="lazy" decoding="async" />
+          <img class="pt-card__logo" src="${up}assets/partners/${p.logo}" width="40" height="40" alt="${attr(UI.logo[lang] + ' ' + p.name)}" loading="lazy" decoding="async" />
+          <span class="pt-card__id">
+            <span class="pt-card__name">${esc(p.name)}</span>
+            <span class="pt-card__cat">${esc(p.cat[lang])}</span>
+          </span>
           <span class="pt-card__pill"><span class="pt-card__dot" aria-hidden="true"></span>${esc(p.city[lang])}</span>
         </span>
-        <span class="pt-card__name">${esc(p.name)}</span>
-        <span class="pt-card__cat">${esc(p.cat[lang])}</span>
         <span class="pt-card__desc">${esc(p.desc[lang])}</span>
         <span class="pt-card__url">${esc(p.domain)}</span>
       </a>`).join('\n');
@@ -82,8 +84,10 @@ function partnersSection(lang, up) {
 ${cards}
       <!-- PARTNER SLOT: free place for the next partner -->
       <div class="pt-card pt-card--soon" aria-hidden="true">
-        <span class="pt-card__logo pt-card__logo--empty"></span>
-        <span class="pt-card__cat">${esc(UI.soon[lang])}</span>
+        <span class="pt-card__top">
+          <span class="pt-card__logo pt-card__logo--empty"></span>
+          <span class="pt-card__cat">${esc(UI.soon[lang])}</span>
+        </span>
       </div>
       </div>
     </section>`;
