@@ -28,7 +28,7 @@ const HUB = {
     eyebrow: 'Massage 4 Beauty · Praha 4',
     h1: 'Masáže Praha 4 - ceník masáží',
     lead: 'Ruční masáže obličeje a těla ve studiu v Praze 4 - Nusle, kousek od Pankráce a Vyšehradu. Vyberte si ošetření a rezervujte termín online.',
-    groupFace: 'Masáže obličeje', groupBody: 'Masáže těla', groupOther: 'Dárkové poukazy',
+    groupFace: 'Masáže obličeje', groupBody: 'Masáže těla', groupOther: 'Poukazy a benefity',
     more: 'Více o masáži',
     h2Book: 'Nevíte, kterou masáž zvolit?',
     bookText: 'Zavolejte mi na +420 721 761 411 a společně vybereme to, co vašemu tělu právě teď udělá nejlíp.'
@@ -39,7 +39,7 @@ const HUB = {
     eyebrow: 'Massage 4 Beauty · Prague 4',
     h1: 'Massages in Prague',
     lead: 'Manual face and body massage at the studio in Prague 4 - Nusle, a short walk from Pankrác and Vyšehrad. Choose a treatment and book online.',
-    groupFace: 'Facial massages', groupBody: 'Body massages', groupOther: 'Gift vouchers',
+    groupFace: 'Facial massages', groupBody: 'Body massages', groupOther: 'Vouchers and benefits',
     more: 'More about it',
     h2Book: 'Not sure which massage to choose?',
     bookText: 'Call me on +420 721 761 411 and we will work out together what your body needs most right now.'
@@ -50,7 +50,7 @@ const HUB = {
     eyebrow: 'Massage 4 Beauty · Прага 4',
     h1: 'Массажи в Праге',
     lead: 'Ручные массажи лица и тела в студии в Праге 4 - Нусле, недалеко от Панкраца и Вышеграда. Выберите процедуру и запишитесь онлайн.',
-    groupFace: 'Массажи лица', groupBody: 'Массажи тела', groupOther: 'Подарочные сертификаты',
+    groupFace: 'Массажи лица', groupBody: 'Массажи тела', groupOther: 'Сертификаты и бенефиты',
     more: 'Подробнее',
     h2Book: 'Не знаете, какой массаж выбрать?',
     bookText: 'Позвоните мне по номеру +420 721 761 411, и мы вместе подберём то, что вашему телу нужнее всего.'
@@ -63,7 +63,7 @@ const ORDER = {
          'gua-sha-masaz-obliceje', 'masaz-krku-dekoltu-a-rukou', 'masaz-hlavy', 'alginatova-maska'],
   body: ['sportovni-masaz', 'masaz-bambusovymi-metlickami', 'lymfaticka-masaz', 'presoterapie', 'anticelulitidova-masaz', 'medova-masaz',
          'klasicka-masaz', 'aroma-masaz', 'vakuova-masaz-tela', 'masaz-zad', 'reflexni-masaz-chodidel'],
-  other: ['darkovy-poukaz']
+  other: ['darkovy-poukaz', 'firemni-benefity']
 };
 
 for (const g of Object.keys(ORDER)) {
@@ -89,7 +89,7 @@ function cardsFor(group, lang, h) {
   return ORDER[group].map(slug => {
     const p = allPages[slug];
     const s = p.strings[lang];
-    const meta = p.kind === 'voucher'
+    const meta = p.kind !== 'service'
       ? esc(s.factPriceV)
       : esc(money(p.price, lang)) + ' · ' + p.minutes + ' min';
     return `          <li class="svc-card">

@@ -204,6 +204,11 @@ function jsonLd(p, lang) {
       }
     };
     if (lang === 'cs') svc.alternateName = p.schema.alternateName;
+    // corporate: no fixed price, offered to companies
+    if (p.kind === 'corporate') {
+      delete svc.offers;
+      svc.audience = { '@type': 'BusinessAudience', audienceType: s.crumb };
+    }
     graph.push(svc);
   }
 
@@ -286,13 +291,13 @@ const MENU_GROUPS = [
   { key: 'body', slugs: ['sportovni-masaz', 'masaz-bambusovymi-metlickami', 'lymfaticka-masaz', 'presoterapie', 'anticelulitidova-masaz',
                          'medova-masaz', 'klasicka-masaz', 'aroma-masaz', 'vakuova-masaz-tela', 'masaz-zad',
                          'reflexni-masaz-chodidel'] },
-  { key: 'other', slugs: ['darkovy-poukaz'] }
+  { key: 'other', slugs: ['darkovy-poukaz', 'firemni-benefity'] }
 ];
 const MENU_LABEL = { cs: 'Menu', en: 'Menu', ru: 'Меню' };
 const MENU_STRINGS = {
-  cs: { face: 'Masáže obličeje', body: 'Masáže těla', other: 'Dárkové poukazy', all: 'Všechny masáže' },
-  en: { face: 'Facial massages', body: 'Body massages', other: 'Gift vouchers', all: 'All massages' },
-  ru: { face: 'Массажи лица', body: 'Массажи тела', other: 'Подарочные сертификаты', all: 'Все массажи' }
+  cs: { face: 'Masáže obličeje', body: 'Masáže těla', other: 'Poukazy a benefity', all: 'Všechny masáže' },
+  en: { face: 'Facial massages', body: 'Body massages', other: 'Vouchers and benefits', all: 'All massages' },
+  ru: { face: 'Массажи лица', body: 'Массажи тела', other: 'Сертификаты и бенефиты', all: 'Все массажи' }
 };
 
 function servicesMenu(lang, currentSlug, ind = '      ', forLang = false) {
@@ -346,6 +351,16 @@ function renderHtml(p, lang, allPages) {
   const effects = s.effects.map(e => `          <li>${esc(e)}</li>`).join('\n');
   const contra = s.contra.map(c => `          <li>${esc(c)}</li>`).join('\n');
   const what = s.what.map(t => `        <p>${esc(t)}</p>`).join('\n');
+  // optional numbered block right after "what" (corporate page: what we offer)
+  const offers = s.offers ? `
+        <h2>${esc(s.h2Offer)}</h2>
+        <ol class="service-steps">
+${s.offers.map(o => `          <li>
+            <strong>${esc(o.t)}</strong>
+            <span>${esc(o.d)}</span>
+          </li>`).join('\n')}
+        </ol>
+` : '';
 
   const faq = s.faq.map(f => `          <details>
             <summary>${esc(f.q)}</summary>
@@ -358,7 +373,7 @@ function renderHtml(p, lang, allPages) {
     return `          <li><a href="${rel(pageUrl(lang, rslug))}">${esc(t.strings[lang].crumb)}</a></li>`;
   }).join('\n');
 
-  const priceBlock = p.kind === 'voucher' ? '' : `
+  const priceBlock = p.kind !== 'service' ? '' : `
         <h2>${esc(s.h2Price)}</h2>
         <div class="service-price-row">
           <div>
@@ -372,7 +387,7 @@ function renderHtml(p, lang, allPages) {
         </div>
 `;
 
-  const facts = p.kind === 'voucher'
+  const facts = p.kind !== 'service'
     ? `          <div class="service-fact">
             <span class="service-fact-k">${esc(sh.svcFactPriceK)}</span>
             <span class="service-fact-v">${esc(s.factPriceV)}</span>
@@ -479,7 +494,7 @@ ${facts}
 
         <h2>${esc(s.h2What)}</h2>
 ${what}
-
+${offers}
         <h2>${esc(s.h2How)}</h2>
         <ol class="service-steps">
 ${steps}
@@ -509,7 +524,8 @@ ${faq}
           <p>${esc(s.bookText)}</p>
           <div class="service-cta-actions">
             <a href="${home}#contact" class="btn-solid">${esc(sh.svcBookBtn)}</a>
-            <a href="tel:${PHONE_HREF}" class="service-cta-phone">${PHONE}</a>
+            <a href="tel:${PHONE_HREF}" class="service-cta-phone">${PHONE}</a>${s.email ? `
+            <a href="mailto:${s.email}" class="service-cta-phone">${esc(s.email)}</a>` : ''}
           </div>
         </div>
 
