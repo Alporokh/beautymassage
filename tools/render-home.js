@@ -16,7 +16,7 @@ const path = require('path');
 const R = require('./render.js');
 
 const ROOT = path.join(__dirname, '..');
-const { contactUrl, MAP_DIRECTIONS, LANGS, ORIGIN, hubUrl, homeUrl, rel, GA, LANG_LABEL, OG_LOCALE, esc, attr, voucherCard, servicesMenu, stamp, MENU_LABEL } = R;
+const { INSTAGRAM, contactUrl, MAP_DIRECTIONS, LANGS, ORIGIN, hubUrl, homeUrl, rel, GA, LANG_LABEL, OG_LOCALE, esc, attr, voucherCard, servicesMenu, stamp, MENU_LABEL } = R;
 
 const PHONE = '+420 721 761 411';
 const PHONE_HREF = '+420721761411';
@@ -27,6 +27,7 @@ const EMAIL = 'beautymassage.prague@gmail.com';
 // door into its card. In spring set HERO_VIDEO back to true and rebuild.
 const HERO_VIDEO = false;
 const ADV = require('./advent-strings.js');
+const { reviewsSection } = require('./reviews.js');
 const { calendarSection, popupBlock } = require('./render-advent.js');
 const voucherPath = lang => lang === 'cs' ? '/masaze/darkovy-poukaz/' : `/${lang}/masaze/darkovy-poukaz/`;
 // The winter scene: a white window at night with green and dark red curtains,
@@ -282,7 +283,7 @@ function renderHome(lang) {
         { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Saturday', 'Sunday'], opens: '10:00', closes: '17:00' }
       ],
       hasMap: 'https://maps.google.com/maps?cid=10992356462659792327',
-      sameAs: ['https://maps.google.com/maps?cid=10992356462659792327']
+      sameAs: ['https://maps.google.com/maps?cid=10992356462659792327', INSTAGRAM]
     }]
   };
   const ldBlock = '  <script type="application/ld+json">\n  ' +
@@ -408,6 +409,8 @@ ${priceRows(data.body, data)}
       </div>
     </section>
 
+${reviewsSection(lang, esc, attr)}
+
     <!-- ============ GIFT VOUCHER ============ -->
     <section class="voucher-band" id="poukaz">
       <div class="voucher-band-text">
@@ -443,6 +446,10 @@ ${voucherCard(lang)}
         <div class="info-block">
           <p class="info-label">${esc(s.lblEmail)}</p>
           <a class="info-value" href="mailto:${EMAIL}">${EMAIL}</a>
+        </div>
+        <div class="info-block">
+          <p class="info-label">Instagram</p>
+          <a class="info-value" href="${INSTAGRAM}" target="_blank" rel="noopener">@massage4beauty_studio</a>
         </div>
         <div class="info-block">
           <p class="info-label">${esc(s.visitHoursLbl)}</p>
@@ -489,6 +496,7 @@ ${popupBlock(lang, up)}
       <a href="#contact">${esc(s.navContact)}</a>
       <a href="${rel(contactUrl(lang))}">${esc(s.visitMore)}</a>
       <a href="${up}privacy">${esc(s.privacyLink)}</a>
+      <a href="${INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
 ${homeLangSwitch(lang, 'footer-lang')}
     </div>
   </footer>

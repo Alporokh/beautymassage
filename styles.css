@@ -1343,3 +1343,29 @@ a.pt-card:focus-visible { outline: 2px solid var(--pt-accent); outline-offset: 3
 @media (prefers-reduced-motion: reduce) { .blog-card__img img { transition: none; } .blog-card:hover .blog-card__img img { transform: none; } }
 .blog-index-head { max-width: var(--maxw); }
 .blog-index-head .service-lead { max-width: 62ch; }
+
+/* ============================================================
+   GOOGLE REVIEWS (homepage)
+   ============================================================ */
+.reviews { background: var(--ivory); padding: clamp(80px, 9vw, 120px) var(--pad); }
+.reviews-head {
+  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px;
+  max-width: var(--maxw); margin: 0 auto 44px;
+}
+.reviews-head h2 { font-size: clamp(34px, 3.4vw, 52px); margin-top: 18px; }
+.reviews-score { display: flex; align-items: center; gap: 14px; margin: 0; font-size: 15px; line-height: 1.5; color: var(--soft); }
+.reviews-score strong { font-family: var(--serif); font-size: 52px; line-height: 1; font-weight: 500; color: var(--deep); font-variant-numeric: lining-nums; }
+.reviews-score span { max-width: 22ch; }
+.reviews-grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start;
+  max-width: var(--maxw); margin: 0 auto;
+}
+.review-card { margin: 0; padding: 28px; background: var(--white); border: 1px solid var(--line); border-radius: 10px; }
+.review-stars { margin: 0; font-size: 16px; letter-spacing: .14em; color: #8A6236; }
+.review-card blockquote { margin: 14px 0 20px; }
+.review-card blockquote p { margin: 0; font-size: 16px; line-height: 1.65; color: var(--ink); }
+.review-card figcaption { display: flex; flex-direction: column; gap: 2px; font-size: 14px; color: var(--soft); }
+.review-card figcaption strong { font-weight: 500; color: var(--ink); }
+.reviews-more { max-width: var(--maxw); margin: 32px auto 0; }
+.reviews-note { max-width: var(--maxw); margin: 18px auto 0; font-size: 13px; line-height: 1.6; color: var(--soft); }
+@media (max-width: 960px) { .reviews-grid { grid-template-columns: 1fr; } }

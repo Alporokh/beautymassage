@@ -19,7 +19,7 @@ const { partnersSection } = require('./partners.js');
 const ROOT = path.join(__dirname, '..');
 const POSTS_DIR = path.join(__dirname, 'posts');
 const { ORIGIN, GA, LANG_LABEL, OG_LOCALE, esc, attr, money, servicesMenu, stamp, MENU_LABEL,
-        homeUrl, hubUrl, pageUrl, rel, shared, visitBlock, allPages } = R;
+        homeUrl, INSTAGRAM, hubUrl, pageUrl, rel, shared, visitBlock, allPages } = R;
 
 const LANG = 'cs';
 const PHONE = '+420 721 761 411';
@@ -145,6 +145,7 @@ function foot(up) {
       <a href="/#prices">${esc(sh.navPrices)}</a>
       <a href="/#contact">${esc(sh.navContact)}</a>
       <a href="${up}privacy">${esc(sh.privacyLink)}</a>
+      <a href="${INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
 ${langSwitch('footer-lang')}
     </div>
   </footer>

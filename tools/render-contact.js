@@ -16,7 +16,7 @@ const path = require('path');
 const R = require('./render.js');
 
 const ROOT = path.join(__dirname, '..');
-const { contactUrl, ADDRESS, MAP_DIRECTIONS, MAP_EMBED, LANGS, ORIGIN, hubUrl, homeUrl, rel, shared, GA,
+const { INSTAGRAM, contactUrl, ADDRESS, MAP_DIRECTIONS, MAP_EMBED, LANGS, ORIGIN, hubUrl, homeUrl, rel, shared, GA,
         LANG_LABEL, OG_LOCALE, esc, attr, servicesMenu, stamp, MENU_LABEL } = R;
 
 const PHONE = '+420 721 761 411';
@@ -150,6 +150,10 @@ ${contactLangSwitch(lang)}
             <p class="info-label">${esc(sh.lblEmail)}</p>
             <a class="info-value" href="mailto:${EMAIL}">${EMAIL}</a>
           </div>
+          <div class="info-block">
+            <p class="info-label">Instagram</p>
+            <a class="info-value" href="${INSTAGRAM}" target="_blank" rel="noopener">@massage4beauty_studio</a>
+          </div>
         </div>
 
         <div class="visit-actions">
@@ -180,6 +184,7 @@ ${contactLangSwitch(lang)}
       <a href="/blog/">${lang === 'ru' ? 'Блог' : 'Blog'}</a>
       <a href="${home}#contact">${esc(sh.navContact)}</a>
       <a href="${up}privacy">${esc(sh.privacyLink)}</a>
+      <a href="${INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
 ${contactLangSwitch(lang, 'footer-lang')}
     </div>
   </footer>
