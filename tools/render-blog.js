@@ -196,6 +196,10 @@ function renderPost(p) {
             <strong>${esc(t)}</strong>
             <span>${inline(d)}</span>
           </li>`).join('\n') + '\n        </ol>';
+    if (b.img) return `        <figure class="service-hero">
+          <img src="../../assets/${b.img.src}" alt="${attr(b.img.alt)}" width="${b.img.w}" height="${b.img.h}" loading="lazy" decoding="async" />
+          <figcaption>${esc(b.img.caption)}</figcaption>
+        </figure>`;
     throw new Error(p.slug + ': unknown block ' + JSON.stringify(b));
   }).join('\n');
 
@@ -206,6 +210,12 @@ function renderPost(p) {
 
   const related = (p.services || []).map(s =>
     `          <li><a href="${rel(pageUrl(LANG, s))}">${esc(allPages[s].strings[LANG].crumb)}</a></li>`).join('\n');
+
+  const sources = p.sources ? `        <h2>Zdroje</h2>
+        <ul class="service-benefits">
+${p.sources.map(([label, href]) => `          <li><a href="${attr(href)}" class="visit-more" target="_blank" rel="noopener">${esc(label)}</a></li>`).join('\n')}
+        </ul>
+` : '';
 
   const ld = [
     {
@@ -276,7 +286,7 @@ ${faq}
         <p>${esc(a.name)} je ${esc(a.role.toLowerCase())} a masážím obličeje a těla se věnuje více než deset let. Ve studiu Massage 4 Beauty v Praze 4 – Nusle odpovídá na otázky, které klientky kladou nejčastěji.</p>
         <p class="service-note">${esc(p.disclaimer)}</p>
 
-        <h2 class="service-related-h">Související služby</h2>
+${sources}        <h2 class="service-related-h">Související služby</h2>
         <ul class="service-related">
 ${related}
         </ul>
@@ -293,7 +303,7 @@ ${visitBlock(LANG)}
 const category = p => p.category || String(p.eyebrow || '').split('·').pop().trim() || 'Blog';
 function readMinutes(p) {
   const parts = [p.lead];
-  for (const b of p.body) for (const v of Object.values(b)) parts.push(Array.isArray(v) ? v.flat().join(' ') : v);
+  for (const b of p.body) if (!b.img) for (const v of Object.values(b)) parts.push(Array.isArray(v) ? v.flat().join(' ') : v);
   for (const f of p.faq || []) parts.push(f.q, f.a);
   const words = parts.join(' ').split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.round(words / 200));
