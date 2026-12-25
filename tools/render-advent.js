@@ -18,7 +18,7 @@ const R = require('./render.js');
 const T = require('./advent-strings.js');
 
 const ROOT = path.join(__dirname, '..');
-const { LANGS, ORIGIN, hubUrl, homeUrl, rel, shared, GA, LANG_LABEL, OG_LOCALE, esc, attr,
+const { INSTAGRAM, LANGS, ORIGIN, hubUrl, homeUrl, rel, shared, GA, LANG_LABEL, OG_LOCALE, esc, attr,
         servicesMenu, stamp, MENU_LABEL } = R;
 
 const PHONE = '+420 721 761 411';
@@ -247,6 +247,7 @@ ${popupBlock(lang, up)}
       <a href="/blog/">${lang === 'ru' ? 'Блог' : 'Blog'}</a>
       <a href="${home}#contact">${esc(sh.navContact)}</a>
       <a href="${up}privacy">${esc(sh.privacyLink)}</a>
+      <a href="${INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
 ${langSwitch(lang, 'footer-lang')}
     </div>
   </footer>

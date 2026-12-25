@@ -15,7 +15,7 @@ const path = require('path');
 const R = require('./render.js');
 
 const ROOT = path.join(__dirname, '..');
-const { contactUrl, visitBlock, allPages, LANGS, ORIGIN, pageUrl, hubUrl, homeUrl, rel, shared, GA,
+const { INSTAGRAM, contactUrl, visitBlock, allPages, LANGS, ORIGIN, pageUrl, hubUrl, homeUrl, rel, shared, GA,
         LANG_LABEL, OG_LOCALE, esc, attr, money, servicesMenu, stamp, MENU_LABEL } = R;
 
 const PHONE = '+420 721 761 411';
@@ -272,6 +272,7 @@ ${visitBlock(lang)}
       <a href="/blog/">${lang === 'ru' ? 'Блог' : 'Blog'}</a>
       <a href="${home}#contact">${esc(sh.navContact)}</a>
       <a href="${rel(contactUrl(lang))}">${esc(sh.visitMore)}</a>
+      <a href="${INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
 ${hubLangSwitch(lang, 'footer-lang')}
     </div>
   </footer>

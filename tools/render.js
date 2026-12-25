@@ -70,6 +70,7 @@ const contactUrl = lang => lang === 'cs' ? `${ORIGIN}/kontakt/` : `${ORIGIN}/${l
    The directions link opens Google Maps in a new tab; nothing loads from
    Google until the visitor clicks it. */
 const ADDRESS = 'Děkanská vinice I 819/16, 140 00 Praha 4 - Nusle';
+const INSTAGRAM = 'https://www.instagram.com/massage4beauty_studio/';
 const MAP_DIRECTIONS = 'https://www.google.com/maps/dir/?api=1&destination=' +
   encodeURIComponent('Massage4beauty, Děkanská vinice I 819/16, 140 00 Praha') +
   '&destination_place_id=ChIJRSlzEwSVC0cRx21OefaxjJg';
@@ -559,6 +560,7 @@ ${visitBlock(lang)}
       <a href="/blog/">${lang === 'ru' ? 'Блог' : 'Blog'}</a>
       <a href="${home}#contact">${esc(sh.navContact)}</a>
       <a href="${rel(contactUrl(lang))}">${esc(sh.visitMore)}</a>
+      <a href="${INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
 ${langSwitch(lang, p.slug, 'footer-lang')}
     </div>
   </footer>
@@ -630,4 +632,4 @@ if (require.main === module) {
   console.log('\n' + n + ' pages (' + Object.keys(allPages).length + ' treatments x ' + LANGS.length + ' languages).');
 }
 
-module.exports = { contactUrl, visitBlock, ADDRESS, MAP_DIRECTIONS, MAP_EMBED, allPages, LANGS, ORIGIN, pageUrl, hubUrl, homeUrl, rel, shared, GA, langSwitch, LANG_LABEL, OG_LOCALE, esc, attr, money, voucherCard, servicesMenu, stamp, MENU_LABEL };
+module.exports = { INSTAGRAM, contactUrl, visitBlock, ADDRESS, MAP_DIRECTIONS, MAP_EMBED, allPages, LANGS, ORIGIN, pageUrl, hubUrl, homeUrl, rel, shared, GA, langSwitch, LANG_LABEL, OG_LOCALE, esc, attr, money, voucherCard, servicesMenu, stamp, MENU_LABEL };
