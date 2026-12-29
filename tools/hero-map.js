@@ -136,7 +136,7 @@ function heroMap(lang, up, CONTENT, esc, attr) {
         </div>
         <div class="hm-who">
           <img src="${up}assets/hero/liudmyla.webp" alt="" width="64" height="64" />
-          <p><b>${esc(u.who)}</b>, ${esc(u.whoMore)}<br /><b>${esc(r.score)}</b> ${esc(r.line.replace(/ \(.*\)$/, ''))}</p>
+          <p><b>${esc(u.who)}</b>, ${esc(u.whoMore)}<br /><b>${esc(r.score)}</b> ${esc(r.line.split(',')[0])}</p>
         </div>
       </div>
       <div class="hm-map" id="heroMap" data-view="face">
