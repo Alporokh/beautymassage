@@ -31,9 +31,9 @@ Massage 4 Beauty (Beauty Massage) is a home-based massage studio located in Prah
 ## Business info
 
 - Address: Děkanská vinice I 819/16, Praha 4 – Nusle, Czech Republic
-- Phone: +420 721 761 411
-- Email: beautymassage.prague@gmail.com
-- Opening hours: Wed-Fri 9:00-20:00; Sat-Sun 10:00-17:00; closed Mon and Tue
+- Phone: ${R.CONTACT.phone}
+- Email: ${R.CONTACT.email}
+- Opening hours: ${R.SD.hoursLlms(R.DATA.hours)}${R.SD.closuresLlms(R.DATA.closures)}
 
 ## Pages
 
@@ -70,6 +70,6 @@ ${EN.body.map(item).join('\n')}
 - The studio serves Praha 4 and the surrounding districts of Nusle, Pankrác and Vyšehrad.
 `;
 
-fs.writeFileSync(path.join(ROOT, 'llms.txt'), out, 'utf8');
+fs.writeFileSync(path.join(ROOT, 'llms.txt'), R.SD.fillContacts(out, R.CONTACT), 'utf8');
 console.log('  wrote llms.txt - ' + listed.length + ' treatments x 3 languages, ' +
   (EN.facial.length + EN.body.length) + ' price-list entries');

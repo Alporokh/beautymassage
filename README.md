@@ -17,9 +17,10 @@ site/
 - In VS Code: install the **Live Server** extension → right-click `index.html` → *Open with Live Server*.
 
 ## Edit common things
-- **Prices & service text** → `content.js` (each language has `facial` and `body` arrays; `price` is a number in CZK).
+- **Prices, durations, opening hours, closed days, phone, e-mail, WhatsApp, Instagram, notice** → the admin panel at `/admin/`, or `data/*.json` and then `node tools/build.js`. See `ADMIN-README.md`.
+- **Service names and descriptions** → `content.js` (each language has `facial` and `body` arrays). Do not edit `min` and `price` there: the build overwrites them.
 - **Colors** → top of `styles.css`, the `:root { --deep: …; --ivory: … }` block.
-- **Phone / e-mail / address** → `contact` block at the top of `content.js` (and the `tel:` / `mailto:` links in `index.html`).
+- **Address** → `ADDRESS` in `tools/render.js` and the other places that print it. Keep it identical to the Google profile.
 - **Photos** → replace files in `assets/` (keep the same names, or update the `src` in `index.html`).
 
 ## Language

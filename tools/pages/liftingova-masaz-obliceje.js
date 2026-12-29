@@ -13,22 +13,22 @@ module.exports = {
 
   meta: {
     cs: {
-      title: 'Liftingová masáž obličeje Praha - 1 000 Kč | Massage 4 Beauty',
-      desc: 'Liftingová masáž obličeje v Praze 4. Manuální lifting obličeje bez operace a injekcí - zpevnění oválu a zvednutí rysů za 45 minut. Cena 1 000 Kč, online rezervace.',
-      ogTitle: 'Liftingová masáž obličeje Praha - 1 000 Kč | Massage 4 Beauty',
-      ogDesc: 'Neinvazivní lifting obličeje bez injekcí v Praze 4. 45 minut za 1 000 Kč.'
+      title: 'Liftingová masáž obličeje Praha - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Liftingová masáž obličeje v Praze 4. Manuální lifting obličeje bez operace a injekcí - zpevnění oválu a zvednutí rysů za {{min}} minut. Cena {{price}} Kč, online rezervace.',
+      ogTitle: 'Liftingová masáž obličeje Praha - {{price}} Kč | Massage 4 Beauty',
+      ogDesc: 'Neinvazivní lifting obličeje bez injekcí v Praze 4. {{min}} minut za {{price}} Kč.'
     },
     en: {
       title: "Facial Lifting Massage Prague | Massage 4 Beauty",
-      desc: "Facial lifting massage in Prague 4 - a non-invasive lift with no needles and no downtime. 45 minutes, 1 000 CZK. Book online.",
+      desc: "Facial lifting massage in Prague 4 - a non-invasive lift with no needles and no downtime. {{min}} minutes, {{price}} CZK. Book online.",
       ogTitle: "Facial Lifting Massage Prague | Massage 4 Beauty",
-      ogDesc: "Facial lifting massage in Prague 4 - a non-invasive lift with no needles and no downtime. 45 minutes, 1 000 CZK. Book online."
+      ogDesc: "Facial lifting massage in Prague 4 - a non-invasive lift with no needles and no downtime. {{min}} minutes, {{price}} CZK. Book online."
     },
     ru: {
       title: "Лифтинг-массаж лица Прага | Massage 4 Beauty",
-      desc: "Лифтинг-массаж лица в Праге 4 - безоперационная подтяжка без инъекций. 45 минут, 1 000 Kč. Эффект виден сразу. Запись онлайн.",
+      desc: "Лифтинг-массаж лица в Праге 4 - безоперационная подтяжка без инъекций. {{min}} минут, {{price}} Kč. Эффект виден сразу. Запись онлайн.",
       ogTitle: "Лифтинг-массаж лица Прага | Massage 4 Beauty",
-      ogDesc: "Лифтинг-массаж лица в Праге 4 - безоперационная подтяжка без инъекций. 45 минут, 1 000 Kč. Эффект виден сразу. Запись онлайн."
+      ogDesc: "Лифтинг-массаж лица в Праге 4 - безоперационная подтяжка без инъекций. {{min}} минут, {{price}} Kč. Эффект виден сразу. Запись онлайн."
     }
   },
 
@@ -47,7 +47,7 @@ module.exports = {
       lead: 'Intenzivní zvedací technika, která pracuje proti gravitaci. Zpevní ovál, zvedne koutky a vrátí obličeji svěží výraz - bez jehel a bez jediného dne rekonvalescence.',
       photoAlt: 'Liftingová masáž obličeje ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Liftingová masáž obličeje - zvedací tahy podél oválu.',
-      factDurationV: '45 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je liftingová masáž obličeje',
@@ -84,12 +84,12 @@ module.exports = {
         'růžovka v akutní fázi',
         'horečka a akutní onemocnění'
       ],
-      contraNote: 'Nejste si jistí? Zavolejte mi před rezervací na +420 721 761 411 a probereme to.',
+      contraNote: 'Nejste si jistí? Zavolejte mi před rezervací na {{phone}} a probereme to.',
 
       h2Price: 'Cena liftingové masáže',
       priceName: 'Liftingová masáž obličeje',
       priceDesc: 'Intenzivní zvedací ošetření obličeje. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -112,7 +112,7 @@ module.exports = {
       lead: 'An intensive lifting technique that works against gravity. It firms the contour, lifts the corners of the mouth and brings a fresh look back to the face - no needles, no downtime at all.',
       photoAlt: 'Lifting facial massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Lifting facial massage - upward strokes along the contour.',
-      factDurationV: '45 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What lifting facial massage is',
@@ -149,12 +149,12 @@ module.exports = {
         'rosacea in an acute phase',
         'fever and acute illness'
       ],
-      contraNote: 'Not sure? Call me before booking on +420 721 761 411 and we will talk it through.',
+      contraNote: 'Not sure? Call me before booking on {{phone}} and we will talk it through.',
 
       h2Price: 'Price of lifting facial massage',
       priceName: 'Lifting facial massage',
       priceDesc: 'An intensive lifting treatment for the face. The price is final - we are not VAT payers.',
-      priceMin: '45 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -177,7 +177,7 @@ module.exports = {
       lead: 'Интенсивная подтягивающая техника, работающая против гравитации. Укрепляет овал, приподнимает уголки губ и возвращает лицу свежесть - без игл и без единого дня восстановления.',
       photoAlt: 'Лифтинг-массаж лица в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Лифтинг-массаж лица - подтягивающие движения вдоль овала.',
-      factDurationV: '45 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое лифтинг-массаж лица',
@@ -214,12 +214,12 @@ module.exports = {
         'розацеа в острой фазе',
         'высокая температура и острые заболевания'
       ],
-      contraNote: 'Сомневаетесь? Позвоните мне до записи по номеру +420 721 761 411, и мы всё обсудим.',
+      contraNote: 'Сомневаетесь? Позвоните мне до записи по номеру {{phone}}, и мы всё обсудим.',
 
       h2Price: 'Цена лифтинг-массажа',
       priceName: 'Лифтинг-массаж лица',
       priceDesc: 'Интенсивная подтягивающая процедура для лица. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '45 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

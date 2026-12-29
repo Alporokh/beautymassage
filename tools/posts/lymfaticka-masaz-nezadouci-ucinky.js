@@ -38,7 +38,7 @@ module.exports = {
       'žízeň – tělo potřebuje doplnit vodu, kterou vylučuje,',
       'mírná únava nebo ospalost – masáž je pomalá a hluboce zklidňuje nervový systém.'
     ] },
-    { p: 'Po masáži vám doporučuji vypít během dne alespoň dva litry vody. Pokud vás po masáži cokoli znepokojí, zavolejte mi na +420 721 761 411. Při horečce, bolesti nebo náhlém otoku jedné nohy vyhledejte lékaře.' },
+    { p: 'Po masáži vám doporučuji vypít během dne alespoň dva litry vody. Pokud vás po masáži cokoli znepokojí, zavolejte mi na {{phone}}. Při horečce, bolesti nebo náhlém otoku jedné nohy vyhledejte lékaře.' },
 
     { h2: 'Kdy lymfatickou masáž nedělat' },
     { p: 'Před první masáží se vždy ptám na zdravotní stav. Při některých onemocněních lymfatickou masáž nedělám vůbec, při jiných jen se souhlasem vašeho lékaře.' },
@@ -57,7 +57,7 @@ module.exports = {
       'období po operaci nebo estetickém zákroku – souhlas dává lékař, který zákrok prováděl'
     ] },
     { p: 'U [lymfatické masáže obličeje](/masaze/lymfaticka-masaz-obliceje/) k tomu přibývá opar nebo zánět na pleti a zvýšená činnost štítné žlázy bez konzultace s lékařem. [Přístrojová lymfodrenáž nohou](/masaze/presoterapie/) má vlastní seznam – navíc například závažná onemocnění cév, otevřené rány na nohách a těhotenství bez konzultace s lékařem.' },
-    { note: 'Nejste si jistí? Zavolejte mi před rezervací na +420 721 761 411 a probereme to.' },
+    { note: 'Nejste si jistí? Zavolejte mi před rezervací na {{phone}} a probereme to.' },
 
     { h2: 'Jak probíhá první návštěva' },
     { p: '[Lymfatická masáž těla](/masaze/lymfaticka-masaz/) trvá {{min:Lymfodrenážní masáž}} minut a stojí {{price:Lymfodrenážní masáž}}. Před první masáží se vás zeptám na zdravotní stav a na to, co vás trápí.' },

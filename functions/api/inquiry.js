@@ -1,5 +1,9 @@
 // functions/api/inquiry.js
 // Runs on Cloudflare Pages - token never reaches the browser.
+// Each request goes to Telegram and, when the D1 binding "DB" exists, into the
+// booking inbox at /admin/ (kept 12 months, see the privacy policy).
+import { saveLead } from "./_leads.js";
+
 export async function onRequestPost(context) {
   const { request, env } = context;
 
@@ -26,6 +30,17 @@ export async function onRequestPost(context) {
     const captcha = await verifyTurnstile(turnstile, env, request);
     if (!captcha.ok) return json({ ok: false, error: captcha.error }, 403);
 
+    // the inbox copy is best-effort: a database hiccup must not lose the Telegram message
+    let saved = false;
+    if (env.DB) {
+      try {
+        const ref = request.headers.get("Referer");
+        const page = ref ? new URL(ref).pathname : null;
+        await saveLead(env.DB, { name, phone, email, treatment, message, page });
+        saved = true;
+      } catch (e) { /* fall through to Telegram */ }
+    }
+
     const text =
       `📋 <b>Новая заявка - beautymassage.cz</b>\n\n` +
       `<b>👤 Имя:</b> ${esc(name)}\n` +
@@ -47,7 +62,8 @@ export async function onRequestPost(context) {
       }
     );
 
-    if (!tg.ok) return json({ ok: false, error: "Telegram error" }, 502);
+    // the request is safe if either copy arrived
+    if (!tg.ok && !saved) return json({ ok: false, error: "Telegram error" }, 502);
     return json({ ok: true });
 
   } catch (e) {

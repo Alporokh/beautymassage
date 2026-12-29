@@ -1,0 +1,4 @@
+{
+  "_comment": "Short notice above the header on every page, shown from the first to the last day (YYYY-MM-DD, Prague time). notice: null = none. Edited by /admin/.",
+  "notice": null
+}

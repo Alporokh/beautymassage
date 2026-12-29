@@ -1369,3 +1369,11 @@ a.pt-card:focus-visible { outline: 2px solid var(--pt-accent); outline-offset: 3
 .reviews-more { max-width: var(--maxw); margin: 32px auto 0; }
 .reviews-note { max-width: var(--maxw); margin: 18px auto 0; font-size: 13px; line-height: 1.6; color: var(--soft); }
 @media (max-width: 960px) { .reviews-grid { grid-template-columns: 1fr; } }
+
+/* ---------- notice above the header and closed days (edited in /admin/) ---------- */
+.site-note {
+  margin: 0; padding: 10px 20px; background: var(--deeper); color: #fff;
+  font-size: 16px; line-height: 1.4; text-align: center; overflow-wrap: anywhere;
+}
+.visit .visit-closed, .info-block .visit-closed { margin: 0 0 6px; color: #8A3A22; }
+.site-note[hidden], .visit-closed[hidden] { display: none; }
