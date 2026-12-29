@@ -72,6 +72,10 @@
   html[lang="ru"] .hm-chips[data-for="face"] { gap: 6px; }
   html[lang="ru"] .hm-chips[data-for="face"] button { padding: 0 9px; font-size: 13.5px; }
 }
+/* a notice above the header (data/notice.json) takes about 42px of the first screen */
+@media (min-width: 1081px) {
+  .site-note:not([hidden]) ~ main .hm { min-height: min(800px, calc(100vh - 142px)); }
+}
 @media (min-width: 1081px) and (max-height: 820px) {
   .hm-map { min-height: 560px; }
   .hm-top { top: 20px; left: 20px; right: 20px; }

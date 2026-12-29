@@ -1,6 +1,7 @@
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Disallow: /admin/
 
 Sitemap: https://beautymassage.cz/sitemap.xml
 # https://llmstxt.org

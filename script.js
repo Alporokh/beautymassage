@@ -481,3 +481,17 @@
     }
   });
 })();
+
+/* Notice bar and closed days (data/*.json, edited in /admin/): shown only
+   between their dates, by the Prague calendar, even if the site was built earlier. */
+(function () {
+  var items = document.querySelectorAll(".site-note, .visit-closed");
+  if (!items.length) return;
+  var day;
+  try {
+    day = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Prague", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  } catch (e) { return; }
+  Array.prototype.forEach.call(items, function (el) {
+    el.hidden = day > el.dataset.until || (!!el.dataset.from && day < el.dataset.from);
+  });
+})();
