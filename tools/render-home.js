@@ -18,9 +18,9 @@ const R = require('./render.js');
 const ROOT = path.join(__dirname, '..');
 const { INSTAGRAM, contactUrl, MAP_DIRECTIONS, LANGS, ORIGIN, hubUrl, homeUrl, rel, GA, LANG_LABEL, OG_LOCALE, esc, attr, voucherCard, servicesMenu, stamp, MENU_LABEL } = R;
 
-const PHONE = '+420 721 761 411';
-const PHONE_HREF = '+420721761411';
-const EMAIL = 'beautymassage.prague@gmail.com';
+const PHONE = R.CONTACT.phone;
+const PHONE_HREF = R.CONTACT.phoneHref;
+const EMAIL = R.CONTACT.email;
 
 // Hero media. Over the winter the oil video rests and the hero shows a calm
 // winter panel; from 1 to 24 December advent-site.js puts today's advent
@@ -262,7 +262,7 @@ function renderHome(lang) {
       image: ORIGIN + '/assets/signature.png',
       telephone: PHONE_HREF,
       email: EMAIL,
-      priceRange: '250–1 600 CZK',
+      priceRange: R.SD.priceRange(R.DATA),
       address: {
         '@type': 'PostalAddress',
         streetAddress: 'Děkanská vinice I 819/16',
@@ -278,10 +278,7 @@ function renderHome(lang) {
         { '@type': 'Place', name: 'Vyšehrad' }
       ],
       founder: { '@type': 'Person', name: 'Liudmyla Yemelianova' },
-      openingHoursSpecification: [
-        { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '20:00' },
-        { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Saturday', 'Sunday'], opens: '10:00', closes: '17:00' }
-      ],
+      openingHoursSpecification: R.SD.hoursSchema(R.DATA.hours, R.DATA.closures),
       hasMap: 'https://maps.google.com/maps?cid=10992356462659792327',
       sameAs: ['https://maps.google.com/maps?cid=10992356462659792327', INSTAGRAM]
     }]
@@ -449,12 +446,12 @@ ${voucherCard(lang)}
         </div>
         <div class="info-block">
           <p class="info-label">Instagram</p>
-          <a class="info-value" href="${INSTAGRAM}" target="_blank" rel="noopener">@massage4beauty_studio</a>
+          <a class="info-value" href="${INSTAGRAM}" target="_blank" rel="noopener">@${R.CONTACT.instagram}</a>
         </div>
         <div class="info-block">
           <p class="info-label">${esc(s.visitHoursLbl)}</p>
           <p class="info-value">${esc(s.visitHours)}</p>
-        </div>
+${R.closedLines(lang, '          ')}        </div>
         <div class="visit-actions">
           <a href="${attr(MAP_DIRECTIONS)}" class="btn-solid" target="_blank" rel="noopener">${esc(s.visitNav)}</a>
           <a href="${rel(contactUrl(lang))}" class="visit-more">${esc(s.visitMore)}</a>
@@ -514,7 +511,7 @@ ${homeLangSwitch(lang, 'footer-lang')}
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
   <script src="${up}content.js"></script>
   <!-- ============ WHATSAPP ============ -->
-  <a class="wa-float" href="https://wa.me/420721761411" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <a class="wa-float" href="https://wa.me/${R.CONTACT.whatsapp}" target="_blank" rel="noopener" aria-label="WhatsApp">
     <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3zm0 23.67c-2 0-3.95-.54-5.65-1.55l-.4-.24-3.97 1.04 1.06-3.86-.26-.4A10.6 10.6 0 0 1 5.4 16c0-5.86 4.77-10.63 10.64-10.63 5.86 0 10.6 4.77 10.6 10.63 0 5.87-4.75 10.67-10.6 10.67zm5.83-7.97c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.5-.16-.72.16-.21.32-.82 1.04-1 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59a9.6 9.6 0 0 1-1.78-2.2c-.19-.32-.02-.5.14-.65.14-.15.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.3.32-1.12 1.09-1.12 2.66 0 1.57 1.14 3.09 1.3 3.3.16.21 2.25 3.43 5.44 4.81.76.33 1.35.52 1.81.67.76.24 1.46.2 2 .12.61-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37z"/></svg>
   </a>
 

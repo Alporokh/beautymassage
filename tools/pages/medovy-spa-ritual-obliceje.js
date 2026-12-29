@@ -1,7 +1,7 @@
 /* Medový SPA rituál pro obličej „Zlatá záře“. Keywords: medová masáž obličeje
    praha, medový rituál obličej, spa rituál obličeje, medový lifting
 
-   Cena 1 300 Kč / 60 min podle ceníku v content.js. Text od klientky (ru),
+   Cena a délka: data/services.json (editovat v /admin/). Text od klientky (ru),
    přeloženo do cs a en. */
 module.exports = {
   slug: 'medovy-spa-ritual-obliceje',
@@ -10,28 +10,26 @@ module.exports = {
   heroH: 768,
   kind: 'service',
   group: 'face',
-  price: 1300,
-  minutes: 60,
   related: ['autorska-masaz-obliceje', 'liftingova-masaz-obliceje', 'masaz-obliceje', 'medova-masaz'],
 
   meta: {
     cs: {
-      title: 'Medový SPA rituál pro obličej Praha - 1 300 Kč | Massage 4 Beauty',
-      desc: 'Medový SPA rituál pro obličej „Zlatá záře“ v Praze 4: ruční masáž, bylinné obklady, medová maska, medovou liftingovou masáž a jemný peeling. 60 minut za 1 300 Kč.',
+      title: 'Medový SPA rituál pro obličej Praha - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Medový SPA rituál pro obličej „Zlatá záře“ v Praze 4: ruční masáž, bylinné obklady, medová maska, medovou liftingovou masáž a jemný peeling. {{min}} minut za {{price}} Kč.',
       ogTitle: 'Medový SPA rituál pro obličej „Zlatá záře“ | Massage 4 Beauty',
-      ogDesc: 'Ruční masáž, teplé bylinné obklady a med pro hladkou, svěží a zářivou pleť. 60 minut za 1 300 Kč, Praha 4.'
+      ogDesc: 'Ruční masáž, teplé bylinné obklady a med pro hladkou, svěží a zářivou pleť. {{min}} minut za {{price}} Kč, Praha 4.'
     },
     en: {
       title: 'Honey SPA Facial Ritual Prague | Massage 4 Beauty',
-      desc: 'The "Golden Glow" honey SPA facial ritual in Prague 4: manual massage, warm herbal compresses, a honey mask, honey lifting massage and a gentle scrub. 60 minutes, 1 300 CZK.',
+      desc: 'The "Golden Glow" honey SPA facial ritual in Prague 4: manual massage, warm herbal compresses, a honey mask, honey lifting massage and a gentle scrub. {{min}} minutes, {{price}} CZK.',
       ogTitle: 'Honey SPA Facial Ritual "Golden Glow" | Massage 4 Beauty',
-      ogDesc: 'Manual massage, warm herbal compresses and honey for smooth, fresh, glowing skin. 60 minutes, 1 300 CZK, Prague 4.'
+      ogDesc: 'Manual massage, warm herbal compresses and honey for smooth, fresh, glowing skin. {{min}} minutes, {{price}} CZK, Prague 4.'
     },
     ru: {
       title: 'Медовый SPA-ритуал для лица Прага | Massage 4 Beauty',
-      desc: 'Медовый SPA-ритуал для лица «Золотое сияние» в Праге 4: ручной массаж, тёплые травяные компрессы, медовая маска, медовый лифтинг-массаж и мягкий скраб. 60 минут, 1 300 Kč.',
+      desc: 'Медовый SPA-ритуал для лица «Золотое сияние» в Праге 4: ручной массаж, тёплые травяные компрессы, медовая маска, медовый лифтинг-массаж и мягкий скраб. {{min}} минут, {{price}} Kč.',
       ogTitle: 'Медовый SPA-ритуал для лица «Золотое сияние» | Massage 4 Beauty',
-      ogDesc: 'Ручной массаж, тёплые травяные компрессы и мёд для гладкой, свежей и сияющей кожи. 60 минут, 1 300 Kč, Прага 4.'
+      ogDesc: 'Ручной массаж, тёплые травяные компрессы и мёд для гладкой, свежей и сияющей кожи. {{min}} минут, {{price}} Kč, Прага 4.'
     }
   },
 
@@ -50,7 +48,7 @@ module.exports = {
       lead: 'Ruční masáž, teplo bylinných obkladů a přírodní med v jednom rituálu. Pleť je hladší, jemnější a vyživená a obličej vypadá svěže, odpočatě a zářivě.',
       photoAlt: 'Medový SPA rituál pro obličej: medová maska a masáž obličeje ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Medový SPA rituál - medová maska a liftingová masáž obličeje.',
-      factDurationV: '60 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je medový SPA rituál pro obličej',
@@ -94,12 +92,12 @@ module.exports = {
         'oparová infekce nebo jiné infekční onemocnění kůže',
         'horečka a akutní onemocnění'
       ],
-      contraNote: 'Nejste si jistí? Zavolejte nám před rezervací na +420 721 761 411 a probereme to.',
+      contraNote: 'Nejste si jistí? Zavolejte nám před rezervací na {{phone}} a probereme to.',
 
       h2Price: 'Cena medového SPA rituálu',
       priceName: 'Medový SPA rituál pro obličej „Zlatá záře“',
       priceDesc: 'Ruční masáž, bylinné obklady, medová maska, medová liftingová masáž a peeling. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -121,7 +119,7 @@ module.exports = {
       lead: 'Manual massage, the warmth of herbal compresses and natural honey in one ritual. The skin becomes smoother, softer and nourished, and the face looks fresh, rested and radiant.',
       photoAlt: 'Honey SPA facial ritual: honey mask and facial massage at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Honey SPA ritual - honey mask and lifting facial massage.',
-      factDurationV: '60 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What the honey SPA facial ritual is',
@@ -165,12 +163,12 @@ module.exports = {
         'cold sores or another infectious skin condition',
         'fever and acute illness'
       ],
-      contraNote: 'Not sure? Call us before booking on +420 721 761 411 and we will talk it through.',
+      contraNote: 'Not sure? Call us before booking on {{phone}} and we will talk it through.',
 
       h2Price: 'Price of the honey SPA ritual',
       priceName: 'Honey SPA Facial Ritual "Golden Glow"',
       priceDesc: 'Manual massage, herbal compresses, honey mask, honey lifting massage and scrub. The price is final - we are not VAT payers.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -192,7 +190,7 @@ module.exports = {
       lead: 'Ручной массаж, тепло травяных компрессов и натуральный мёд в одном ритуале. Кожа становится более гладкой, мягкой и ухоженной, а лицо приобретает свежий, отдохнувший и сияющий вид.',
       photoAlt: 'Медовый SPA-ритуал для лица: медовая маска и массаж лица в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Медовый SPA-ритуал - медовая маска и лифтинг-массаж лица.',
-      factDurationV: '60 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое медовый SPA-ритуал для лица',
@@ -236,12 +234,12 @@ module.exports = {
         'герпес или другое инфекционное заболевание кожи',
         'высокая температура и острые заболевания'
       ],
-      contraNote: 'Сомневаетесь? Позвоните нам до записи по номеру +420 721 761 411, и мы всё обсудим.',
+      contraNote: 'Сомневаетесь? Позвоните нам до записи по номеру {{phone}}, и мы всё обсудим.',
 
       h2Price: 'Цена медового SPA-ритуала',
       priceName: 'Медовый SPA-ритуал для лица «Золотое сияние»',
       priceDesc: 'Ручной массаж, травяные компрессы, медовая маска, медовый лифтинг-массаж и скраб. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '60 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

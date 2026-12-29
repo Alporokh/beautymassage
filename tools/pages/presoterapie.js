@@ -1,7 +1,7 @@
 /* Přístrojová lymfodrenáž nohou (presoterapie). Keywords: presoterapie praha,
    přístrojová lymfodrenáž nohou, lymfodrenážní kalhoty, těžké nohy
 
-   Cena 1 200 Kč / 60 min podle ceníku v content.js. Text od klientky (cs),
+   Cena a délka: data/services.json (editovat v /admin/). Text od klientky (cs),
    přeloženo do en a ru. */
 module.exports = {
   slug: 'presoterapie',
@@ -10,28 +10,26 @@ module.exports = {
   heroH: 853,
   kind: 'service',
   group: 'body',
-  price: 1200,
-  minutes: 60,
   related: ['lymfaticka-masaz', 'reflexni-masaz-chodidel', 'anticelulitidova-masaz', 'vakuova-masaz-tela'],
 
   meta: {
     cs: {
-      title: 'Přístrojová lymfodrenáž nohou Praha - 1 200 Kč | Massage 4 Beauty',
-      desc: 'Přístrojová lymfodrenáž nohou v Praze 4: kompresní kalhoty s jemným tlakem vzduchu a ruční masáž. Pomáhá při pocitu těžkých a unavených nohou. 60 minut za 1 200 Kč.',
+      title: 'Přístrojová lymfodrenáž nohou Praha - {{price}} Kč | Massage 4 Beauty',
+      desc: 'Přístrojová lymfodrenáž nohou v Praze 4: kompresní kalhoty s jemným tlakem vzduchu a ruční masáž. Pomáhá při pocitu těžkých a unavených nohou. {{min}} minut za {{price}} Kč.',
       ogTitle: 'Přístrojová lymfodrenáž nohou | Massage 4 Beauty',
-      ogDesc: 'Kompresní kalhoty, jemný rytmický tlak vzduchu a pocit lehkých nohou. 60 minut za 1 200 Kč, Praha 4.'
+      ogDesc: 'Kompresní kalhoty, jemný rytmický tlak vzduchu a pocit lehkých nohou. {{min}} minut za {{price}} Kč, Praha 4.'
     },
     en: {
       title: 'Machine Lymphatic Drainage of the Legs Prague | Massage 4 Beauty',
-      desc: 'Machine lymphatic drainage of the legs in Prague 4: compression trousers with gentle air pressure and a manual leg massage. Eases heavy, tired legs. 60 minutes, 1 200 CZK.',
+      desc: 'Machine lymphatic drainage of the legs in Prague 4: compression trousers with gentle air pressure and a manual leg massage. Eases heavy, tired legs. {{min}} minutes, {{price}} CZK.',
       ogTitle: 'Machine Lymphatic Drainage of the Legs | Massage 4 Beauty',
-      ogDesc: 'Compression trousers, gentle rhythmic air pressure and a feeling of light legs. 60 minutes, 1 200 CZK, Prague 4.'
+      ogDesc: 'Compression trousers, gentle rhythmic air pressure and a feeling of light legs. {{min}} minutes, {{price}} CZK, Prague 4.'
     },
     ru: {
       title: 'Аппаратный лимфодренаж ног Прага | Massage 4 Beauty',
-      desc: 'Аппаратный лимфодренаж ног в Праге 4: компрессионные штаны с мягким давлением воздуха и ручной массаж. Помогает при ощущении тяжёлых и уставших ног. 60 минут, 1 200 Kč.',
+      desc: 'Аппаратный лимфодренаж ног в Праге 4: компрессионные штаны с мягким давлением воздуха и ручной массаж. Помогает при ощущении тяжёлых и уставших ног. {{min}} минут, {{price}} Kč.',
       ogTitle: 'Аппаратный лимфодренаж ног | Massage 4 Beauty',
-      ogDesc: 'Компрессионные штаны, мягкое ритмичное давление воздуха и ощущение лёгкости в ногах. 60 минут, 1 200 Kč, Прага 4.'
+      ogDesc: 'Компрессионные штаны, мягкое ритмичное давление воздуха и ощущение лёгкости в ногах. {{min}} минут, {{price}} Kč, Прага 4.'
     }
   },
 
@@ -50,7 +48,7 @@ module.exports = {
       lead: 'Příjemná přístrojová procedura se speciálními kompresními kalhotami, které vytvářejí rytmický tlak vzduchu. Jemné postupné stlačování podporuje žilní a lymfatický oběh a pomáhá zmírnit pocit těžkých a unavených nohou.',
       photoAlt: 'Přístrojová lymfodrenáž nohou v kompresních kalhotách ve studiu Massage 4 Beauty v Praze 4',
       photoCaption: 'Přístrojová lymfodrenáž nohou - kompresní kalhoty napojené na přístroj.',
-      factDurationV: '60 minut',
+      factDurationV: '{{min}} minut',
       factPlaceV: 'Praha 4 - Nusle',
 
       h2What: 'Co je přístrojová lymfodrenáž nohou',
@@ -92,12 +90,12 @@ module.exports = {
         'v těhotenství bez předchozí konzultace s lékařem',
         'při dalších zdravotních potížích, u kterých není kompresní terapie vhodná'
       ],
-      contraNote: 'Nejste si jistí? Zavolejte nám před rezervací na +420 721 761 411 a probereme to.',
+      contraNote: 'Nejste si jistí? Zavolejte nám před rezervací na {{phone}} a probereme to.',
 
       h2Price: 'Cena přístrojové lymfodrenáže nohou',
       priceName: 'Přístrojová lymfodrenáž nohou',
       priceDesc: 'Konzultace, ruční masáž nohou a přístrojová lymfodrenáž v kompresních kalhotách. Cena je konečná - nejsme plátci DPH.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -119,7 +117,7 @@ module.exports = {
       lead: 'A pleasant machine treatment using special compression trousers that create rhythmic air pressure. Gentle, gradual compression supports venous and lymphatic circulation and helps ease the feeling of heavy, tired legs.',
       photoAlt: 'Machine lymphatic drainage of the legs in compression trousers at the Massage 4 Beauty studio in Prague 4',
       photoCaption: 'Machine lymphatic drainage - compression trousers connected to the device.',
-      factDurationV: '60 minutes',
+      factDurationV: '{{min}} minutes',
       factPlaceV: 'Prague 4 - Nusle',
 
       h2What: 'What machine lymphatic drainage is',
@@ -161,12 +159,12 @@ module.exports = {
         'pregnancy, without first consulting a doctor',
         'other health conditions for which compression therapy is not suitable'
       ],
-      contraNote: 'Not sure? Call us before booking on +420 721 761 411 and we will talk it through.',
+      contraNote: 'Not sure? Call us before booking on {{phone}} and we will talk it through.',
 
       h2Price: 'Price of machine lymphatic drainage',
       priceName: 'Machine Lymphatic Drainage of the Legs',
       priceDesc: 'Consultation, manual leg massage and machine lymphatic drainage in compression trousers. The price is final - we are not VAT payers.',
-      priceMin: '60 min',
+      priceMin: '{{min}} min',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -188,7 +186,7 @@ module.exports = {
       lead: 'Приятная аппаратная процедура со специальными компрессионными штанами, которые создают ритмичное давление воздуха. Мягкое постепенное сжатие поддерживает венозный и лимфатический ток и помогает снять ощущение тяжёлых и уставших ног.',
       photoAlt: 'Аппаратный лимфодренаж ног в компрессионных штанах в студии Massage 4 Beauty в Праге 4',
       photoCaption: 'Аппаратный лимфодренаж ног - компрессионные штаны, подключённые к аппарату.',
-      factDurationV: '60 минут',
+      factDurationV: '{{min}} минут',
       factPlaceV: 'Прага 4 - Нусле',
 
       h2What: 'Что такое аппаратный лимфодренаж ног',
@@ -230,12 +228,12 @@ module.exports = {
         'беременность без предварительной консультации с врачом',
         'другие проблемы со здоровьем, при которых компрессионная терапия не подходит'
       ],
-      contraNote: 'Сомневаетесь? Позвоните нам до записи по номеру +420 721 761 411, и мы всё обсудим.',
+      contraNote: 'Сомневаетесь? Позвоните нам до записи по номеру {{phone}}, и мы всё обсудим.',
 
       h2Price: 'Цена аппаратного лимфодренажа ног',
       priceName: 'Аппаратный лимфодренаж ног',
       priceDesc: 'Консультация, ручной массаж ног и аппаратный лимфодренаж в компрессионных штанах. Цена окончательная - мы не плательщики НДС.',
-      priceMin: '60 мин',
+      priceMin: '{{min}} мин',
 
       h2Faq: 'Частые вопросы',
       faq: [

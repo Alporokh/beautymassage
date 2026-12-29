@@ -60,7 +60,7 @@ module.exports = {
       h2How: 'Jak poukaz objednat',
       steps: [
         { t: 'Vyberte masáž nebo částku', d: 'Podívejte se do ceníku, nebo zvolte libovolnou částku od 600 Kč výše.' },
-        { t: 'Ozvěte se mi', d: 'Zavolejte na +420 721 761 411 nebo vyplňte rezervační formulář na úvodní stránce.' },
+        { t: 'Ozvěte se mi', d: 'Zavolejte na {{phone}} nebo vyplňte rezervační formulář na úvodní stránce.' },
         { t: 'Úhrada převodem', d: 'Pošlu vám platební údaje. Poukaz vystavuji po připsání částky na účet.' },
         { t: 'Doručení do 24 hodin', d: 'Poukaz dorazí e-mailem, obvykle týž den. Tištěnou verzi připravím ve studiu.' }
       ],
@@ -85,7 +85,7 @@ module.exports = {
         'termín je potřeba rezervovat předem, ideálně 1–2 týdny',
         'při zrušení návštěvy méně než 24 hodin předem poukaz propadá'
       ],
-      contraNote: 'Potřebujete poukaz na poslední chvíli? Zavolejte na +420 721 761 411, obvykle to zvládneme týž den.',
+      contraNote: 'Potřebujete poukaz na poslední chvíli? Zavolejte na {{phone}}, obvykle to zvládneme týž den.',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -97,7 +97,7 @@ module.exports = {
       ],
 
       h2Book: 'Objednejte dárkový poukaz',
-      bookText: 'Zavolejte na +420 721 761 411 nebo vyplňte formulář na úvodní stránce. Ozvu se zpravidla týž den.',
+      bookText: 'Zavolejte na {{phone}} nebo vyplňte formulář na úvodní stránce. Ozvu se zpravidla týž den.',
       h2Related: 'Oblíbené masáže k darování'
     },
 
@@ -120,7 +120,7 @@ module.exports = {
       h2How: 'How to order a voucher',
       steps: [
         { t: 'Choose a massage or amount', d: 'Take a look at the price list, or choose any amount from 600 CZK upwards.' },
-        { t: 'Get in touch', d: 'Call +420 721 761 411 or fill in the booking form on the home page.' },
+        { t: 'Get in touch', d: 'Call {{phone}} or fill in the booking form on the home page.' },
         { t: 'Payment by transfer', d: 'I will send you the payment details. The voucher is issued once the payment arrives.' },
         { t: 'Delivered within 24 hours', d: 'The voucher arrives by e-mail, usually the same day. Printed copies wait at the studio.' }
       ],
@@ -145,7 +145,7 @@ module.exports = {
         'appointments need booking ahead, ideally 1–2 weeks',
         'cancelling less than 24 hours ahead forfeits the voucher'
       ],
-      contraNote: 'Need a voucher at the last minute? Call +420 721 761 411 - we can usually manage it the same day.',
+      contraNote: 'Need a voucher at the last minute? Call {{phone}} - we can usually manage it the same day.',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -157,7 +157,7 @@ module.exports = {
       ],
 
       h2Book: 'Order a gift voucher',
-      bookText: 'Call +420 721 761 411 or fill in the form on the home page. I usually reply the same day.',
+      bookText: 'Call {{phone}} or fill in the form on the home page. I usually reply the same day.',
       h2Related: 'Popular massages to gift'
     },
 
@@ -180,7 +180,7 @@ module.exports = {
       h2How: 'Как заказать сертификат',
       steps: [
         { t: 'Выберите массаж или сумму', d: 'Загляните в прайс-лист или выберите любую сумму от 600 Kč.' },
-        { t: 'Свяжитесь со мной', d: 'Позвоните по номеру +420 721 761 411 или заполните форму на главной странице.' },
+        { t: 'Свяжитесь со мной', d: 'Позвоните по номеру {{phone}} или заполните форму на главной странице.' },
         { t: 'Оплата переводом', d: 'Я пришлю реквизиты. Сертификат оформляю после поступления оплаты.' },
         { t: 'Доставка за 24 часа', d: 'Сертификат придёт на почту, обычно в тот же день. Печатную версию подготовлю в студии.' }
       ],
@@ -205,7 +205,7 @@ module.exports = {
         'запись нужна заранее, оптимально за 1–2 недели',
         'при отмене менее чем за 24 часа сертификат сгорает'
       ],
-      contraNote: 'Нужен сертификат в последний момент? Позвоните по номеру +420 721 761 411, обычно успеваем в тот же день.',
+      contraNote: 'Нужен сертификат в последний момент? Позвоните по номеру {{phone}}, обычно успеваем в тот же день.',
 
       h2Faq: 'Частые вопросы',
       faq: [
@@ -217,7 +217,7 @@ module.exports = {
       ],
 
       h2Book: 'Закажите подарочный сертификат',
-      bookText: 'Позвоните по номеру +420 721 761 411 или заполните форму на главной странице. Обычно отвечаю в тот же день.',
+      bookText: 'Позвоните по номеру {{phone}} или заполните форму на главной странице. Обычно отвечаю в тот же день.',
       h2Related: 'Популярные массажи в подарок'
     }
   }

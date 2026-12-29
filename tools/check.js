@@ -26,6 +26,8 @@ function checkCommon(file, lang, expectCanonical, label, langs = LANGS) {
   if (!fs.existsSync(file)) { bad(label + ': file missing'); return null; }
   const html = fs.readFileSync(file, 'utf8');
 
+  if (/\{\{\w+/.test(html)) bad(label + ': unfilled {{token}} left in the page');
+
   // language declared correctly
   const decl = (html.match(/<html lang="([^"]+)"/) || [])[1];
   if (decl !== lang) bad(label + ': <html lang> is "' + decl + '", expected "' + lang + '"');

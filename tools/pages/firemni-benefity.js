@@ -57,7 +57,7 @@ module.exports = {
       photoCaption: 'Masáž zad a šíje, příjemná protiváha dne stráveného u počítače.',
       factPriceV: 'nabídka na míru',
       factPlaceV: 'Praha 4 - Nusle',
-      email: 'beautymassage.prague@gmail.com',
+      email: '{{email}}',
 
       h2What: 'Masáže jako benefit pro zaměstnance',
       what: [
@@ -74,7 +74,7 @@ module.exports = {
 
       h2How: 'Jak spolupráce funguje',
       steps: [
-        { t: 'Ozvěte se mi', d: 'Zavolejte na +420 721 761 411 nebo napište na beautymassage.prague@gmail.com, co si představujete.' },
+        { t: 'Ozvěte se mi', d: 'Zavolejte na {{phone}} nebo napište na {{email}}, co si představujete.' },
         { t: 'Připravím nabídku', d: 'Sestavím individuální nabídku podle velikosti vašeho týmu a rozsahu benefitů.' },
         { t: 'Zaměstnanci získají výhody', d: 'Vaši zaměstnanci dostanou zvýhodněné podmínky nebo firemní dárkové poukazy.' },
         { t: 'Vyberou si masáž a termín', d: 'Každý si sám zvolí masáž a zarezervuje termín, který mu vyhovuje.' }
@@ -100,7 +100,7 @@ module.exports = {
         'před první masáží se každého klienta ptám na zdravotní stav',
         'masáž nenahrazuje lékařskou péči'
       ],
-      contraNote: 'Nevíte, jaký rozsah benefitů zvolit? Zavolejte na +420 721 761 411 a vše společně probereme.',
+      contraNote: 'Nevíte, jaký rozsah benefitů zvolit? Zavolejte na {{phone}} a vše společně probereme.',
 
       h2Faq: 'Časté dotazy',
       faq: [
@@ -126,7 +126,7 @@ module.exports = {
       photoCaption: 'Back and neck massage, a welcome counterweight to a day at the computer.',
       factPriceV: 'tailored offer',
       factPlaceV: 'Prague 4 - Nusle',
-      email: 'beautymassage.prague@gmail.com',
+      email: '{{email}}',
 
       h2What: 'Massage as an employee benefit',
       what: [
@@ -143,7 +143,7 @@ module.exports = {
 
       h2How: 'How it works',
       steps: [
-        { t: 'Get in touch', d: 'Call +420 721 761 411 or write to beautymassage.prague@gmail.com with what you have in mind.' },
+        { t: 'Get in touch', d: 'Call {{phone}} or write to {{email}} with what you have in mind.' },
         { t: 'I prepare an offer', d: 'I put together an individual offer based on the size of your team and the scope of benefits.' },
         { t: 'Your team gets the perks', d: 'Your employees receive discounted terms or corporate gift vouchers.' },
         { t: 'They choose and book', d: 'Everyone picks their own massage and books a time that suits them.' }
@@ -169,7 +169,7 @@ module.exports = {
         'before the first massage I ask every client about their health',
         'massage does not replace medical care'
       ],
-      contraNote: 'Not sure what scope of benefits to choose? Call +420 721 761 411 and we will talk it through.',
+      contraNote: 'Not sure what scope of benefits to choose? Call {{phone}} and we will talk it through.',
 
       h2Faq: 'Frequently asked questions',
       faq: [
@@ -195,7 +195,7 @@ module.exports = {
       photoCaption: 'Массаж спины и шеи, приятный противовес дню за компьютером.',
       factPriceV: 'индивидуальное предложение',
       factPlaceV: 'Прага 4 - Нусле',
-      email: 'beautymassage.prague@gmail.com',
+      email: '{{email}}',
 
       h2What: 'Массаж как бенефит для сотрудников',
       what: [
@@ -212,7 +212,7 @@ module.exports = {
 
       h2How: 'Как проходит сотрудничество',
       steps: [
-        { t: 'Свяжитесь со мной', d: 'Позвоните по номеру +420 721 761 411 или напишите на beautymassage.prague@gmail.com, что вы хотели бы предложить команде.' },
+        { t: 'Свяжитесь со мной', d: 'Позвоните по номеру {{phone}} или напишите на {{email}}, что вы хотели бы предложить команде.' },
         { t: 'Я готовлю предложение', d: 'Составлю индивидуальное предложение с учётом размера команды и объёма бенефитов.' },
         { t: 'Сотрудники получают бонусы', d: 'Ваши сотрудники получают льготные условия или корпоративные подарочные сертификаты.' },
         { t: 'Выбирают массаж и время', d: 'Каждый сам выбирает массаж и записывается на удобное время.' }
@@ -238,7 +238,7 @@ module.exports = {
         'перед первым массажем я расспрашиваю каждого клиента о здоровье',
         'массаж не заменяет медицинскую помощь'
       ],
-      contraNote: 'Не знаете, какой объём бенефитов выбрать? Позвоните по номеру +420 721 761 411, и мы всё обсудим.',
+      contraNote: 'Не знаете, какой объём бенефитов выбрать? Позвоните по номеру {{phone}}, и мы всё обсудим.',
 
       h2Faq: 'Частые вопросы',
       faq: [

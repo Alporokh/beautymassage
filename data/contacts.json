@@ -1,0 +1,7 @@
+{
+  "_comment": "Public contacts. The ONLY place to change them: tools/build.js writes them into every page, the Google data and llms.txt. Edited by /admin/. The address, the map and the business name are not here on purpose: they must match the Google profile.",
+  "phone": "+420 721 761 411",
+  "whatsapp": "420721761411",
+  "email": "beautymassage.prague@gmail.com",
+  "instagram": "massage4beauty_studio"
+}

@@ -21,8 +21,6 @@ const ROOT = path.join(__dirname, '..');
 const PAGES_DIR = path.join(__dirname, 'pages');
 const GA_ID = 'G-XW10FL0HCW';
 const ORIGIN = 'https://beautymassage.cz';
-const PHONE = '+420 721 761 411';
-const PHONE_HREF = '+420721761411';
 const LANGS = ['cs', 'en', 'ru'];
 const LANG_LABEL = { cs: 'CZ', en: 'EN', ru: 'RU' };
 const OG_LOCALE = { cs: 'cs_CZ', en: 'en_GB', ru: 'ru_RU' };
@@ -32,6 +30,15 @@ const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 // one formatter for every figure on the site, taken from content.js
 const money = (n, lang) => CONTENT[lang].currency(n);
 const clip = (s, n) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[,;:\u2014-]$/, '') + '…');
+
+/* prices, durations and opening hours live in data/*.json (edited in /admin/).
+   Sync them into content.js first, so everything below reads current values. */
+const SD = require('./site-data.js');
+const DATA = SD.load();
+SD.applyToContent(DATA);
+const CONTACT = DATA.contacts;
+const PHONE = CONTACT.phone;
+const PHONE_HREF = CONTACT.phoneHref;
 
 /* shared UI strings (nav, footer, cookie banner) come from content.js */
 const shared = {};
@@ -56,7 +63,23 @@ const fileVer = {};
 const verOf = f => fileVer[f] || (fileVer[f] =
   crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, f))).digest('hex').slice(0, 8));
 const stampRe = new RegExp('((?:href|src)="[^"]*?)(' + VERSIONED.map(f => f.replace(/[.]/g, '\\.')).join('|') + ')(\\?v=[^"]*)?"', 'g');
-const stamp = html => html.replace(stampRe, (m, pre, f) => `${pre}${f}?v=${verOf(f)}"`);
+// Every page passes through stamp() on its way to disk, so this is also where
+// {{phone}} / {{email}} in the texts and the notice bar are filled in.
+const stamp = html => withNotice(SD.fillContacts(html, CONTACT))
+  .replace(stampRe, (m, pre, f) => `${pre}${f}?v=${verOf(f)}"`);
+
+/* ---------- notice bar and closed days (data/notice.json, data/closures.json) ----------
+   Past dates are left out at build time. script.js hides or shows them on the
+   day itself, so a notice also ends when nobody rebuilds the site. */
+function withNotice(html) {
+  const n = DATA.notice;
+  const lang = (html.match(/data-lang-fixed="(\w+)"/) || [])[1];
+  if (!n || !lang) return html;
+  const bar = `<p class="site-note" role="note" data-from="${n.from}" data-until="${n.until}"${n.from > SD.today() ? ' hidden' : ''}>${esc(n.text[lang])}</p>`;
+  return html.replace('  <header class="site-header"', () => `  ${bar}\n  <header class="site-header"`);
+}
+const closedLines = (lang, indent) => DATA.closures.map(c =>
+  `${indent}<p class="visit-closed" data-until="${c.to}">${esc(SD.closureText(c, lang))}</p>\n`).join('');
 
 /* ---------- URL helpers ---------- */
 const pageUrl = (lang, slug) => lang === 'cs'
@@ -70,7 +93,7 @@ const contactUrl = lang => lang === 'cs' ? `${ORIGIN}/kontakt/` : `${ORIGIN}/${l
    The directions link opens Google Maps in a new tab; nothing loads from
    Google until the visitor clicks it. */
 const ADDRESS = 'Děkanská vinice I 819/16, 140 00 Praha 4 - Nusle';
-const INSTAGRAM = 'https://www.instagram.com/massage4beauty_studio/';
+const INSTAGRAM = `https://www.instagram.com/${CONTACT.instagram}/`;
 const MAP_DIRECTIONS = 'https://www.google.com/maps/dir/?api=1&destination=' +
   encodeURIComponent('Massage4beauty, Děkanská vinice I 819/16, 140 00 Praha') +
   '&destination_place_id=ChIJRSlzEwSVC0cRx21OefaxjJg';
@@ -83,7 +106,7 @@ function visitBlock(lang, withContactLink = true) {
           <h2>${esc(sh.visitH)}</h2>
           <p class="visit-addr">${esc(ADDRESS)}</p>
           <p class="visit-hours"><span>${esc(sh.visitHoursLbl)}:</span> ${esc(sh.visitHours)}</p>
-          <div class="visit-actions">
+${closedLines(lang, '          ')}          <div class="visit-actions">
             <a href="${attr(MAP_DIRECTIONS)}" class="btn-solid" target="_blank" rel="noopener">${esc(sh.visitNav)}</a>
 ${withContactLink ? `            <a href="${rel(contactUrl(lang))}" class="visit-more">${esc(sh.visitMore)}</a>\n` : ''}          </div>
         </section>`;
@@ -576,7 +599,7 @@ ${langSwitch(lang, p.slug, 'footer-lang')}
   </div>
 
   <!-- ============ WHATSAPP ============ -->
-  <a class="wa-float" href="https://wa.me/420721761411" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <a class="wa-float" href="https://wa.me/${CONTACT.whatsapp}" target="_blank" rel="noopener" aria-label="WhatsApp">
     <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3zm0 23.67c-2 0-3.95-.54-5.65-1.55l-.4-.24-3.97 1.04 1.06-3.86-.26-.4A10.6 10.6 0 0 1 5.4 16c0-5.86 4.77-10.63 10.64-10.63 5.86 0 10.6 4.77 10.6 10.63 0 5.87-4.75 10.67-10.6 10.67zm5.83-7.97c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.5-.16-.72.16-.21.32-.82 1.04-1 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59a9.6 9.6 0 0 1-1.78-2.2c-.19-.32-.02-.5.14-.65.14-.15.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.3.32-1.12 1.09-1.12 2.66 0 1.57 1.14 3.09 1.3 3.3.16.21 2.25 3.43 5.44 4.81.76.33 1.35.52 1.81.67.76.24 1.46.2 2 .12.61-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37z"/></svg>
   </a>
 
@@ -605,7 +628,7 @@ for (const f of files) {
   const p = require(path.join(PAGES_DIR, f));
   if (p.slug + '.js' !== f) throw new Error(`${f}: slug "${p.slug}" does not match filename`);
   for (const l of LANGS) if (!p.strings[l]) throw new Error(`${p.slug}: missing strings for "${l}"`);
-  allPages[p.slug] = p;
+  allPages[p.slug] = SD.applyToPage(p, DATA);
 }
 
 if (require.main === module) {
@@ -626,10 +649,10 @@ if (require.main === module) {
   const privacy = fs.readFileSync(privacyFile, 'utf8');
   const marked = /(<!-- services-menu -->)[\s\S]*?([ \t]*<!-- \/services-menu -->)/;
   if (!marked.test(privacy)) throw new Error('privacy.html: services-menu markers missing');
-  fs.writeFileSync(privacyFile, stamp(privacy.replace(marked, (m, a, b) =>
+  fs.writeFileSync(privacyFile, stamp(SD.syncPrivacy(privacy, CONTACT, esc(shared.cs.privacyRightsHow)).replace(marked, (m, a, b) =>
     a + '\n' + LANGS.map(l => servicesMenu(l, null, '      ', true)).join('\n') + '\n' + b)), 'utf8');
   console.log('  privacy.html  ->  services menu, asset versions');
   console.log('\n' + n + ' pages (' + Object.keys(allPages).length + ' treatments x ' + LANGS.length + ' languages).');
 }
 
-module.exports = { INSTAGRAM, contactUrl, visitBlock, ADDRESS, MAP_DIRECTIONS, MAP_EMBED, allPages, LANGS, ORIGIN, pageUrl, hubUrl, homeUrl, rel, shared, GA, langSwitch, LANG_LABEL, OG_LOCALE, esc, attr, money, voucherCard, servicesMenu, stamp, MENU_LABEL };
+module.exports = { SD, DATA, CONTACT, closedLines, INSTAGRAM, contactUrl, visitBlock, ADDRESS, MAP_DIRECTIONS, MAP_EMBED, allPages, LANGS, ORIGIN, pageUrl, hubUrl, homeUrl, rel, shared, GA, langSwitch, LANG_LABEL, OG_LOCALE, esc, attr, money, voucherCard, servicesMenu, stamp, MENU_LABEL };
