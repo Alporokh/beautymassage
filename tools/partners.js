@@ -1,6 +1,6 @@
 // Partners section on the home page (from partners-kit). Texts for cs and en come from
 // partners-kit/partners.json; ru is our own translation. To add a partner, add an entry
-// to PARTNERS (logo goes in assets/partners/) and remove the empty slot if the grid is full.
+// to PARTNERS (logo goes in assets/partners/).
 const { esc, attr } = require('./render.js');
 
 const PARTNERS = [
@@ -53,12 +53,21 @@ const PARTNERS = [
       en: 'Websites, local SEO, AI search visibility and automation for service businesses.',
       ru: 'Сайты, локальное SEO, видимость в AI-поиске и автоматизация для сферы услуг.'
     }
+  },
+  {
+    name: 'Pasjonaci Rekrutacji', url: 'https://www.pasjonacirekrutacji.pl/', domain: 'pasjonacirekrutacji.pl', logo: 'pasjonaci-rekrutacji.svg',
+    city: { cs: 'Poznaň', en: 'Poznań', ru: 'Познань' },
+    cat: { cs: 'Personální agentura', en: 'Recruitment agency', ru: 'Кадровое агентство' },
+    desc: {
+      cs: 'Nábor stálých zaměstnanců pro firmy po celém Polsku.',
+      en: 'Permanent recruitment for companies across Poland.',
+      ru: 'Подбор сотрудников на постоянную работу по всей Польше.'
+    }
   }
 ];
 
 const UI = {
   title: { cs: 'Naši partneři', en: 'Our partners', ru: 'Наши партнёры' },
-  soon: { cs: 'Brzy další partner', en: 'New partner coming soon', ru: 'Скоро новый партнёр' },
   logo: { cs: 'Logo', en: 'Logo', ru: 'Логотип' }
 };
 
@@ -82,13 +91,6 @@ function partnersSection(lang, up) {
       </div>
       <div class="pt-grid">
 ${cards}
-      <!-- PARTNER SLOT: free place for the next partner -->
-      <div class="pt-card pt-card--soon" aria-hidden="true">
-        <span class="pt-card__top">
-          <span class="pt-card__logo pt-card__logo--empty"></span>
-          <span class="pt-card__cat">${esc(UI.soon[lang])}</span>
-        </span>
-      </div>
       </div>
     </section>`;
 }
