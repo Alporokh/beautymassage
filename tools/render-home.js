@@ -22,10 +22,13 @@ const PHONE = '+420 721 761 411';
 const PHONE_HREF = '+420721761411';
 const EMAIL = 'beautymassage.prague@gmail.com';
 
-// Hero media. Over the winter the oil video rests and the hero shows a calm
-// winter panel; from 1 to 24 December advent-site.js puts today's advent
-// door into its card. In spring set HERO_VIDEO back to true and rebuild.
-const HERO_VIDEO = false;
+// Which hero the homepages show. Change it and rebuild:
+//   'map'     photo with dots, "What is bothering you today?" (tools/hero-map.js)
+//   'winter'  the winter window; from 1 to 24 December advent-site.js links
+//             its sign to the advent calendar
+//   'video'   the oil video
+const HERO = 'map';
+const { heroMap } = require('./hero-map.js');
 const ADV = require('./advent-strings.js');
 const { reviewsSection } = require('./reviews.js');
 const { calendarSection, popupBlock } = require('./render-advent.js');
@@ -145,7 +148,7 @@ function snow() {
 }
 
 function heroMedia(lang, up) {
-  if (HERO_VIDEO) {
+  if (HERO === 'video') {
     return `      <div class="hero-img">
         <video src="${up}oil-miracle.mp4" autoplay muted loop playsinline></video>
       </div>`;
@@ -320,7 +323,8 @@ ${alternates}
   <link rel="stylesheet" href="${up}fonts.css" />
 
   <link rel="stylesheet" href="${up}styles.css" />
-  <link rel="stylesheet" href="${up}advent.css" />
+  <link rel="stylesheet" href="${up}advent.css" />${HERO === 'map' ? `
+  <link rel="stylesheet" href="${up}hero.css" />` : ''}
 
 ${ldBlock}
 </head>
@@ -351,7 +355,7 @@ ${homeLangSwitch(lang)}
 
   <main>
 
-    <!-- ============ HERO ============ -->
+${HERO === 'map' ? heroMap(lang, up, CONTENT, esc, attr) : `    <!-- ============ HERO ============ -->
     <section class="hero">
       <div class="hero-text">
         <p class="eyebrow">${esc(s.heroEyebrow)}</p>
@@ -364,7 +368,7 @@ ${homeLangSwitch(lang)}
         </div>
       </div>
 ${heroMedia(lang, up)}
-    </section>
+    </section>`}
 
     <!-- ============ ABOUT ============ -->
     <section class="about" id="about">
@@ -519,7 +523,8 @@ ${homeLangSwitch(lang, 'footer-lang')}
   </a>
 
   <script src="${up}advent-site.js" defer></script>
-  <script src="${up}script.js"></script>
+  <script src="${up}script.js"></script>${HERO === 'map' ? `
+  <script src="${up}hero.js"></script>` : ''}
   <script src="${up}advent.js"></script>
 </body>
 </html>
