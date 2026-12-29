@@ -64,4 +64,4 @@ ${cards}
     </section>`;
 }
 
-module.exports = { reviewsSection, REVIEWS_URL };
+module.exports = { reviewsSection, REVIEWS_URL, SUMMARY };

@@ -56,7 +56,7 @@ const CONTENT = {};
    to these files carries ?v=<content hash>: the URL changes only when the
    file does. stamp() rewrites any existing ?v= too, so it is safe to rerun. */
 const crypto = require('crypto');
-const VERSIONED = ['styles.css', 'script.js', 'content.js', 'fonts.css', 'advent.css', 'advent.js', 'advent-site.js'];
+const VERSIONED = ['styles.css', 'script.js', 'content.js', 'fonts.css', 'advent.css', 'advent.js', 'advent-site.js', 'hero.css', 'hero.js'];
 // Hashed on first use, not on require: render-advent.js writes advent-site.js
 // after loading this module and before stamping its pages.
 const fileVer = {};
